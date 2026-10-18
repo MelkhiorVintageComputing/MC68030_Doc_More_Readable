@@ -22,7 +22,7 @@ everything here was derived from.
 | [`MC68881UM_split/`](MC68881UM_split/) | MC68881/MC68882 Floating-Point Coprocessor User's Manual | 23 | specification CSVs, redrawn timing figures |
 | [`MC68000UM_split/`](MC68000UM_split/) | M68000 8-/16-/32-Bit Microprocessors User's Manual | 19 | specification CSVs, redrawn timing figures |
 | [`MC68020UM_split/`](MC68020UM_split/) | MC68020/MC68EC020 Microprocessors User's Manual | 18 | specification CSVs, redrawn timing figures |
-| [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked |
+| [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked, published errata attached as PDF comments |
 
 ### [`MC68030UM_split/`](MC68030UM_split/README.md) — MC68030 User's Manual
 
@@ -213,6 +213,12 @@ Also here:
   carrying all four parts' limits beside it, since the manual draws each figure once per
   device with the same callouts. Figure 11-2 and Appendix C's four LPSTOP figures get
   pages of their legend or specifications instead of a redrawing.
+- **The published errata** — Motorola's 1998 addendum and its documentation clarification,
+  37 items, attached to the part PDFs as margin comments beside the passages they concern
+  and listed by section in the directory's README. Comparing them with the manual shows the
+  addendum naming the wrong page for one PGA pin correction, the two documents disagreeing
+  on which write-back slot a known fault duplicates, and eight items already present in
+  this revision of the manual.
 
 Every AC, DC and power value is corroborated by a second, independent reading of the page,
 and every thermal example is recomputed from the manual's own equations. That found **the
@@ -225,7 +231,7 @@ row the table does not have.
 ## Source documents
 
 These are third-party copyrighted manuals and are **not tracked here** — `.gitignore`
-excludes every PDF in the repository root permanently. To reproduce or verify any of the
+excludes every PDF in the repository root permanently, and the one text file named below. To reproduce or verify any of the
 derived material, place your own copies in the repository root and check them against:
 
 | File name | Size (bytes) | SHA-256 |
@@ -237,6 +243,8 @@ derived material, place your own copies in the repository root and check them ag
 | `MC68000UM.pdf` | 11,152,468 | `e41cbe7e14dc7cb853f1185adb1dcd7043d2a2a3f43cdc909e0f6c146007a8e5` |
 | `MC68020UM.pdf` | 3,154,395 | `fbe70a64cd3c15141d2d351b992bc58247875975325714cd53c0dc6f2ebfdea8` |
 | `MC68040UM.pdf` | 5,038,397 | `aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894` |
+| `MC68040-User-Manual-Errata.pdf` | 83,697 | `9e1964382f1593a98fb468e71a345f8b2256d7510c85036385a77392e5099a29` |
+| `MC68040DE_D.txt` | 5,697 | `9d2a87ba2c2259253caedff639de63830c51ad9410340868b3060fd5bf9fd987` |
 
 ```sh
 sha256sum -c <<'EOF'
@@ -247,6 +255,8 @@ bb8cbc5262212a431ecb56fd4e5ba6334ecdc5f5ff996bedd729180c91700f2c  MC68881UM.pdf
 e41cbe7e14dc7cb853f1185adb1dcd7043d2a2a3f43cdc909e0f6c146007a8e5  MC68000UM.pdf
 fbe70a64cd3c15141d2d351b992bc58247875975325714cd53c0dc6f2ebfdea8  MC68020UM.pdf
 aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894  MC68040UM.pdf
+9e1964382f1593a98fb468e71a345f8b2256d7510c85036385a77392e5099a29  MC68040-User-Manual-Errata.pdf
+9d2a87ba2c2259253caedff639de63830c51ad9410340868b3060fd5bf9fd987  MC68040DE_D.txt
 EOF
 ```
 
@@ -261,6 +271,8 @@ Editions, for identification:
 | `MC68000UM.pdf` | M68000 8-/16-/32-Bit Microprocessors User's Manual | `M68000UM/AD` Rev. 5, Ninth Edition, © 1993 Motorola; printed 10/93 | 216 |
 | `MC68020UM.pdf` | MC68020/MC68EC020 Microprocessors User's Manual | First Edition, © 1992 Motorola; reprinted by Freescale, distilled 9/95 | 306 |
 | `MC68040UM.pdf` | M68040 User's Manual | `M68040UM/AD`, © 1990 Motorola, revised 1992 and 1993; reprinted by Freescale, appendices A and B stamped REV2.3, 1/2000 | 442 |
+| `MC68040-User-Manual-Errata.pdf` | Addendum to MC68040 User Manual | `MC68040UMAD/AD`, June 22, 1998 | 5 |
+| `MC68040DE_D.txt` | Documentation Clarification for MC68040 (2E42K mask set), MC68EC040 & MC68LC040 (2E71M mask set) | undated, plain text, Rev. A change history | — |
 
 A checksum mismatch does not necessarily mean the wrong manual — these scans circulate in
 several distinct digitisations. It does mean page numbers and bookmark offsets in the split

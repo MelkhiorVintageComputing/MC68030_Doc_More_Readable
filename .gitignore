@@ -14,5 +14,9 @@
 # Any other PDF dropped in the repository root is a source document too.
 /*.pdf
 
+# The MC68040 documentation clarification ships as plain text; it is a source
+# document like the PDFs and is not tracked either.
+/MC68040DE_D.txt
+
 __pycache__/
 *.pyc

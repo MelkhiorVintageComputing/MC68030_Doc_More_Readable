@@ -339,6 +339,15 @@ def main():
     print('total %d pages (source has 442), %d bookmarks (source has %d)'
           % (total, nmarks, len(outline)))
 
+    # Rebuilding the parts drops the published errata attached to them.
+    errata = os.path.join(HERE, 'make-errata.py')
+    if all(os.path.exists(os.path.join(os.path.dirname(HERE), f))
+           for f in ('MC68040-User-Manual-Errata.pdf', 'MC68040DE_D.txt')):
+        sys.stdout.flush()
+        subprocess.run([sys.executable, errata], check=True)
+    else:
+        print('errata documents not found - parts left without their comments')
+
 
 if __name__ == '__main__':
     if not os.path.exists(SRC):
