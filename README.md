@@ -22,7 +22,7 @@ everything here was derived from.
 | [`MC68881UM_split/`](MC68881UM_split/) | MC68881/MC68882 Floating-Point Coprocessor User's Manual | 23 | specification CSVs, redrawn timing figures |
 | [`MC68000UM_split/`](MC68000UM_split/) | M68000 8-/16-/32-Bit Microprocessors User's Manual | 19 | specification CSVs, redrawn timing figures |
 | [`MC68020UM_split/`](MC68020UM_split/) | MC68020/MC68EC020 Microprocessors User's Manual | 18 | specification CSVs, redrawn timing figures |
-| [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked, published errata attached as PDF comments |
+| [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked, published errata attached as PDF comments, pin assignments by package |
 
 ### [`MC68030UM_split/`](MC68030UM_split/README.md) — MC68030 User's Manual
 
@@ -213,6 +213,12 @@ Also here:
   carrying all four parts' limits beside it, since the manual draws each figure once per
   device with the same callouts. Figure 11-2 and Appendix C's four LPSTOP figures get
   pages of their legend or specifications instead of a redrawing.
+- **[`pin-assignments.md`](MC68040UM_split/pin-assignments.md)** — the seven
+  pin-assignment drawings of §12.2 (four pin grid arrays, three 184-pin quad flat packs)
+  as one table by signal, with CSV, read from the text layer and checked against the
+  boundary-scan pin map of §6 and the power-pin tables. It finds the S6 ground-pin fault
+  of the addendum repeated on the quad flat packs' pin 10, and the MC68040V quad flat
+  pack drawing three V<sub>CC</sub> pins its grid array keeps as ground.
 - **The published errata** — Motorola's 1998 addendum and its documentation clarification,
   37 items, attached to the part PDFs as margin comments beside the passages they concern
   and listed by section in the directory's README. Comparing them with the manual shows the

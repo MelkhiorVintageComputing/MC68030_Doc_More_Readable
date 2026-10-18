@@ -122,6 +122,25 @@ heat sink, the airflow and resistances are printed once per block of rows; a blo
 run of speed grades, and its shared values are spread over all of its rows before the
 arithmetic is done.
 
+## The pin assignments
+
+[`pin-assignments.md`](pin-assignments.md) puts the seven pin-assignment drawings of
+§12.2 side by side — four pin grid arrays and three 184-pin quad flat packs, nine columns
+once the MC68EC040V is separated from the MC68040V drawing it shares — with one row per
+signal and the pin carrying it in each package, and marks the active-low signals. The
+data is in [`pin-assignments.csv`](pin-assignments.csv) and
+[`pin-assignment-packages.csv`](pin-assignment-packages.csv).
+
+The drawings are read from the text layer, not by eye, and checked four ways: against
+§6's boundary-scan pin map, which agrees on all 179 MC68040 pins; against the power-pin
+table under each drawing; against the differences between the parts that §1 and the
+appendices describe; and each part's two packages against each other. That confirms the
+addendum's S6 correction — with page 12-4 in place of its 12-5 — and finds the same fault
+on pin 10 in the quad flat pack tables of pages 12-6 and 12-7. The MC68040V quad flat
+pack also moves three ground pins to V<sub>CC</sub>, a change its grid array does not
+make, and both V drawings leave unconnected the `JS0` pin Appendix C lists. Details are
+[in the document](pin-assignments.md#what-the-drawings-show).
+
 ## The redrawn figures
 
 | Figure | Drawn as | |
@@ -183,6 +202,8 @@ What the comparison found:
 * **The addendum names the wrong page for one PGA correction.** It says the tables on pages
   12-2, 12-3 and 12-5 list S6 as Internal Logic GND. Pages 12-2 and 12-3 do; page 12-5
   does not — but page 12-4, the MC68EC040, does, and its drawing shows JS1 at S6.
+  The quad flat pack tables on pages 12-6 and 12-7 make the same mistake with pin 10,
+  which the addendum does not mention ([pin assignments](pin-assignments.md)).
 * **It calls §7.8.2 "Section 8.2"** when saying the bus arbitration examples on pages 7-52
   to 7-58 contain errors.
 * **The two documents disagree on the duplicated write-back.** The clarification's item 11
@@ -519,6 +540,7 @@ python3 make-spec-csv.py        # the five CSVs
 python3 check-spec-csv.py       # re-reads the PDF and checks them
 python3 make-figure-svg.py      # Figures 11-3 to 11-7
 python3 make-figure-pages.py    # the figure pages
+python3 make-pin-assignments.py # the §12.2 pin assignments
 ```
 
 `split-mc68040um.py` needs `pdftk` and `pdftotext`; the others need `mutool` and
