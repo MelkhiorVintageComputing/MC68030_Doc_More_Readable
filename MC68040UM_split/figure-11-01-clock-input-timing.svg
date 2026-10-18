@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" width="1180" height="540"
+     font-family="'DejaVu Sans',Verdana,Arial,sans-serif" role="img"
+     aria-label="M68040 clock input timing diagram: PCLK at twice the BCLK frequency, with cycle times and pulse widths measured at the VM crossing, rise and fall times between VIL and VIH, and the PCLK-to-BCLK skew bounded by two dashed BCLK edges">
+  <title>Figure 11-1. Clock Input Timing Diagram — M68040</title>
+  <style>
+    .wave { stroke:#111; stroke-width:3.2; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+    .alt  { stroke:#111; stroke-width:1.6; fill:none; stroke-dasharray:6 5; }
+    .cons { stroke:#111; stroke-width:0.9; fill:none; opacity:.55; }
+    .tick { stroke:#111; stroke-width:1.6; fill:none; }
+    .dim  { stroke:#111; stroke-width:1.4; fill:none; }
+    .lbl  { fill:#111; font-size:15px; }
+    .sig  { fill:#111; font-size:15px; font-weight:700; }
+    .num  { fill:#111; font-size:14px; font-weight:700; text-anchor:middle; }
+    .disc { stroke:#111; stroke-width:1.5; fill:#fff; }
+    .ah   { fill:#111; }
+    @media (prefers-color-scheme: dark) {
+      .wave,.alt,.cons,.tick,.dim { stroke:#e8e8e8; }
+      .lbl,.sig,.num { fill:#e8e8e8; }
+      .disc { stroke:#e8e8e8; fill:#161616; }
+      .ah { fill:#e8e8e8; }
+    }
+  </style>
+  <!-- Geometry follows the source figure on printed page 11-3. PCLK runs at
+       twice the BCLK frequency, and its rising edge at x=180 is the
+       reference both clocks are measured from. Cycle times and pulse widths
+       are taken at the VM crossing; rise and fall times between the VIL and
+       VIH crossings. Arrowheads are explicit polygons: several rasterisers
+       ignore SVG markers. -->
+
+  <!-- construction lines -->
+  <g class="cons">
+    <line x1="180" y1="70" x2="180" y2="500"/>
+    <line x1="320" y1="120" x2="320" y2="190"/>
+    <line x1="460" y1="70" x2="460" y2="190"/>
+    <line x1="730" y1="105" x2="730" y2="215"/>
+    <line x1="750" y1="105" x2="750" y2="175"/>
+    <line x1="870" y1="105" x2="870" y2="175"/>
+    <line x1="890" y1="105" x2="890" y2="215"/>
+    <line x1="300" y1="190" x2="460" y2="190"/>
+    <line x1="720" y1="170" x2="900" y2="170"/>
+    <line x1="720" y1="210" x2="900" y2="210"/>
+    <line x1="110" y1="330" x2="110" y2="400"/>
+    <line x1="250" y1="330" x2="250" y2="400"/>
+    <line x1="460" y1="400" x2="460" y2="480"/>
+    <line x1="740" y1="400" x2="740" y2="500"/>
+    <line x1="730" y1="330" x2="730" y2="420"/>
+    <line x1="750" y1="330" x2="750" y2="380"/>
+    <line x1="1010" y1="330" x2="1010" y2="380"/>
+    <line x1="1030" y1="330" x2="1030" y2="420"/>
+    <line x1="440" y1="400" x2="740" y2="400"/>
+    <line x1="720" y1="380" x2="1040" y2="380"/>
+    <line x1="720" y1="420" x2="1040" y2="420"/>
+  </g>
+  <text class="lbl" x="372" y="196">V</text><text class="lbl" x="382" y="200" font-size="11">M</text>
+  <text class="lbl" x="795" y="166">V</text><text class="lbl" x="805" y="170" font-size="11">IH</text>
+  <text class="lbl" x="795" y="206">V</text><text class="lbl" x="805" y="210" font-size="11">IL</text>
+  <text class="lbl" x="585" y="406">V</text><text class="lbl" x="595" y="410" font-size="11">M</text>
+  <text class="lbl" x="865" y="376">V</text><text class="lbl" x="875" y="380" font-size="11">IH</text>
+  <text class="lbl" x="865" y="416">V</text><text class="lbl" x="875" y="420" font-size="11">IL</text>
+
+  <!-- PCLK -->
+  <text class="sig" x="20" y="196">PCLK</text>
+  <path class="wave" d="M 70,230 L 160,230 L 200,150 L 300,150 L 340,230 L 440,230 L 480,150
+                        L 580,150 L 620,230 L 720,230 L 760,150 L 860,150 L 900,230
+                        L 1000,230 L 1040,150 L 1140,150"/>
+
+  <!-- BCLK, with the two dashed edges that bound its skew from PCLK -->
+  <text class="sig" x="20" y="406">BCLK</text>
+  <path class="alt" d="M 90,440 L 130,360 L 240,360"/>
+  <path class="alt" d="M 200,440 L 230,440 L 270,360"/>
+  <path class="wave" d="M 70,440 L 160,440 L 200,360 L 440,360 L 480,440 L 720,440
+                        L 760,360 L 1000,360 L 1040,440 L 1140,440"/>
+
+  <!-- threshold ticks on each measured crossing -->
+  <g class="tick">
+    <line x1="173" y1="190" x2="187" y2="190"/><line x1="313" y1="190" x2="327" y2="190"/>
+    <line x1="453" y1="190" x2="467" y2="190"/>
+    <line x1="723" y1="210" x2="737" y2="210"/><line x1="743" y1="170" x2="757" y2="170"/>
+    <line x1="863" y1="170" x2="877" y2="170"/><line x1="883" y1="210" x2="897" y2="210"/>
+    <line x1="103" y1="400" x2="117" y2="400"/><line x1="173" y1="400" x2="187" y2="400"/>
+    <line x1="243" y1="400" x2="257" y2="400"/><line x1="453" y1="400" x2="467" y2="400"/>
+    <line x1="733" y1="400" x2="747" y2="400"/>
+    <line x1="723" y1="420" x2="737" y2="420"/><line x1="743" y1="380" x2="757" y2="380"/>
+    <line x1="1003" y1="380" x2="1017" y2="380"/><line x1="1023" y1="420" x2="1037" y2="420"/>
+  </g>
+
+  <!-- 1 : PCLK cycle time -->
+  <line class="dim" x1="180" y1="78" x2="460" y2="78"/>
+  <path class="ah" d="M180,78 L189,73.5 L189,82.5 Z"/><path class="ah" d="M460,78 L451,73.5 L451,82.5 Z"/>
+  <circle class="disc" cx="320" cy="78" r="14"/><text class="num" x="320" y="83">1</text>
+
+  <!-- 4A, 4B : PCLK pulse widths high and low -->
+  <line class="dim" x1="180" y1="118" x2="320" y2="118"/>
+  <path class="ah" d="M180,118 L189,113.5 L189,122.5 Z"/><path class="ah" d="M320,118 L311,113.5 L311,122.5 Z"/>
+  <circle class="disc" cx="250" cy="118" r="14"/><text class="num" x="250" y="123">4A</text>
+  <line class="dim" x1="320" y1="118" x2="460" y2="118"/>
+  <path class="ah" d="M320,118 L329,113.5 L329,122.5 Z"/><path class="ah" d="M460,118 L451,113.5 L451,122.5 Z"/>
+  <circle class="disc" cx="390" cy="118" r="14"/><text class="num" x="390" y="123">4B</text>
+
+  <!-- 2 : PCLK rise time, 3 : PCLK fall time (arrows approach from outside) -->
+  <line class="dim" x1="695" y1="113" x2="730" y2="113"/><path class="ah" d="M730,113 L721,108.5 L721,117.5 Z"/>
+  <line class="dim" x1="785" y1="113" x2="750" y2="113"/><path class="ah" d="M750,113 L759,108.5 L759,117.5 Z"/>
+  <circle class="disc" cx="800" cy="113" r="14"/><text class="num" x="800" y="118">2</text>
+  <line class="dim" x1="835" y1="113" x2="870" y2="113"/><path class="ah" d="M870,113 L861,108.5 L861,117.5 Z"/>
+  <line class="dim" x1="925" y1="113" x2="890" y2="113"/><path class="ah" d="M890,113 L899,108.5 L899,117.5 Z"/>
+  <circle class="disc" cx="940" cy="113" r="14"/><text class="num" x="940" y="118">3</text>
+
+  <!-- 10 : PCLK to BCLK skew, either way -->
+  <line class="dim" x1="110" y1="330" x2="180" y2="330"/>
+  <path class="ah" d="M110,330 L119,325.5 L119,334.5 Z"/><path class="ah" d="M180,330 L171,325.5 L171,334.5 Z"/>
+  <circle class="disc" cx="80" cy="330" r="14"/><text class="num" x="80" y="335">10</text>
+  <line class="dim" x1="180" y1="330" x2="250" y2="330"/>
+  <path class="ah" d="M180,330 L189,325.5 L189,334.5 Z"/><path class="ah" d="M250,330 L241,325.5 L241,334.5 Z"/>
+  <circle class="disc" cx="280" cy="330" r="14"/><text class="num" x="280" y="335">10</text>
+
+  <!-- 6 : BCLK rise time, 7 : BCLK fall time -->
+  <line class="dim" x1="695" y1="330" x2="730" y2="330"/><path class="ah" d="M730,330 L721,325.5 L721,334.5 Z"/>
+  <line class="dim" x1="785" y1="330" x2="750" y2="330"/><path class="ah" d="M750,330 L759,325.5 L759,334.5 Z"/>
+  <circle class="disc" cx="800" cy="330" r="14"/><text class="num" x="800" y="335">6</text>
+  <line class="dim" x1="975" y1="330" x2="1010" y2="330"/><path class="ah" d="M1010,330 L1001,325.5 L1001,334.5 Z"/>
+  <line class="dim" x1="1065" y1="330" x2="1030" y2="330"/><path class="ah" d="M1030,330 L1039,325.5 L1039,334.5 Z"/>
+  <circle class="disc" cx="1080" cy="330" r="14"/><text class="num" x="1080" y="335">7</text>
+
+  <!-- 8A, 8B : BCLK pulse widths, 5 : BCLK cycle time -->
+  <line class="dim" x1="180" y1="472" x2="460" y2="472"/>
+  <path class="ah" d="M180,472 L189,467.5 L189,476.5 Z"/><path class="ah" d="M460,472 L451,467.5 L451,476.5 Z"/>
+  <circle class="disc" cx="320" cy="472" r="14"/><text class="num" x="320" y="477">8A</text>
+  <line class="dim" x1="460" y1="472" x2="740" y2="472"/>
+  <path class="ah" d="M460,472 L469,467.5 L469,476.5 Z"/><path class="ah" d="M740,472 L731,467.5 L731,476.5 Z"/>
+  <circle class="disc" cx="600" cy="472" r="14"/><text class="num" x="600" y="477">8B</text>
+  <line class="dim" x1="180" y1="508" x2="740" y2="508"/>
+  <path class="ah" d="M180,508 L189,503.5 L189,512.5 Z"/><path class="ah" d="M740,508 L731,503.5 L731,512.5 Z"/>
+  <circle class="disc" cx="460" cy="508" r="14"/><text class="num" x="460" y="513">5</text>
+</svg>

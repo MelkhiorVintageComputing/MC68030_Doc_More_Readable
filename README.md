@@ -1,11 +1,12 @@
 # Motorola M68000 documentation — split and extracted
 
-Six Motorola manuals, each broken into one PDF per section so the parts can be opened
-and navigated on their own, with a markdown index describing every part. Five of them
+Seven Motorola manuals, each broken into one PDF per section so the parts can be opened
+and navigated on their own, with a markdown index describing every part. Six of them
 carry further extracted material: a per-processor instruction matrix and a condition-code
 reference for the programmer's reference manual, and machine-readable electrical
 specifications plus redrawn timing diagrams for the MC68030 data sheet, the
-MC68881/MC68882 manual, the M68000 user's manual and the MC68020 user's manual.
+MC68881/MC68882 manual, the M68000 user's manual and the MC68020 and M68040 user's
+manuals.
 
 **The source PDFs are not in this repository** and never will be — see
 [Source documents](#source-documents) below for how to identify the exact editions
@@ -21,6 +22,7 @@ everything here was derived from.
 | [`MC68881UM_split/`](MC68881UM_split/) | MC68881/MC68882 Floating-Point Coprocessor User's Manual | 23 | specification CSVs, redrawn timing figures |
 | [`MC68000UM_split/`](MC68000UM_split/) | M68000 8-/16-/32-Bit Microprocessors User's Manual | 19 | specification CSVs, redrawn timing figures |
 | [`MC68020UM_split/`](MC68020UM_split/) | MC68020/MC68EC020 Microprocessors User's Manual | 18 | specification CSVs, redrawn timing figures |
+| [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked |
 
 ### [`MC68030UM_split/`](MC68030UM_split/README.md) — MC68030 User's Manual
 
@@ -191,6 +193,35 @@ altogether. And the AC table names the acknowledge signals collectively as **`DS
 Symbol font's *approximately equal* — ten times, defining it nowhere, where the other 454
 occurrences in the manual write `DSACK0` and `DSACK1` out in full.
 
+### [`MC68040UM_split/`](MC68040UM_split/README.md) — M68040 User's Manual
+
+The 442-page manual for the MC68040 and its four variants — the MC68LC040 (no FPU), the
+MC68EC040 (no FPU, no MMU) and the 3.3 V MC68040V and MC68EC040V — as **22 PDFs**. Like the
+MC68020 manual it has a real text layer and an outline of its own; its 333 bookmarks are
+carried through and verified, and 237 figure and table captions added. The concatenated
+text of the parts is byte-for-byte the whole manual's.
+
+Also here:
+
+- **[`ac-electrical-specifications.csv`](MC68040UM_split/ac-electrical-specifications.csv)**
+  — the clock, output and input AC timing of **all four device sections** (§11 and
+  Appendices A, B and C), 852 limits, long-form because the parts are graded differently and
+  only the MC68040 distinguishes large- and small-buffer outputs; with the notes, DC tables,
+  maximum ratings, power dissipation, and the worked thermal examples of §11.9 in four more
+  CSVs.
+- **Six timing figures** — Figures 11-1 and 11-3 to 11-7 as scalable SVG, each with a page
+  carrying all four parts' limits beside it, since the manual draws each figure once per
+  device with the same callouts. Figure 11-2 and Appendix C's four LPSTOP figures get
+  pages of their legend or specifications instead of a redrawing.
+
+Every AC, DC and power value is corroborated by a second, independent reading of the page,
+and every thermal example is recomputed from the manual's own equations. That found **the
+leakage-current limits printed without their minus signs**, the MC68EC040's leakage limits
+printed in **milliamps rather than microamps**, an output note naming the wrong
+specifications, and **eight arithmetic errors in the thermal tables** — including a block of
+Table 11-3 whose rows carry each other's results, and one carrying the results for a 9.4 W
+row the table does not have.
+
 ## Source documents
 
 These are third-party copyrighted manuals and are **not tracked here** — `.gitignore`
@@ -205,6 +236,7 @@ derived material, place your own copies in the repository root and check them ag
 | `MC68881UM.pdf` | 9,440,147 | `bb8cbc5262212a431ecb56fd4e5ba6334ecdc5f5ff996bedd729180c91700f2c` |
 | `MC68000UM.pdf` | 11,152,468 | `e41cbe7e14dc7cb853f1185adb1dcd7043d2a2a3f43cdc909e0f6c146007a8e5` |
 | `MC68020UM.pdf` | 3,154,395 | `fbe70a64cd3c15141d2d351b992bc58247875975325714cd53c0dc6f2ebfdea8` |
+| `MC68040UM.pdf` | 5,038,397 | `aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894` |
 
 ```sh
 sha256sum -c <<'EOF'
@@ -214,6 +246,7 @@ d0de2af8cb4e806bc1d2f776baf1adb42174243167dcf9a6ed64d53cd812084e  MC68030EC.pdf
 bb8cbc5262212a431ecb56fd4e5ba6334ecdc5f5ff996bedd729180c91700f2c  MC68881UM.pdf
 e41cbe7e14dc7cb853f1185adb1dcd7043d2a2a3f43cdc909e0f6c146007a8e5  MC68000UM.pdf
 fbe70a64cd3c15141d2d351b992bc58247875975325714cd53c0dc6f2ebfdea8  MC68020UM.pdf
+aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894  MC68040UM.pdf
 EOF
 ```
 
@@ -227,6 +260,7 @@ Editions, for identification:
 | `MC68881UM.pdf` | MC68881/MC68882 Floating-Point Coprocessor User's Manual | Second Edition, © 1989 Motorola, published by Prentice-Hall; reprinted 12/93 | 409 |
 | `MC68000UM.pdf` | M68000 8-/16-/32-Bit Microprocessors User's Manual | `M68000UM/AD` Rev. 5, Ninth Edition, © 1993 Motorola; printed 10/93 | 216 |
 | `MC68020UM.pdf` | MC68020/MC68EC020 Microprocessors User's Manual | First Edition, © 1992 Motorola; reprinted by Freescale, distilled 9/95 | 306 |
+| `MC68040UM.pdf` | M68040 User's Manual | `M68040UM/AD`, © 1990 Motorola, revised 1992 and 1993; reprinted by Freescale, appendices A and B stamped REV2.3, 1/2000 | 442 |
 
 A checksum mismatch does not necessarily mean the wrong manual — these scans circulate in
 several distinct digitisations. It does mean page numbers and bookmark offsets in the split

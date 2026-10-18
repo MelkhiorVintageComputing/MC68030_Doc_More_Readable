@@ -1,0 +1,47 @@
+device,pdf_page,printed_page,condition,part_or_mode,grade,watts
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Small Unterminated, IOL = IOH = 5 mA",25,4.9
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Small Unterminated, IOL = IOH = 5 mA",33,6.2
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Small Unterminated, IOL = IOH = 5 mA",40,7.2
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Unterminated, IOL = IOH = 5 mA",25,5.1
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Unterminated, IOL = IOH = 5 mA",33,6.6
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Unterminated, IOL = IOH = 5 mA",40,7.7
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Terminated, 50 Ω, 2.5 V, IOL = IOH = 55 mA",25,6.5
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Terminated, 50 Ω, 2.5 V, IOL = IOH = 55 mA",33,8.0
+MC68040,330,11-2,"Worst Case (VCC = 5.25 V , TA = 0°C)","Large Terminated, 50 Ω, 2.5 V, IOL = IOH = 55 mA",40,9.1
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Small,25,3.0
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Small,33,4.1
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Small,40,4.5
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Large Unterminated,25,3.3
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Large Unterminated,33,4.4
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*",Large Unterminated,40,4.8
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*","Large Terminated, 50 Ω, 2.5 V",25,4.7
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*","Large Terminated, 50 Ω, 2.5 V",33,5.8
+MC68040,330,11-2,"Typical Values (VCC = 5 V, TJ = 90°C)*","Large Terminated, 50 Ω, 2.5 V",40,6.2
+MC68LC040,368,A-8,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,20,3.2
+MC68LC040,368,A-8,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,25,3.9
+MC68LC040,368,A-8,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,33,4.9
+MC68LC040,368,A-8,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,40,5.5
+MC68LC040,368,A-8,"Typical Values (VCC = 5 V, TA = 25°C)*",,20,2.0
+MC68LC040,368,A-8,"Typical Values (VCC = 5 V, TA = 25°C)*",,25,2.4
+MC68LC040,368,A-8,"Typical Values (VCC = 5 V, TA = 25°C)*",,33,3.0
+MC68LC040,368,A-8,"Typical Values (VCC = 5 V, TA = 25°C)*",,40,3.5
+MC68EC040,388,B-12,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,20,3.2
+MC68EC040,388,B-12,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,25,3.9
+MC68EC040,388,B-12,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,33,4.9
+MC68EC040,388,B-12,"Maximum Values (VCC = 5.25 V, TA = 0°C)",,40,5.5
+MC68EC040,388,B-12,"Typical Values (VCC = 5 V, TA = 25°C)*",,20,2.0
+MC68EC040,388,B-12,"Typical Values (VCC = 5 V, TA = 25°C)*",,25,2.4
+MC68EC040,388,B-12,"Typical Values (VCC = 5 V, TA = 25°C)*",,33,3.0
+MC68EC040,388,B-12,"Typical Values (VCC = 5 V, TA = 25°C)*",,40,3.5
+MC68040V/MC68EC040V,416,C-20,"Worst Case (VCC = 3.6 V , TA = 0°C)",MC68040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"Worst Case (VCC = 3.6 V , TA = 0°C)",MC68040V,33,2
+MC68040V/MC68EC040V,416,C-20,"Worst Case (VCC = 3.6 V , TA = 0°C)",MC68EC040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"Worst Case (VCC = 3.6 V , TA = 0°C)",MC68EC040V,33,2
+MC68040V/MC68EC040V,416,C-20,"LPSTOP Mode - No output loads, not driving bus",MC68040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"LPSTOP Mode - No output loads, not driving bus",MC68040V,33,TBD
+MC68040V/MC68EC040V,416,C-20,"LPSTOP Mode - No output loads, not driving bus",MC68EC040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"LPSTOP Mode - No output loads, not driving bus",MC68EC040V,33,TBD
+MC68040V/MC68EC040V,416,C-20,"Typical Values (VCC = 3.3 V, TJ = TBD°C)* - Normal Operation",MC68040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"Typical Values (VCC = 3.3 V, TJ = TBD°C)* - Normal Operation",MC68040V,33,1.5
+MC68040V/MC68EC040V,416,C-20,"Typical Values (VCC = 3.3 V, TJ = TBD°C)* - Normal Operation",MC68EC040V,25,TBD
+MC68040V/MC68EC040V,416,C-20,"Typical Values (VCC = 3.3 V, TJ = TBD°C)* - Normal Operation",MC68EC040V,33,1.5

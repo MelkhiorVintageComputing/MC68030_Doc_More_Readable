@@ -1,0 +1,80 @@
+device,table,pdf_page,printed_page,characteristic,symbol,min,max,value,unit
+MC68040,maximum-ratings,329,11-1,Supply Voltage,VCC,,,–0.3 to +7.0,V
+MC68040,maximum-ratings,329,11-1,Input Voltage,Vin,,,–0.5 to +7.0,V
+MC68040,maximum-ratings,329,11-1,Maximum Operating Junction Temperature,TJ,,,110,°C
+MC68040,maximum-ratings,329,11-1,Minimum Operating Ambient Temperature,TA,,,0,°C
+MC68040,maximum-ratings,329,11-1,Storage Temperature Range,Tstg,,,–55 to 150,°C
+MC68040,thermal,329,11-1,"Thermal Resistance, Junction to Case— PGA Package",θJC,,,3,°C/W
+MC68040,dc,330,11-2,Input High Voltage,VIH,2,VCC,,V
+MC68040,dc,330,11-2,Input Low Voltage,VIL,GND,0.8,,V
+MC68040,dc,330,11-2,Undershoot,—,—,0.8,,V
+MC68040,dc,330,11-2,"Input Leakage Current @ 0.5/2.4 V AVEC, BCLK, BG, CDIS , MDIS, IPLx, PCLK, RSTI, SCx, TBI, TLNx , TCI , TCK, TEA",Iin,20,20,,µA
+MC68040,dc,330,11-2,"Hi-Z (Off-State) Leakage Current @ 0.5/2.4 V An, BB, CIOUT , Dn, LOCK, LOCKE, R/ W, SIZx, TA, TDO, TIP, TMx, TLNx, TS, TTx, UPAx",ITSI,20,20,,µA
+MC68040,dc,330,11-2,"Signal Low Input Current, VIL = 0.8 V TMS, TDI, TRST",IIL,–1.1,–0.18,,mA
+MC68040,dc,330,11-2,"Signal High Input Current, VIH = 2.0 V TMS, TDI, TRST",IIH,–0.94,–0.16,,mA
+MC68040,dc,330,11-2,"Output High Voltage, IOH = 5 mA (Small Buffer Mode)",VOH,2.4,—,,V
+MC68040,dc,330,11-2,"Output Low Voltage, IOL = 5 mA (Small Buffer Mode)",VOL,—,0.5,,V
+MC68040,dc,330,11-2,"Output High Voltage, IOH = 55 mA (Large Buffer Mode)",VOH,2.4,—,,V
+MC68040,dc,330,11-2,"Output Low Voltage, IOL = 55 mA (Large Buffer Mode)",VOL,—,0.5,,V
+MC68040,dc,330,11-2,"Capacitance*, Vin = 0 V, f = 1 MHz",Cin,—,25,,pF
+MC68LC040,maximum-ratings,367,A-7,Supply Voltage,VCC,,,–0.3 to +7.0,V
+MC68LC040,maximum-ratings,367,A-7,Input Voltage,Vin,,,–0.5 to +7.0,V
+MC68LC040,maximum-ratings,367,A-7,Maximum Operating Junction Temperature,TJ,,,110,°C
+MC68LC040,maximum-ratings,367,A-7,Minimum Operating Ambient Temperature,TA,,,0,°C
+MC68LC040,maximum-ratings,367,A-7,Storage Temperature Range,Tstg,,,–55 to 150,°C
+MC68LC040,thermal,367,A-7,"Thermal Resistance, Junction to Case— PGA Package",θJC,,,3,°C/W
+MC68LC040,dc,368,A-8,Input High Voltage,VIH,2,VCC,,V
+MC68LC040,dc,368,A-8,Input Low Voltage,VIL,GND,0.8,,V
+MC68LC040,dc,368,A-8,Undershoot,—,—,0.8,,V
+MC68LC040,dc,368,A-8,"Input Leakage Current @ 0.5/2.4 V AVEC, BCLK, BG, CDIS, MDIS, IPLÅ, PCLK, RSTI, SCx, TBI, TLNx, TCI, TCK, TEA",Iin,20,20,,µA
+MC68LC040,dc,368,A-8,"Hi-Z (Off-State) Leakage Current @ 0.5/2.4 V An, BB, CIOUT, Dn, LOCK, LOCKE, R/W, SIZx, TA, TDO, TIP, TMx, TLNx, TS, TTx, UPAx",ITSI,20,20,,µA
+MC68LC040,dc,368,A-8,"Signal Low Input Current, VIL = 0.8 V TMS, TDI, TRST",IIL,–1.1,–0.18,,mA
+MC68LC040,dc,368,A-8,"Signal High Input Current, VIH= 2.0 V TMS, TDI, TRST",IIH,–0.94,–0.16,,mA
+MC68LC040,dc,368,A-8,"Output High Voltage, IOH=5mA(SmallBufferMode)",VOH,2.4,—,,V
+MC68LC040,dc,368,A-8,"Output Low Voltage, IOL = 5 mA (Small Buffer Mode)",VOL,—,0.5,,V
+MC68LC040,dc,368,A-8,"Output High Voltage, IOH = 55 mA (Large Buffer Mode)",VOH,2.4,—,,V
+MC68LC040,dc,368,A-8,"Output Low Voltage, IOL = 55 mA (Large Buffer Mode)",VOL,—,0.5,,V
+MC68LC040,dc,368,A-8,"Capacitance*, Vin = 0 V, f = 1 MHz",Cin,—,25,,pF
+MC68EC040,maximum-ratings,387,B-11,Supply Voltage,VCC,,,–0.3 to +7.0,V
+MC68EC040,maximum-ratings,387,B-11,Input Voltage,Vin,,,–0.5 to +7.0,V
+MC68EC040,maximum-ratings,387,B-11,Maximum Operating Junction Temperature,TJ,,,110,°C
+MC68EC040,maximum-ratings,387,B-11,Minimum Operating Ambient Temperature,TA,,,0,°C
+MC68EC040,maximum-ratings,387,B-11,Storage Temperature Range,Tstg,,,–55 to 150,°C
+MC68EC040,thermal,387,B-11,"Thermal Resistance, Junction to Case— PGA Package",θJC,,,3,°C/W
+MC68EC040,dc,388,B-12,Input High Voltage,VIH,2,VCC,,V
+MC68EC040,dc,388,B-12,Input Low Voltage,VIL,GND,0.8,,V
+MC68EC040,dc,388,B-12,Undershoot,—,—,0.8,,V
+MC68EC040,dc,388,B-12,"Input Leakage Current @ 0.5–2.4 V AVEC, BCLK, BG, CDIS, IPLÅ, PCLK, RSTI, SCx, TBI, TLNx, TCI, TCK, TEA",Iin,20,20,,mA
+MC68EC040,dc,388,B-12,"Hi-Z (Off-State) Leakage Current @ 0.5–2.4 V An, BB, CIOUT, Dn, LOCK, LOCKE, R/W, SIZx, TA, TDO, TIP, TMx, TLNx, TS, TTx, UPAx",ITSI,20,20,,mA
+MC68EC040,dc,388,B-12,"Signal Low Input Current, VIL = 0.8 V TMS, TDI, TRST",IIL,–1.1,–0.18,,mA
+MC68EC040,dc,388,B-12,"Signal High Input Current, VIH= 2.0 V TMS, TDI, TRST",IIH,–0.94,–0.16,,mA
+MC68EC040,dc,388,B-12,"Output High Voltage, IOH=5mA",VOH,2.4,—,,V
+MC68EC040,dc,388,B-12,"Output Low Voltage, IOL = 5 mA",VOL,—,0.5,,V
+MC68EC040,dc,388,B-12,"Capacitance*, Vin= 0 V, f = 1 MHz",Cin,—,25,,pF
+MC68040V/MC68EC040V,maximum-ratings,415,C-19,Supply Voltage,VCC,,,–0.3 to +3.6,V
+MC68040V/MC68EC040V,maximum-ratings,415,C-19,Input Voltage,Vin,,,–0.5 to +5.5,V
+MC68040V/MC68EC040V,maximum-ratings,415,C-19,Maximum Operating Junction Temperature,TJ,,,TBD,°C
+MC68040V/MC68EC040V,maximum-ratings,415,C-19,Minimum Operating Ambient Temperature,TA,,,0,°C
+MC68040V/MC68EC040V,maximum-ratings,415,C-19,Storage Temperature Range,Tstg,,,–55 to 150,°C
+MC68040V/MC68EC040V,thermal,415,C-19,"Thermal Resistance, Junction to Case— PGA Package",θJC,,,3,°C/W
+MC68040V/MC68EC040V,thermal,415,C-19,"Thermal Resistance, Junction to Case— Surface Mount Package",θJC,,,TBD,°C/W
+MC68040V/MC68EC040V,dc,416,C-20,Input High Voltage,VIH,2,5.5,,V
+MC68040V/MC68EC040V,dc,416,C-20,Input Low Voltage,VIL,GND,0.8,,V
+MC68040V/MC68EC040V,dc,416,C-20,Overshoot,—,—,TBD,,V
+MC68040V/MC68EC040V,dc,416,C-20,"Input Leakage Current @ 0.5/2.4 V During Normal Operation Only 1 AVEC, BCLK, BG, CDIS , MDIS , IPLx, RSTI, SCx, TBI, TLNx, TCI, TCK, TEA",Iin,TBD,TBD,,µA
+MC68040V/MC68EC040V,dc,416,C-20,"Hi-Z (Off-State) Leakage Current @ 0.5/2.4 V During Normal Operation An, BB, CIOUT, Dn, LOCK, LOCKE, R/W, SIZx, TA, TDO, TIP, TMx, TLNx, TS, TTx, UPAx",ITSI,TBD,TBD,,µA
+MC68040V/MC68EC040V,dc,416,C-20,"Signal Low Input Current, VIL = 0.8 V TMS, TDI",IIL,TBD,TBD,,mA
+MC68040V/MC68EC040V,dc,416,C-20,"Signal High Input Current, VIH = 2.0 V TMS, TDI",IIH,TBD,TBD,,mA
+MC68040V/MC68EC040V,dc,416,C-20,Output High Voltage IOH = 5ma,VOH,2.4,—,,V
+MC68040V/MC68EC040V,dc,416,C-20,Output Low Voltage IOL = 5ma,VOL,—,0.5,,V
+MC68040V/MC68EC040V,dc,416,C-20,"Capacitance2, Vin = 0 V, f = 1 MHz",Cin,—,TBD,,pF
+MC68040V/MC68EC040V,jtag-dc,413,C-17,Input High Voltage,VIH,2,5.5,,V
+MC68040V/MC68EC040V,jtag-dc,413,C-17,Input Low Voltage,VIL,GND,0.8,,V
+MC68040V/MC68EC040V,jtag-dc,413,C-17,Overshoot,—,—,TBD,,V
+MC68040V/MC68EC040V,jtag-dc,413,C-17,TCK Input Leakage Current @ 0.5–2.4 V,Iin,TBD,TBD,,µA
+MC68040V/MC68EC040V,jtag-dc,413,C-17,TDO Hi-Z (Off-State) Leakage Current @ 0.5–2.4 V,ITST,TBD,TBD,,µA
+MC68040V/MC68EC040V,jtag-dc,413,C-17,"Signal Low Input Current, VIL = 0.8 V TMS, TDI",IL,TBD,TBD,,mA
+MC68040V/MC68EC040V,jtag-dc,413,C-17,"Signal High Input Current, VIH = 2.0 V TMS, TDI",IH,TBD,TBD,,mA
+MC68040V/MC68EC040V,jtag-dc,413,C-17,TDO Output High Voltage IOH = 5ma,VOH,2.4,—,,V
+MC68040V/MC68EC040V,jtag-dc,413,C-17,TDO Output Low Voltage IOL = 5ma,VOL,—,0.5,,V
+MC68040V/MC68EC040V,jtag-dc,413,C-17,"Capacitance*, Vin = 0 V, f = 1 MHz",Cin,—,TBD,,pF

@@ -1,0 +1,853 @@
+device,table,pdf_page,printed_page,num,footnotes,characteristic,grade,buffer,min,max,unit
+MC68040,clock,331,11-3,,,Frequency of Operation,25,,20,25,MHz
+MC68040,clock,331,11-3,,,Frequency of Operation,33,,20,33,MHz
+MC68040,clock,331,11-3,,,Frequency of Operation,40,,20,40,MHz
+MC68040,clock,331,11-3,1,,PCLK Cycle Time,25,,20,25,ns
+MC68040,clock,331,11-3,1,,PCLK Cycle Time,33,,15,25,ns
+MC68040,clock,331,11-3,1,,PCLK Cycle Time,40,,12.5,25,ns
+MC68040,clock,331,11-3,2,,PCLK Rise Time,25,,—,1.7,ns
+MC68040,clock,331,11-3,2,,PCLK Rise Time,33,,—,1.7,ns
+MC68040,clock,331,11-3,2,,PCLK Rise Time,40,,—,1.5,ns
+MC68040,clock,331,11-3,3,,PCLK Fall Time,25,,—,1.6,ns
+MC68040,clock,331,11-3,3,,PCLK Fall Time,33,,—,1.6,ns
+MC68040,clock,331,11-3,3,,PCLK Fall Time,40,,—,1.5,ns
+MC68040,clock,331,11-3,4,,PCLK Duty Cycle Measured at 1.5 V,25,,47.50,52.50,%
+MC68040,clock,331,11-3,4,,PCLK Duty Cycle Measured at 1.5 V,33,,46.67,53.33,%
+MC68040,clock,331,11-3,4,,PCLK Duty Cycle Measured at 1.5 V,40,,46.00,54.00,%
+MC68040,clock,331,11-3,4a,*,PCLK Pulse Width High Measured at 1.5 V,25,,9.50,10.50,ns
+MC68040,clock,331,11-3,4a,*,PCLK Pulse Width High Measured at 1.5 V,33,,7,8,ns
+MC68040,clock,331,11-3,4a,*,PCLK Pulse Width High Measured at 1.5 V,40,,5.75,6.75,ns
+MC68040,clock,331,11-3,4b,*,PCLK Pulse Width Low Measured at 1.5 V,25,,9.50,10.50,ns
+MC68040,clock,331,11-3,4b,*,PCLK Pulse Width Low Measured at 1.5 V,33,,7,8,ns
+MC68040,clock,331,11-3,4b,*,PCLK Pulse Width Low Measured at 1.5 V,40,,5.75,6.75,ns
+MC68040,clock,331,11-3,5,,BCLK Cycle Time,25,,40,60,ns
+MC68040,clock,331,11-3,5,,BCLK Cycle Time,33,,30,60,ns
+MC68040,clock,331,11-3,5,,BCLK Cycle Time,40,,25,50,ns
+MC68040,clock,331,11-3,"6,7",,BCLK Rise and Fall Time,25,,—,4,ns
+MC68040,clock,331,11-3,"6,7",,BCLK Rise and Fall Time,33,,—,3,ns
+MC68040,clock,331,11-3,"6,7",,BCLK Rise and Fall Time,40,,—,3,ns
+MC68040,clock,331,11-3,8,,BCLK Duty Cycle Measured at 1.5 V,25,,40,60,%
+MC68040,clock,331,11-3,8,,BCLK Duty Cycle Measured at 1.5 V,33,,40,60,%
+MC68040,clock,331,11-3,8,,BCLK Duty Cycle Measured at 1.5 V,40,,40,60,%
+MC68040,clock,331,11-3,8a,*,BCLK Pulse Width High Measured at 1.5 V,25,,16,24,ns
+MC68040,clock,331,11-3,8a,*,BCLK Pulse Width High Measured at 1.5 V,33,,12,18,ns
+MC68040,clock,331,11-3,8a,*,BCLK Pulse Width High Measured at 1.5 V,40,,10,15,ns
+MC68040,clock,331,11-3,8b,*,BCLK Pulse Width Low Measured at 1.5 V,25,,16,24,ns
+MC68040,clock,331,11-3,8b,*,BCLK Pulse Width Low Measured at 1.5 V,33,,12,18,ns
+MC68040,clock,331,11-3,8b,*,BCLK Pulse Width Low Measured at 1.5 V,40,,10,15,ns
+MC68040,clock,331,11-3,9,,"PCLK, BCLK Frequency Stability",25,,—,1000,ppm
+MC68040,clock,331,11-3,9,,"PCLK, BCLK Frequency Stability",33,,—,1000,ppm
+MC68040,clock,331,11-3,9,,"PCLK, BCLK Frequency Stability",40,,—,1000,ppm
+MC68040,clock,331,11-3,10,,PCLK to BCLK Skew,25,,—,9,ns
+MC68040,clock,331,11-3,10,,PCLK to BCLK Skew,33,,—,n/a,ns
+MC68040,clock,331,11-3,10,,PCLK to BCLK Skew,40,,—,n/a,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",25,large,9,21,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",25,small,9,30,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",33,large,6.50,18,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",33,small,6.50,25,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",40,large,5.25,16,ns
+MC68040,output,332,11-4,11,3,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLN, TMx, TTx, UPAx Valid",40,small,5.25,24,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),25,large,9,—,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),25,small,9,—,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),33,large,6.50,—,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),33,small,6.50,—,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),40,large,5.25,—,ns
+MC68040,output,332,11-4,12,,BCLK to Output Invalid (Output Hold),40,small,5.25,—,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,25,large,9,21,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,25,small,9,30,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,33,large,6.50,18,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,33,small,6.50,25,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,40,large,5.25,16,ns
+MC68040,output,332,11-4,13,,BCLK to TS Valid,40,small,5.25,24,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,25,large,9,21,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,25,small,9,30,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,33,large,6.50,18,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,33,small,6.50,25,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,40,large,5.25,17,ns
+MC68040,output,332,11-4,14,,BCLK to TIP Valid,40,small,5.25,24,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,25,large,9,23,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,25,small,9,32,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,33,large,6.50,20,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,33,small,6.50,27,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,40,large,5.25,18,ns
+MC68040,output,332,11-4,18,4,BCLK to Data Out Valid,40,small,5.25,26,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),25,large,9,—,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),25,small,9,—,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),33,large,6.50,—,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),33,small,6.50,—,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),40,large,5.25,—,ns
+MC68040,output,332,11-4,19,4,BCLK to Data Out Invalid (Output Hold),40,small,5.25,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,25,large,9,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,25,small,9,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,33,large,6.50,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,33,small,6.50,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,40,large,5.25,—,ns
+MC68040,output,332,11-4,20,"3,4",BCLK to Output Low Impedance,40,small,5.25,—,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,25,large,9,20,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,25,small,9,20,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,33,large,6.50,17,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,33,small,6.50,17,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,40,large,5.25,16,ns
+MC68040,output,332,11-4,21,5,BCLK to Data-Out High Impedance,40,small,5.25,16,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,25,large,19,31,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,25,small,19,40,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,33,large,14,26,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,33,small,14,33,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,40,large,13,25,ns
+MC68040,output,332,11-4,26,3,BCLK to Multiplexed Address Valid,40,small,13,32,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,25,large,19,—,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,25,small,19,—,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,33,large,14,—,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,33,small,14,—,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,40,large,13,—,ns
+MC68040,output,332,11-4,27,"3,5",BCLK to Multiplexed Address Driven,40,small,13,—,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,25,large,9,18,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,25,small,9,18,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,33,large,6.50,15,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,33,small,6.50,15,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,40,large,5.25,14,ns
+MC68040,output,332,11-4,28,"3,4,5",BCLK to Multiplexed Address High Impedance,40,small,5.25,14,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,25,large,19,—,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,25,small,19,—,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,33,large,14,20,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,33,small,14,20,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,40,large,13,19,ns
+MC68040,output,332,11-4,29,"4,5",BCLK to Multiplexed Data Driven,40,small,13,19,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,25,large,19,33,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,25,small,19,42,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,33,large,14,28,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,33,small,14,35,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,40,large,13,27,ns
+MC68040,output,332,11-4,30,4,BCLK to Multiplexed Data Valid,40,small,13,34,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",25,large,9,18,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",25,small,9,18,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",33,large,6.50,15,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",33,small,6.50,15,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",40,large,5.25,14,ns
+MC68040,output,332,11-4,38,3,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",40,small,5.25,14,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",25,large,19,28,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",25,small,19,28,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",33,large,14,23,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",33,small,14,23,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",40,large,11.5,22,ns
+MC68040,output,332,11-4,39,,"BCLK to BB, TA, TIP High Impedance",40,small,11.5,22,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",25,large,9,21,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",25,small,9,30,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",33,large,6.50,18,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",33,small,6.50,25,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",40,large,5.25,16,ns
+MC68040,output,332,11-4,40,,"BCLK to BR, BB Valid",40,small,5.25,24,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,25,large,9,21,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,25,small,9,30,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,33,large,6.50,18,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,33,small,6.50,25,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,40,large,5.25,17,ns
+MC68040,output,332,11-4,43,,BCLK to MI Valid,40,small,5.25,24,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,25,large,9,21,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,25,small,9,30,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,33,large,6.50,18,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,33,small,6.50,25,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,40,large,5.25,17,ns
+MC68040,output,332,11-4,48,,BCLK to TA Valid,40,small,5.25,24,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",25,large,9,21,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",25,small,9,30,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",33,large,6.50,18,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",33,small,6.50,25,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",40,large,5.25,17,ns
+MC68040,output,332,11-4,50,,"BCLK to IPEND, PSTx, RSTO Valid",40,small,5.25,24,ns
+MC68040,input,333,11-5,15,,Data-In Valid to BCLK (Setup),25,,5,—,ns
+MC68040,input,333,11-5,15,,Data-In Valid to BCLK (Setup),33,,4,—,ns
+MC68040,input,333,11-5,15,,Data-In Valid to BCLK (Setup),40,,3,—,ns
+MC68040,input,333,11-5,16,,BCLK to Data-In Invalid (Hold),25,,4,—,ns
+MC68040,input,333,11-5,16,,BCLK to Data-In Invalid (Hold),33,,4,—,ns
+MC68040,input,333,11-5,16,,BCLK to Data-In Invalid (Hold),40,,3,—,ns
+MC68040,input,333,11-5,17,,BCLK to Data-In High Impedance (Read Followed by Write),25,,—,49,ns
+MC68040,input,333,11-5,17,,BCLK to Data-In High Impedance (Read Followed by Write),33,,—,36.5,ns
+MC68040,input,333,11-5,17,,BCLK to Data-In High Impedance (Read Followed by Write),40,,—,30.25,ns
+MC68040,input,333,11-5,22a,,TA Valid to BCLK (Setup),25,,10,—,ns
+MC68040,input,333,11-5,22a,,TA Valid to BCLK (Setup),33,,10,—,ns
+MC68040,input,333,11-5,22a,,TA Valid to BCLK (Setup),40,,8,—,ns
+MC68040,input,333,11-5,22b,,TEA Valid to BCLK (Setup),25,,10,—,ns
+MC68040,input,333,11-5,22b,,TEA Valid to BCLK (Setup),33,,10,—,ns
+MC68040,input,333,11-5,22b,,TEA Valid to BCLK (Setup),40,,9,—,ns
+MC68040,input,333,11-5,22c,,TCI Valid to BCLK (Setup),25,,10,—,ns
+MC68040,input,333,11-5,22c,,TCI Valid to BCLK (Setup),33,,10,—,ns
+MC68040,input,333,11-5,22c,,TCI Valid to BCLK (Setup),40,,9,—,ns
+MC68040,input,333,11-5,22d,,TBI Valid to BCLK (Setup),25,,11,—,ns
+MC68040,input,333,11-5,22d,,TBI Valid to BCLK (Setup),33,,10,—,ns
+MC68040,input,333,11-5,22d,,TBI Valid to BCLK (Setup),40,,9,—,ns
+MC68040,input,333,11-5,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",25,,2,—,ns
+MC68040,input,333,11-5,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",33,,2,—,ns
+MC68040,input,333,11-5,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",40,,2,—,ns
+MC68040,input,333,11-5,24,,AVEC Valid to BCLK (Setup),25,,5,—,ns
+MC68040,input,333,11-5,24,,AVEC Valid to BCLK (Setup),33,,5,—,ns
+MC68040,input,333,11-5,24,,AVEC Valid to BCLK (Setup),40,,5,—,ns
+MC68040,input,333,11-5,25,,BCLK to AVEC Invalid (Hold),25,,2,—,ns
+MC68040,input,333,11-5,25,,BCLK to AVEC Invalid (Hold),33,,2,—,ns
+MC68040,input,333,11-5,25,,BCLK to AVEC Invalid (Hold),40,,2,—,ns
+MC68040,input,333,11-5,31,,DLE Width High,25,,8,—,ns
+MC68040,input,333,11-5,31,,DLE Width High,33,,8,—,ns
+MC68040,input,333,11-5,31,,DLE Width High,40,,8,—,ns
+MC68040,input,333,11-5,32,,Data-In Valid to DLE (Setup),25,,2,—,ns
+MC68040,input,333,11-5,32,,Data-In Valid to DLE (Setup),33,,2,—,ns
+MC68040,input,333,11-5,32,,Data-In Valid to DLE (Setup),40,,2,—,ns
+MC68040,input,333,11-5,33,,DLE to Data-In Invalid (Hold),25,,8,—,ns
+MC68040,input,333,11-5,33,,DLE to Data-In Invalid (Hold),33,,8,—,ns
+MC68040,input,333,11-5,33,,DLE to Data-In Invalid (Hold),40,,8,—,ns
+MC68040,input,333,11-5,34,,BCLK to DLE Hold,25,,3,—,ns
+MC68040,input,333,11-5,34,,BCLK to DLE Hold,33,,3,—,ns
+MC68040,input,333,11-5,34,,BCLK to DLE Hold,40,,3,—,ns
+MC68040,input,333,11-5,35,,DLE High to BCLK,25,,16,—,ns
+MC68040,input,333,11-5,35,,DLE High to BCLK,33,,12,—,ns
+MC68040,input,333,11-5,35,,DLE High to BCLK,40,,12,—,ns
+MC68040,input,333,11-5,36,,Data-In Valid to BCLK (DLE Mode Setup),25,,5,—,ns
+MC68040,input,333,11-5,36,,Data-In Valid to BCLK (DLE Mode Setup),33,,5,—,ns
+MC68040,input,333,11-5,36,,Data-In Valid to BCLK (DLE Mode Setup),40,,5,—,ns
+MC68040,input,333,11-5,37,,BCLK to Data-In Invalid (DLE Mode Hold),25,,4,—,ns
+MC68040,input,333,11-5,37,,BCLK to Data-In Invalid (DLE Mode Hold),33,,4,—,ns
+MC68040,input,333,11-5,37,,BCLK to Data-In Invalid (DLE Mode Hold),40,,4,—,ns
+MC68040,input,333,11-5,41a,,BB Valid to BCLK (Setup),25,,7,—,ns
+MC68040,input,333,11-5,41a,,BB Valid to BCLK (Setup),33,,7,—,ns
+MC68040,input,333,11-5,41a,,BB Valid to BCLK (Setup),40,,7,—,ns
+MC68040,input,333,11-5,41b,,BG Valid to BCLK (Setup),25,,8,—,ns
+MC68040,input,333,11-5,41b,,BG Valid to BCLK (Setup),33,,7,—,ns
+MC68040,input,333,11-5,41b,,BG Valid to BCLK (Setup),40,,7,—,ns
+MC68040,input,333,11-5,41c,,"CDIS, MDIS Valid to BCLK (Setup)",25,,10,—,ns
+MC68040,input,333,11-5,41c,,"CDIS, MDIS Valid to BCLK (Setup)",33,,8,—,ns
+MC68040,input,333,11-5,41c,,"CDIS, MDIS Valid to BCLK (Setup)",40,,8,—,ns
+MC68040,input,333,11-5,41d,,IPLx Valid to BCLK (Setup),25,,4,—,ns
+MC68040,input,333,11-5,41d,,IPLx Valid to BCLK (Setup),33,,3,—,ns
+MC68040,input,333,11-5,41d,,IPLx Valid to BCLK (Setup),40,,3,—,ns
+MC68040,input,333,11-5,42,,"BCLK to BB, BG, CDIS, IPLx, MDIS Invalid (Hold)",25,,2,—,ns
+MC68040,input,333,11-5,42,,"BCLK to BB, BG, CDIS, IPLx, MDIS Invalid (Hold)",33,,2,—,ns
+MC68040,input,333,11-5,42,,"BCLK to BB, BG, CDIS, IPLx, MDIS Invalid (Hold)",40,,2,—,ns
+MC68040,input,333,11-5,44a,,Address Valid to BCLK (Setup),25,,8,—,ns
+MC68040,input,333,11-5,44a,,Address Valid to BCLK (Setup),33,,7,—,ns
+MC68040,input,333,11-5,44a,,Address Valid to BCLK (Setup),40,,7,—,ns
+MC68040,input,333,11-5,44b,,SIZx Valid to BCLK (Setup),25,,12,—,ns
+MC68040,input,333,11-5,44b,,SIZx Valid to BCLK (Setup),33,,8,—,ns
+MC68040,input,333,11-5,44b,,SIZx Valid to BCLK (Setup),40,,8,—,ns
+MC68040,input,333,11-5,44c,,TTx Valid to BCLK (Setup),25,,6,—,ns
+MC68040,input,333,11-5,44c,,TTx Valid to BCLK (Setup),33,,8.5,—,ns
+MC68040,input,333,11-5,44c,,TTx Valid to BCLK (Setup),40,,8.5,—,ns
+MC68040,input,333,11-5,44d,,R/W Valid to BCLK (Setup),25,,6,—,ns
+MC68040,input,333,11-5,44d,,R/W Valid to BCLK (Setup),33,,5,—,ns
+MC68040,input,333,11-5,44d,,R/W Valid to BCLK (Setup),40,,5,—,ns
+MC68040,input,333,11-5,44e,,SCx Valid to BCLK (Setup),25,,10,—,ns
+MC68040,input,333,11-5,44e,,SCx Valid to BCLK (Setup),33,,11,—,ns
+MC68040,input,333,11-5,44e,,SCx Valid to BCLK (Setup),40,,8,—,ns
+MC68040,input,333,11-5,45,,"BCLK to Address,SIZx, TTx, R/W, SCx Invalid (Hold)",25,,2,—,ns
+MC68040,input,333,11-5,45,,"BCLK to Address,SIZx, TTx, R/W, SCx Invalid (Hold)",33,,2,—,ns
+MC68040,input,333,11-5,45,,"BCLK to Address,SIZx, TTx, R/W, SCx Invalid (Hold)",40,,2,—,ns
+MC68040,input,333,11-5,46,,TS Valid to BCLK (Setup),25,,5,—,ns
+MC68040,input,333,11-5,46,,TS Valid to BCLK (Setup),33,,9,—,ns
+MC68040,input,333,11-5,46,,TS Valid to BCLK (Setup),40,,7,—,ns
+MC68040,input,333,11-5,47,,BCLK to TS Invalid (Hold),25,,2,—,ns
+MC68040,input,333,11-5,47,,BCLK to TS Invalid (Hold),33,,2,—,ns
+MC68040,input,333,11-5,47,,BCLK to TS Invalid (Hold),40,,2,—,ns
+MC68040,input,333,11-5,49,,BCLK to BB High Impedance (MC68040 Assumes Bus Mastership),25,,—,9,ns
+MC68040,input,333,11-5,49,,BCLK to BB High Impedance (MC68040 Assumes Bus Mastership),33,,—,9,ns
+MC68040,input,333,11-5,49,,BCLK to BB High Impedance (MC68040 Assumes Bus Mastership),40,,—,9,ns
+MC68040,input,333,11-5,51,,RSTI Valid to BCLK,25,,5,—,ns
+MC68040,input,333,11-5,51,,RSTI Valid to BCLK,33,,4,—,ns
+MC68040,input,333,11-5,51,,RSTI Valid to BCLK,40,,4,—,ns
+MC68040,input,333,11-5,52,,BCLK to RSTI Invalid,25,,2,—,ns
+MC68040,input,333,11-5,52,,BCLK to RSTI Invalid,33,,2,—,ns
+MC68040,input,333,11-5,52,,BCLK to RSTI Invalid,40,,2,—,ns
+MC68040,input,333,11-5,53,,Mode Select Setup to RSTI Negated,25,,20,—,ns
+MC68040,input,333,11-5,53,,Mode Select Setup to RSTI Negated,33,,20,—,ns
+MC68040,input,333,11-5,53,,Mode Select Setup to RSTI Negated,40,,20,—,ns
+MC68040,input,333,11-5,54,,RSTI Negated to Mode Selects Invalid,25,,2,—,ns
+MC68040,input,333,11-5,54,,RSTI Negated to Mode Selects Invalid,33,,2,—,ns
+MC68040,input,333,11-5,54,,RSTI Negated to Mode Selects Invalid,40,,2,—,ns
+MC68LC040,clock,369,A-9,,,Frequency of Operation,20,,16.67,20,MHz
+MC68LC040,clock,369,A-9,,,Frequency of Operation,25,,16.67,25,MHz
+MC68LC040,clock,369,A-9,,,Frequency of Operation,33,,16.67,33,MHz
+MC68LC040,clock,369,A-9,,,Frequency of Operation,40,,20,40,MHz
+MC68LC040,clock,369,A-9,1,,PCLK Cycle Time,20,,25,30,nS
+MC68LC040,clock,369,A-9,1,,PCLK Cycle Time,25,,20,30,nS
+MC68LC040,clock,369,A-9,1,,PCLK Cycle Time,33,,15,30,nS
+MC68LC040,clock,369,A-9,1,,PCLK Cycle Time,40,,12.5,25,nS
+MC68LC040,clock,369,A-9,2,,PCLK Rise Time,20,,—,1.7,nS
+MC68LC040,clock,369,A-9,2,,PCLK Rise Time,25,,—,1.7,nS
+MC68LC040,clock,369,A-9,2,,PCLK Rise Time,33,,—,1.7,nS
+MC68LC040,clock,369,A-9,2,,PCLK Rise Time,40,,—,1.5,nS
+MC68LC040,clock,369,A-9,3,,PCLK Fall Time,20,,—,1.6,nS
+MC68LC040,clock,369,A-9,3,,PCLK Fall Time,25,,—,1.6,nS
+MC68LC040,clock,369,A-9,3,,PCLK Fall Time,33,,—,1.6,nS
+MC68LC040,clock,369,A-9,3,,PCLK Fall Time,40,,—,1.5,nS
+MC68LC040,clock,369,A-9,4,,PCLK Duty Cycle Measured at 1.5 V,20,,48,52,%
+MC68LC040,clock,369,A-9,4,,PCLK Duty Cycle Measured at 1.5 V,25,,47.5,52.5,%
+MC68LC040,clock,369,A-9,4,,PCLK Duty Cycle Measured at 1.5 V,33,,46.67,53.33,%
+MC68LC040,clock,369,A-9,4,,PCLK Duty Cycle Measured at 1.5 V,40,,46.00,54.00,%
+MC68LC040,clock,369,A-9,4a,*,PCLK Pulse Width High Measured at 1.5 V,20,,12,13,nS
+MC68LC040,clock,369,A-9,4a,*,PCLK Pulse Width High Measured at 1.5 V,25,,9.5,10.5,nS
+MC68LC040,clock,369,A-9,4a,*,PCLK Pulse Width High Measured at 1.5 V,33,,7,8,nS
+MC68LC040,clock,369,A-9,4a,*,PCLK Pulse Width High Measured at 1.5 V,40,,5.75,6.75,nS
+MC68LC040,clock,369,A-9,4b,*,PCLK Pulse Width Low Measured at 1.5 V,20,,12,13,nS
+MC68LC040,clock,369,A-9,4b,*,PCLK Pulse Width Low Measured at 1.5 V,25,,9.5,10.5,nS
+MC68LC040,clock,369,A-9,4b,*,PCLK Pulse Width Low Measured at 1.5 V,33,,7,8,nS
+MC68LC040,clock,369,A-9,4b,*,PCLK Pulse Width Low Measured at 1.5 V,40,,5.75,6.75,nS
+MC68LC040,clock,369,A-9,5,,BCLK Cycle Time,20,,50,60,nS
+MC68LC040,clock,369,A-9,5,,BCLK Cycle Time,25,,40,60,nS
+MC68LC040,clock,369,A-9,5,,BCLK Cycle Time,33,,30,60,nS
+MC68LC040,clock,369,A-9,5,,BCLK Cycle Time,40,,25,50,nS
+MC68LC040,clock,369,A-9,"6,7",,BCLK Rise and Fall Time,20,,—,4,nS
+MC68LC040,clock,369,A-9,"6,7",,BCLK Rise and Fall Time,25,,—,4,nS
+MC68LC040,clock,369,A-9,"6,7",,BCLK Rise and Fall Time,33,,—,3,nS
+MC68LC040,clock,369,A-9,"6,7",,BCLK Rise and Fall Time,40,,—,3,nS
+MC68LC040,clock,369,A-9,8,,BCLK Duty Cycle Measured at 1.5 V,20,,40,60,%
+MC68LC040,clock,369,A-9,8,,BCLK Duty Cycle Measured at 1.5 V,25,,40,60,%
+MC68LC040,clock,369,A-9,8,,BCLK Duty Cycle Measured at 1.5 V,33,,40,60,%
+MC68LC040,clock,369,A-9,8,,BCLK Duty Cycle Measured at 1.5 V,40,,40,60,%
+MC68LC040,clock,369,A-9,8a,*,BCLK Pulse Width High Measured at 1.5 V,20,,20,30,nS
+MC68LC040,clock,369,A-9,8a,*,BCLK Pulse Width High Measured at 1.5 V,25,,16,24,nS
+MC68LC040,clock,369,A-9,8a,*,BCLK Pulse Width High Measured at 1.5 V,33,,12,18,nS
+MC68LC040,clock,369,A-9,8a,*,BCLK Pulse Width High Measured at 1.5 V,40,,10,15,nS
+MC68LC040,clock,369,A-9,8b,*,BCLK Pulse Width Low Measured at 1.5 V,20,,20,30,nS
+MC68LC040,clock,369,A-9,8b,*,BCLK Pulse Width Low Measured at 1.5 V,25,,16,24,nS
+MC68LC040,clock,369,A-9,8b,*,BCLK Pulse Width Low Measured at 1.5 V,33,,12,18,nS
+MC68LC040,clock,369,A-9,8b,*,BCLK Pulse Width Low Measured at 1.5 V,40,,10,15,nS
+MC68LC040,clock,369,A-9,9,,"PCLK, BCLK Frequency Stability",20,,—,1000,ppm
+MC68LC040,clock,369,A-9,9,,"PCLK, BCLK Frequency Stability",25,,—,1000,ppm
+MC68LC040,clock,369,A-9,9,,"PCLK, BCLK Frequency Stability",33,,—,1000,ppm
+MC68LC040,clock,369,A-9,9,,"PCLK, BCLK Frequency Stability",40,,—,1000,ppm
+MC68LC040,clock,369,A-9,10,,PCLK to BCLK Skew,20,,—,9,nS
+MC68LC040,clock,369,A-9,10,,PCLK to BCLK Skew,25,,—,9,nS
+MC68LC040,clock,369,A-9,10,,PCLK to BCLK Skew,33,,—,N/A,nS
+MC68LC040,clock,369,A-9,10,,PCLK to BCLK Skew,40,,—,N/A,nS
+MC68LC040,output,370,A-10,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx,R/W,SIZx, TLNx,TMx, TTx, UPAx Valid",20,,11.5,35,nS
+MC68LC040,output,370,A-10,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx,R/W,SIZx, TLNx,TMx, TTx, UPAx Valid",25,,9,30,nS
+MC68LC040,output,370,A-10,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx,R/W,SIZx, TLNx,TMx, TTx, UPAx Valid",33,,6.5,25,nS
+MC68LC040,output,370,A-10,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx,R/W,SIZx, TLNx,TMx, TTx, UPAx Valid",40,,5.25,24,nS
+MC68LC040,output,370,A-10,12,,BCLK to Output Invalid (Output Hold),20,,11.5,—,nS
+MC68LC040,output,370,A-10,12,,BCLK to Output Invalid (Output Hold),25,,9,—,nS
+MC68LC040,output,370,A-10,12,,BCLK to Output Invalid (Output Hold),33,,6.5,—,nS
+MC68LC040,output,370,A-10,12,,BCLK to Output Invalid (Output Hold),40,,5.25,—,nS
+MC68LC040,output,370,A-10,13,,BCLK to TS Valid,20,,11.5,35,nS
+MC68LC040,output,370,A-10,13,,BCLK to TS Valid,25,,9,30,nS
+MC68LC040,output,370,A-10,13,,BCLK to TS Valid,33,,6.5,25,nS
+MC68LC040,output,370,A-10,13,,BCLK to TS Valid,40,,5.25,24,nS
+MC68LC040,output,370,A-10,14,,BCLK to TIP Valid,20,,11.5,35,nS
+MC68LC040,output,370,A-10,14,,BCLK to TIP Valid,25,,9,30,nS
+MC68LC040,output,370,A-10,14,,BCLK to TIP Valid,33,,6.5,25,nS
+MC68LC040,output,370,A-10,14,,BCLK to TIP Valid,40,,5.25,24,nS
+MC68LC040,output,370,A-10,18,,BCLK to Data-Out Valid,20,,11.5,37,nS
+MC68LC040,output,370,A-10,18,,BCLK to Data-Out Valid,25,,9,32,nS
+MC68LC040,output,370,A-10,18,,BCLK to Data-Out Valid,33,,6.5,27,nS
+MC68LC040,output,370,A-10,18,,BCLK to Data-Out Valid,40,,5.25,26,nS
+MC68LC040,output,370,A-10,19,,BCLK to Data-Out Invalid (Output Hold),20,,11.5,—,nS
+MC68LC040,output,370,A-10,19,,BCLK to Data-Out Invalid (Output Hold),25,,9,—,nS
+MC68LC040,output,370,A-10,19,,BCLK to Data-Out Invalid (Output Hold),33,,6.5,—,nS
+MC68LC040,output,370,A-10,19,,BCLK to Data-Out Invalid (Output Hold),40,,5.25,—,nS
+MC68LC040,output,370,A-10,20,,BCLK to Output Low Impedance,20,,11.5,—,nS
+MC68LC040,output,370,A-10,20,,BCLK to Output Low Impedance,25,,9,—,nS
+MC68LC040,output,370,A-10,20,,BCLK to Output Low Impedance,33,,6.5,—,nS
+MC68LC040,output,370,A-10,20,,BCLK to Output Low Impedance,40,,5.25,—,nS
+MC68LC040,output,370,A-10,21,,BCLK to Data-Out High Impedance,20,,11.5,25,nS
+MC68LC040,output,370,A-10,21,,BCLK to Data-Out High Impedance,25,,9,20,nS
+MC68LC040,output,370,A-10,21,,BCLK to Data-Out High Impedance,33,,6.5,17,nS
+MC68LC040,output,370,A-10,21,,BCLK to Data-Out High Impedance,40,,5.25,16,nS
+MC68LC040,output,370,A-10,38,,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",20,,11.5,23,nS
+MC68LC040,output,370,A-10,38,,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",25,,9,18,nS
+MC68LC040,output,370,A-10,38,,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",33,,6.5,15,nS
+MC68LC040,output,370,A-10,38,,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",40,,5.25,14,nS
+MC68LC040,output,370,A-10,39,,"BCLK to BB, TA, TIP High Impedance",20,,23,33,nS
+MC68LC040,output,370,A-10,39,,"BCLK to BB, TA, TIP High Impedance",25,,19,28,nS
+MC68LC040,output,370,A-10,39,,"BCLK to BB, TA, TIP High Impedance",33,,14,25,nS
+MC68LC040,output,370,A-10,39,,"BCLK to BB, TA, TIP High Impedance",40,,11.5,22,nS
+MC68LC040,output,370,A-10,40,,"BCLK to BR, BB Valid",20,,11.5,35,nS
+MC68LC040,output,370,A-10,40,,"BCLK to BR, BB Valid",25,,9,30,nS
+MC68LC040,output,370,A-10,40,,"BCLK to BR, BB Valid",33,,6.5,23,nS
+MC68LC040,output,370,A-10,40,,"BCLK to BR, BB Valid",40,,5.25,14,nS
+MC68LC040,output,370,A-10,43,,BCLK to MI Valid,20,,11.5,35,nS
+MC68LC040,output,370,A-10,43,,BCLK to MI Valid,25,,9,30,nS
+MC68LC040,output,370,A-10,43,,BCLK to MI Valid,33,,6.5,25,nS
+MC68LC040,output,370,A-10,43,,BCLK to MI Valid,40,,5.25,24,nS
+MC68LC040,output,370,A-10,48,,BCLK to TA Valid,20,,11.5,35,nS
+MC68LC040,output,370,A-10,48,,BCLK to TA Valid,25,,9,30,nS
+MC68LC040,output,370,A-10,48,,BCLK to TA Valid,33,,6.5,25,nS
+MC68LC040,output,370,A-10,48,,BCLK to TA Valid,40,,5.25,24,nS
+MC68LC040,output,370,A-10,50,,"BCLK to IPEND, PSTx, RSTO Valid",20,,11.5,35,nS
+MC68LC040,output,370,A-10,50,,"BCLK to IPEND, PSTx, RSTO Valid",25,,9,30,nS
+MC68LC040,output,370,A-10,50,,"BCLK to IPEND, PSTx, RSTO Valid",33,,6.5,25,nS
+MC68LC040,output,370,A-10,50,,"BCLK to IPEND, PSTx, RSTO Valid",40,,5.25,24,nS
+MC68LC040,input,371,A-11,15,,Data-In Valid to BCLK (Setup),20,,6,—,nS
+MC68LC040,input,371,A-11,15,,Data-In Valid to BCLK (Setup),25,,5,—,nS
+MC68LC040,input,371,A-11,15,,Data-In Valid to BCLK (Setup),33,,4,—,nS
+MC68LC040,input,371,A-11,15,,Data-In Valid to BCLK (Setup),40,,3,—,nS
+MC68LC040,input,371,A-11,16,,BCLK to Data-In Invalid (Hold),20,,5,—,nS
+MC68LC040,input,371,A-11,16,,BCLK to Data-In Invalid (Hold),25,,4,—,nS
+MC68LC040,input,371,A-11,16,,BCLK to Data-In Invalid (Hold),33,,4,—,nS
+MC68LC040,input,371,A-11,16,,BCLK to Data-In Invalid (Hold),40,,3,—,nS
+MC68LC040,input,371,A-11,17,,BCLKtoData-InHighImpedance (Read Followed by Write),20,,—,61,nS
+MC68LC040,input,371,A-11,17,,BCLKtoData-InHighImpedance (Read Followed by Write),25,,—,49,nS
+MC68LC040,input,371,A-11,17,,BCLKtoData-InHighImpedance (Read Followed by Write),33,,—,36.5,nS
+MC68LC040,input,371,A-11,17,,BCLKtoData-InHighImpedance (Read Followed by Write),40,,—,30.25,nS
+MC68LC040,input,371,A-11,22a,,TA Valid to BCLK (Setup),20,,12.5,—,nS
+MC68LC040,input,371,A-11,22a,,TA Valid to BCLK (Setup),25,,10,—,nS
+MC68LC040,input,371,A-11,22a,,TA Valid to BCLK (Setup),33,,10,—,nS
+MC68LC040,input,371,A-11,22a,,TA Valid to BCLK (Setup),40,,8,—,nS
+MC68LC040,input,371,A-11,22b,,TEA Valid to BCLK (Setup),20,,12.5,—,nS
+MC68LC040,input,371,A-11,22b,,TEA Valid to BCLK (Setup),25,,10,—,nS
+MC68LC040,input,371,A-11,22b,,TEA Valid to BCLK (Setup),33,,10,—,nS
+MC68LC040,input,371,A-11,22b,,TEA Valid to BCLK (Setup),40,,9,—,nS
+MC68LC040,input,371,A-11,22c,,TCI Valid to BCLK (Setup),20,,12.5,—,nS
+MC68LC040,input,371,A-11,22c,,TCI Valid to BCLK (Setup),25,,10,—,nS
+MC68LC040,input,371,A-11,22c,,TCI Valid to BCLK (Setup),33,,10,—,nS
+MC68LC040,input,371,A-11,22c,,TCI Valid to BCLK (Setup),40,,9,—,nS
+MC68LC040,input,371,A-11,22d,,TBI Valid to BCLK (Setup),20,,14,—,nS
+MC68LC040,input,371,A-11,22d,,TBI Valid to BCLK (Setup),25,,11,—,nS
+MC68LC040,input,371,A-11,22d,,TBI Valid to BCLK (Setup),33,,10,—,nS
+MC68LC040,input,371,A-11,22d,,TBI Valid to BCLK (Setup),40,,9,—,nS
+MC68LC040,input,371,A-11,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",20,,2.5,—,nS
+MC68LC040,input,371,A-11,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",25,,2,—,nS
+MC68LC040,input,371,A-11,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",33,,2,—,nS
+MC68LC040,input,371,A-11,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",40,,2,—,nS
+MC68LC040,input,371,A-11,24,,AVEC Valid to BCLK (Setup),20,,6,—,nS
+MC68LC040,input,371,A-11,24,,AVEC Valid to BCLK (Setup),25,,5,—,nS
+MC68LC040,input,371,A-11,24,,AVEC Valid to BCLK (Setup),33,,5,—,nS
+MC68LC040,input,371,A-11,24,,AVEC Valid to BCLK (Setup),40,,5,—,nS
+MC68LC040,input,371,A-11,25,,BCLK to AVEC Invalid (Hold),20,,2.5,—,nS
+MC68LC040,input,371,A-11,25,,BCLK to AVEC Invalid (Hold),25,,2,—,nS
+MC68LC040,input,371,A-11,25,,BCLK to AVEC Invalid (Hold),33,,2,—,nS
+MC68LC040,input,371,A-11,25,,BCLK to AVEC Invalid (Hold),40,,2,—,nS
+MC68LC040,input,371,A-11,41a,,BB Valid to BCLK (Setup),20,,8,—,nS
+MC68LC040,input,371,A-11,41a,,BB Valid to BCLK (Setup),25,,7,—,nS
+MC68LC040,input,371,A-11,41a,,BB Valid to BCLK (Setup),33,,7,—,nS
+MC68LC040,input,371,A-11,41a,,BB Valid to BCLK (Setup),40,,7,—,nS
+MC68LC040,input,371,A-11,41b,,BG Valid to BCLK (Setup),20,,10,—,nS
+MC68LC040,input,371,A-11,41b,,BG Valid to BCLK (Setup),25,,8,—,nS
+MC68LC040,input,371,A-11,41b,,BG Valid to BCLK (Setup),33,,7,—,nS
+MC68LC040,input,371,A-11,41b,,BG Valid to BCLK (Setup),40,,7,—,nS
+MC68LC040,input,371,A-11,41c,,"CDIS, MDIS Valid to BCLK (Setup)",20,,12.5,—,nS
+MC68LC040,input,371,A-11,41c,,"CDIS, MDIS Valid to BCLK (Setup)",25,,10,—,nS
+MC68LC040,input,371,A-11,41c,,"CDIS, MDIS Valid to BCLK (Setup)",33,,8,—,nS
+MC68LC040,input,371,A-11,41c,,"CDIS, MDIS Valid to BCLK (Setup)",40,,8,—,nS
+MC68LC040,input,371,A-11,41d,,IPLÅ Valid to BCLK (Setup),20,,5,—,nS
+MC68LC040,input,371,A-11,41d,,IPLÅ Valid to BCLK (Setup),25,,4,—,nS
+MC68LC040,input,371,A-11,41d,,IPLÅ Valid to BCLK (Setup),33,,3,—,nS
+MC68LC040,input,371,A-11,41d,,IPLÅ Valid to BCLK (Setup),40,,3,—,nS
+MC68LC040,input,371,A-11,42,,"BCLK to BB, BG, CDIS, MDIS, IPLÅ Invalid (Hold)",20,,2.5,—,nS
+MC68LC040,input,371,A-11,42,,"BCLK to BB, BG, CDIS, MDIS, IPLÅ Invalid (Hold)",25,,2,—,nS
+MC68LC040,input,371,A-11,42,,"BCLK to BB, BG, CDIS, MDIS, IPLÅ Invalid (Hold)",33,,2,—,nS
+MC68LC040,input,371,A-11,42,,"BCLK to BB, BG, CDIS, MDIS, IPLÅ Invalid (Hold)",40,,2,—,nS
+MC68LC040,input,371,A-11,44a,,Address Valid to BCLK (Setup),20,,10,—,nS
+MC68LC040,input,371,A-11,44a,,Address Valid to BCLK (Setup),25,,8,—,nS
+MC68LC040,input,371,A-11,44a,,Address Valid to BCLK (Setup),33,,7,—,nS
+MC68LC040,input,371,A-11,44a,,Address Valid to BCLK (Setup),40,,7,—,nS
+MC68LC040,input,371,A-11,44b,,SIZx Valid to BCLK (Setup),20,,15,—,nS
+MC68LC040,input,371,A-11,44b,,SIZx Valid to BCLK (Setup),25,,12,—,nS
+MC68LC040,input,371,A-11,44b,,SIZx Valid to BCLK (Setup),33,,8,—,nS
+MC68LC040,input,371,A-11,44b,,SIZx Valid to BCLK (Setup),40,,8,—,nS
+MC68LC040,input,371,A-11,44c,,TTx Valid to BCLK (Setup),20,,7.5,—,nS
+MC68LC040,input,371,A-11,44c,,TTx Valid to BCLK (Setup),25,,6,—,nS
+MC68LC040,input,371,A-11,44c,,TTx Valid to BCLK (Setup),33,,8.5,—,nS
+MC68LC040,input,371,A-11,44c,,TTx Valid to BCLK (Setup),40,,8.5,—,nS
+MC68LC040,input,371,A-11,44d,,R/W Valid to BCLK (Setup),20,,7.7,—,nS
+MC68LC040,input,371,A-11,44d,,R/W Valid to BCLK (Setup),25,,6,—,nS
+MC68LC040,input,371,A-11,44d,,R/W Valid to BCLK (Setup),33,,5,—,nS
+MC68LC040,input,371,A-11,44d,,R/W Valid to BCLK (Setup),40,,5,—,nS
+MC68LC040,input,371,A-11,44e,,SCx Valid to BCLK (Setup),20,,12.5,—,nS
+MC68LC040,input,371,A-11,44e,,SCx Valid to BCLK (Setup),25,,10,—,nS
+MC68LC040,input,371,A-11,44e,,SCx Valid to BCLK (Setup),33,,11,—,nS
+MC68LC040,input,371,A-11,44e,,SCx Valid to BCLK (Setup),40,,8,—,nS
+MC68LC040,input,371,A-11,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",20,,2.5,—,nS
+MC68LC040,input,371,A-11,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",25,,2,—,nS
+MC68LC040,input,371,A-11,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",33,,2,—,nS
+MC68LC040,input,371,A-11,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",40,,2,—,nS
+MC68LC040,input,371,A-11,46,,TS Valid to BCLK (Setup),20,,6,—,nS
+MC68LC040,input,371,A-11,46,,TS Valid to BCLK (Setup),25,,5,—,nS
+MC68LC040,input,371,A-11,46,,TS Valid to BCLK (Setup),33,,9,—,nS
+MC68LC040,input,371,A-11,46,,TS Valid to BCLK (Setup),40,,7,—,nS
+MC68LC040,input,371,A-11,47,,BCLK to TS Invalid (Hold),20,,2.5,—,nS
+MC68LC040,input,371,A-11,47,,BCLK to TS Invalid (Hold),25,,2,—,nS
+MC68LC040,input,371,A-11,47,,BCLK to TS Invalid (Hold),33,,2,—,nS
+MC68LC040,input,371,A-11,47,,BCLK to TS Invalid (Hold),40,,2,—,nS
+MC68LC040,input,371,A-11,49,,BCLK to BB High Impedance (MC68LC040 Assumes Bus Mastership),20,,—,11,nS
+MC68LC040,input,371,A-11,49,,BCLK to BB High Impedance (MC68LC040 Assumes Bus Mastership),25,,—,9,nS
+MC68LC040,input,371,A-11,49,,BCLK to BB High Impedance (MC68LC040 Assumes Bus Mastership),33,,—,9,nS
+MC68LC040,input,371,A-11,49,,BCLK to BB High Impedance (MC68LC040 Assumes Bus Mastership),40,,—,9,nS
+MC68LC040,input,371,A-11,51,,RSTI Valid to BCLK,20,,6,—,nS
+MC68LC040,input,371,A-11,51,,RSTI Valid to BCLK,25,,5,—,nS
+MC68LC040,input,371,A-11,51,,RSTI Valid to BCLK,33,,4,—,nS
+MC68LC040,input,371,A-11,51,,RSTI Valid to BCLK,40,,4,—,nS
+MC68LC040,input,371,A-11,52,,BCLK to RSTI Invalid,20,,2.5,—,nS
+MC68LC040,input,371,A-11,52,,BCLK to RSTI Invalid,25,,2,—,nS
+MC68LC040,input,371,A-11,52,,BCLK to RSTI Invalid,33,,2,—,nS
+MC68LC040,input,371,A-11,52,,BCLK to RSTI Invalid,40,,2,—,nS
+MC68EC040,clock,389,B-13,,,Frequency of Operation,20,,16.67,20,MHz
+MC68EC040,clock,389,B-13,,,Frequency of Operation,25,,16.67,25,MHz
+MC68EC040,clock,389,B-13,,,Frequency of Operation,33,,16.67,33.3,MHz
+MC68EC040,clock,389,B-13,,,Frequency of Operation,40,,20,40,MHz
+MC68EC040,clock,389,B-13,1,,PCLK Cycle Time,20,,25,30,nS
+MC68EC040,clock,389,B-13,1,,PCLK Cycle Time,25,,20,30,nS
+MC68EC040,clock,389,B-13,1,,PCLK Cycle Time,33,,15,30,nS
+MC68EC040,clock,389,B-13,1,,PCLK Cycle Time,40,,12.5,25,nS
+MC68EC040,clock,389,B-13,2,,PCLK Rise Time,20,,—,1.7,nS
+MC68EC040,clock,389,B-13,2,,PCLK Rise Time,25,,—,1.7,nS
+MC68EC040,clock,389,B-13,2,,PCLK Rise Time,33,,—,1.7,nS
+MC68EC040,clock,389,B-13,2,,PCLK Rise Time,40,,—,1.5,nS
+MC68EC040,clock,389,B-13,3,,PCLK Fall Time,20,,—,1.6,nS
+MC68EC040,clock,389,B-13,3,,PCLK Fall Time,25,,—,1.6,nS
+MC68EC040,clock,389,B-13,3,,PCLK Fall Time,33,,—,1.6,nS
+MC68EC040,clock,389,B-13,3,,PCLK Fall Time,40,,—,1.5,nS
+MC68EC040,clock,389,B-13,4,,PCLK Duty Cycle Measured at 1.5 V,20,,48,52,%
+MC68EC040,clock,389,B-13,4,,PCLK Duty Cycle Measured at 1.5 V,25,,47.5,52.5,%
+MC68EC040,clock,389,B-13,4,,PCLK Duty Cycle Measured at 1.5 V,33,,46.67,53.33,%
+MC68EC040,clock,389,B-13,4,,PCLK Duty Cycle Measured at 1.5 V,40,,46.00,54.00,%
+MC68EC040,clock,389,B-13,4a,*,PCLK Pulse Width High Measured at 1.5 V,20,,12,13,nS
+MC68EC040,clock,389,B-13,4a,*,PCLK Pulse Width High Measured at 1.5 V,25,,9.5,10.5,nS
+MC68EC040,clock,389,B-13,4a,*,PCLK Pulse Width High Measured at 1.5 V,33,,7,8,nS
+MC68EC040,clock,389,B-13,4a,*,PCLK Pulse Width High Measured at 1.5 V,40,,5.75,6.75,nS
+MC68EC040,clock,389,B-13,4b,*,PCLK Pulse Width Low Measured at 1.5 V,20,,12,13,nS
+MC68EC040,clock,389,B-13,4b,*,PCLK Pulse Width Low Measured at 1.5 V,25,,9.5,10.5,nS
+MC68EC040,clock,389,B-13,4b,*,PCLK Pulse Width Low Measured at 1.5 V,33,,7,8,nS
+MC68EC040,clock,389,B-13,4b,*,PCLK Pulse Width Low Measured at 1.5 V,40,,5.75,6.75,nS
+MC68EC040,clock,389,B-13,5,,BCLK Cycle Time,20,,50,60,nS
+MC68EC040,clock,389,B-13,5,,BCLK Cycle Time,25,,40,60,nS
+MC68EC040,clock,389,B-13,5,,BCLK Cycle Time,33,,30,60,nS
+MC68EC040,clock,389,B-13,5,,BCLK Cycle Time,40,,25,50,nS
+MC68EC040,clock,389,B-13,"6,7",,BCLK Rise and Fall Time,20,,—,4,nS
+MC68EC040,clock,389,B-13,"6,7",,BCLK Rise and Fall Time,25,,—,4,nS
+MC68EC040,clock,389,B-13,"6,7",,BCLK Rise and Fall Time,33,,—,3,nS
+MC68EC040,clock,389,B-13,"6,7",,BCLK Rise and Fall Time,40,,—,3,nS
+MC68EC040,clock,389,B-13,8,,BCLK Duty Cycle Measured at 1.5 V,20,,40,60,%
+MC68EC040,clock,389,B-13,8,,BCLK Duty Cycle Measured at 1.5 V,25,,40,60,%
+MC68EC040,clock,389,B-13,8,,BCLK Duty Cycle Measured at 1.5 V,33,,40,60,%
+MC68EC040,clock,389,B-13,8,,BCLK Duty Cycle Measured at 1.5 V,40,,40,60,%
+MC68EC040,clock,389,B-13,8a,*,BCLK Pulse Width High Measured at 1.5 V,20,,20,30,nS
+MC68EC040,clock,389,B-13,8a,*,BCLK Pulse Width High Measured at 1.5 V,25,,16,24,nS
+MC68EC040,clock,389,B-13,8a,*,BCLK Pulse Width High Measured at 1.5 V,33,,12,18,nS
+MC68EC040,clock,389,B-13,8a,*,BCLK Pulse Width High Measured at 1.5 V,40,,10,15,nS
+MC68EC040,clock,389,B-13,8b,*,BCLK Pulse Width Low Measured at 1.5 V,20,,20,30,nS
+MC68EC040,clock,389,B-13,8b,*,BCLK Pulse Width Low Measured at 1.5 V,25,,16,24,nS
+MC68EC040,clock,389,B-13,8b,*,BCLK Pulse Width Low Measured at 1.5 V,33,,12,18,nS
+MC68EC040,clock,389,B-13,8b,*,BCLK Pulse Width Low Measured at 1.5 V,40,,10,15,nS
+MC68EC040,clock,389,B-13,9,,"PCLK, BCLK Frequency Stability",20,,—,1000,ppm
+MC68EC040,clock,389,B-13,9,,"PCLK, BCLK Frequency Stability",25,,—,1000,ppm
+MC68EC040,clock,389,B-13,9,,"PCLK, BCLK Frequency Stability",33,,—,1000,ppm
+MC68EC040,clock,389,B-13,9,,"PCLK, BCLK Frequency Stability",40,,—,1000,ppm
+MC68EC040,clock,389,B-13,10,,PCLK to BCLK Skew,20,,—,9,nS
+MC68EC040,clock,389,B-13,10,,PCLK to BCLK Skew,25,,—,9,nS
+MC68EC040,clock,389,B-13,10,,PCLK to BCLK Skew,33,,—,N/A,nS
+MC68EC040,clock,389,B-13,10,,PCLK to BCLK Skew,40,,—,N/A,nS
+MC68EC040,output,390,B-14,11,,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLNx,TMx, TTx, UPAx Valid",20,,11.5,35,nS
+MC68EC040,output,390,B-14,11,,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLNx,TMx, TTx, UPAx Valid",25,,9,30,nS
+MC68EC040,output,390,B-14,11,,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLNx,TMx, TTx, UPAx Valid",33,,6.5,25,nS
+MC68EC040,output,390,B-14,11,,"BCLK to Address CIOUT, LOCK, LOCKE, R/W, SIZx, TLNx,TMx, TTx, UPAx Valid",40,,5.25,24,nS
+MC68EC040,output,390,B-14,12,,BCLK to Output Invalid (Output Hold),20,,11.5,—,nS
+MC68EC040,output,390,B-14,12,,BCLK to Output Invalid (Output Hold),25,,9,—,nS
+MC68EC040,output,390,B-14,12,,BCLK to Output Invalid (Output Hold),33,,6.5,—,nS
+MC68EC040,output,390,B-14,12,,BCLK to Output Invalid (Output Hold),40,,5.25,—,nS
+MC68EC040,output,390,B-14,13,,BCLK to TS Valid,20,,11.5,35,nS
+MC68EC040,output,390,B-14,13,,BCLK to TS Valid,25,,9,30,nS
+MC68EC040,output,390,B-14,13,,BCLK to TS Valid,33,,6.5,25,nS
+MC68EC040,output,390,B-14,13,,BCLK to TS Valid,40,,5.25,24,nS
+MC68EC040,output,390,B-14,14,,BCLK to TIP Valid,20,,11.5,35,nS
+MC68EC040,output,390,B-14,14,,BCLK to TIP Valid,25,,9,30,nS
+MC68EC040,output,390,B-14,14,,BCLK to TIP Valid,33,,6.5,25,nS
+MC68EC040,output,390,B-14,14,,BCLK to TIP Valid,40,,5.25,24,nS
+MC68EC040,output,390,B-14,18,,BCLK to Data-Out Valid,20,,11.5,37,nS
+MC68EC040,output,390,B-14,18,,BCLK to Data-Out Valid,25,,9,32,nS
+MC68EC040,output,390,B-14,18,,BCLK to Data-Out Valid,33,,6.5,27,nS
+MC68EC040,output,390,B-14,18,,BCLK to Data-Out Valid,40,,5.25,26,nS
+MC68EC040,output,390,B-14,19,,BCLKtoData-OutInvalid(Output Hold),20,,11.5,—,nS
+MC68EC040,output,390,B-14,19,,BCLKtoData-OutInvalid(Output Hold),25,,9,—,nS
+MC68EC040,output,390,B-14,19,,BCLKtoData-OutInvalid(Output Hold),33,,6.5,—,nS
+MC68EC040,output,390,B-14,19,,BCLKtoData-OutInvalid(Output Hold),40,,5.25,—,nS
+MC68EC040,output,390,B-14,20,,BCLK to Output Low Impedance,20,,11.5,—,nS
+MC68EC040,output,390,B-14,20,,BCLK to Output Low Impedance,25,,9,—,nS
+MC68EC040,output,390,B-14,20,,BCLK to Output Low Impedance,33,,6.5,—,nS
+MC68EC040,output,390,B-14,20,,BCLK to Output Low Impedance,40,,5.25,—,nS
+MC68EC040,output,390,B-14,21,,BCLK to Data-Out High Imped- ance,20,,11.5,25,nS
+MC68EC040,output,390,B-14,21,,BCLK to Data-Out High Imped- ance,25,,9,20,nS
+MC68EC040,output,390,B-14,21,,BCLK to Data-Out High Imped- ance,33,,6.5,17,nS
+MC68EC040,output,390,B-14,21,,BCLK to Data-Out High Imped- ance,40,,5.25,16,nS
+MC68EC040,output,390,B-14,38,,"BCLKtoAddress,CIOUT,LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",20,,11.5,23,nS
+MC68EC040,output,390,B-14,38,,"BCLKtoAddress,CIOUT,LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",25,,9,18,nS
+MC68EC040,output,390,B-14,38,,"BCLKtoAddress,CIOUT,LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",33,,6.5,15,nS
+MC68EC040,output,390,B-14,38,,"BCLKtoAddress,CIOUT,LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",40,,5.25,14,nS
+MC68EC040,output,390,B-14,39,,"BCLK to BB, TA, TIP High Imped- ance",20,,23,33,nS
+MC68EC040,output,390,B-14,39,,"BCLK to BB, TA, TIP High Imped- ance",25,,19,28,nS
+MC68EC040,output,390,B-14,39,,"BCLK to BB, TA, TIP High Imped- ance",33,,14,25,nS
+MC68EC040,output,390,B-14,39,,"BCLK to BB, TA, TIP High Imped- ance",40,,11.5,22,nS
+MC68EC040,output,390,B-14,40,,"BCLK to BR, BB Valid",20,,11.5,35,nS
+MC68EC040,output,390,B-14,40,,"BCLK to BR, BB Valid",25,,9,30,nS
+MC68EC040,output,390,B-14,40,,"BCLK to BR, BB Valid",33,,6.5,23,nS
+MC68EC040,output,390,B-14,40,,"BCLK to BR, BB Valid",40,,5.25,14,nS
+MC68EC040,output,390,B-14,43,,BCLK to MI Valid,20,,11.5,35,nS
+MC68EC040,output,390,B-14,43,,BCLK to MI Valid,25,,9,30,nS
+MC68EC040,output,390,B-14,43,,BCLK to MI Valid,33,,6.5,25,nS
+MC68EC040,output,390,B-14,43,,BCLK to MI Valid,40,,5.25,24,nS
+MC68EC040,output,390,B-14,48,,BCLK to TA Valid,20,,11.5,35,nS
+MC68EC040,output,390,B-14,48,,BCLK to TA Valid,25,,9,30,nS
+MC68EC040,output,390,B-14,48,,BCLK to TA Valid,33,,6.5,25,nS
+MC68EC040,output,390,B-14,48,,BCLK to TA Valid,40,,5.25,24,nS
+MC68EC040,output,390,B-14,50,,"BCLK to IPEND, PSTx, RSTO Valid",20,,11.5,35,nS
+MC68EC040,output,390,B-14,50,,"BCLK to IPEND, PSTx, RSTO Valid",25,,9,30,nS
+MC68EC040,output,390,B-14,50,,"BCLK to IPEND, PSTx, RSTO Valid",33,,6.5,25,nS
+MC68EC040,output,390,B-14,50,,"BCLK to IPEND, PSTx, RSTO Valid",40,,5.25,24,nS
+MC68EC040,input,391,B-15,15,,Data-In Valid to BCLK (Setup),20,,6,—,nS
+MC68EC040,input,391,B-15,15,,Data-In Valid to BCLK (Setup),25,,5,—,nS
+MC68EC040,input,391,B-15,15,,Data-In Valid to BCLK (Setup),33,,4,—,nS
+MC68EC040,input,391,B-15,15,,Data-In Valid to BCLK (Setup),40,,3,—,nS
+MC68EC040,input,391,B-15,16,,BCLK to Data-In Invalid (Hold),20,,5,—,nS
+MC68EC040,input,391,B-15,16,,BCLK to Data-In Invalid (Hold),25,,4,—,nS
+MC68EC040,input,391,B-15,16,,BCLK to Data-In Invalid (Hold),33,,4,—,nS
+MC68EC040,input,391,B-15,16,,BCLK to Data-In Invalid (Hold),40,,3,—,nS
+MC68EC040,input,391,B-15,17,,BCLKtoData-InHighImpedance (Read Followed by Write),20,,—,61,nS
+MC68EC040,input,391,B-15,17,,BCLKtoData-InHighImpedance (Read Followed by Write),25,,—,49,nS
+MC68EC040,input,391,B-15,17,,BCLKtoData-InHighImpedance (Read Followed by Write),33,,—,36.5,nS
+MC68EC040,input,391,B-15,17,,BCLKtoData-InHighImpedance (Read Followed by Write),40,,—,30.25,nS
+MC68EC040,input,391,B-15,22a,,TA Valid to BCLK (Setup),20,,12.5,—,nS
+MC68EC040,input,391,B-15,22a,,TA Valid to BCLK (Setup),25,,10,—,nS
+MC68EC040,input,391,B-15,22a,,TA Valid to BCLK (Setup),33,,10,—,nS
+MC68EC040,input,391,B-15,22a,,TA Valid to BCLK (Setup),40,,8,—,nS
+MC68EC040,input,391,B-15,22b,,TEA Valid to BCLK (Setup),20,,12.5,—,nS
+MC68EC040,input,391,B-15,22b,,TEA Valid to BCLK (Setup),25,,10,—,nS
+MC68EC040,input,391,B-15,22b,,TEA Valid to BCLK (Setup),33,,10,—,nS
+MC68EC040,input,391,B-15,22b,,TEA Valid to BCLK (Setup),40,,9,—,nS
+MC68EC040,input,391,B-15,22c,,TCI Valid to BCLK (Setup),20,,12.5,—,nS
+MC68EC040,input,391,B-15,22c,,TCI Valid to BCLK (Setup),25,,10,—,nS
+MC68EC040,input,391,B-15,22c,,TCI Valid to BCLK (Setup),33,,10,—,nS
+MC68EC040,input,391,B-15,22c,,TCI Valid to BCLK (Setup),40,,9,—,nS
+MC68EC040,input,391,B-15,22d,,TBI Valid to BCLK (Setup),20,,14,—,nS
+MC68EC040,input,391,B-15,22d,,TBI Valid to BCLK (Setup),25,,11,—,nS
+MC68EC040,input,391,B-15,22d,,TBI Valid to BCLK (Setup),33,,10,—,nS
+MC68EC040,input,391,B-15,22d,,TBI Valid to BCLK (Setup),40,,9,—,nS
+MC68EC040,input,391,B-15,23,,"BCLK to TA, TEA, TCI, TBI In- valid (Hold)",20,,2.5,—,nS
+MC68EC040,input,391,B-15,23,,"BCLK to TA, TEA, TCI, TBI In- valid (Hold)",25,,2,—,nS
+MC68EC040,input,391,B-15,23,,"BCLK to TA, TEA, TCI, TBI In- valid (Hold)",33,,2,—,nS
+MC68EC040,input,391,B-15,23,,"BCLK to TA, TEA, TCI, TBI In- valid (Hold)",40,,2,—,nS
+MC68EC040,input,391,B-15,24,,AVEC Valid to BCLK (Setup),20,,6,—,nS
+MC68EC040,input,391,B-15,24,,AVEC Valid to BCLK (Setup),25,,5,—,nS
+MC68EC040,input,391,B-15,24,,AVEC Valid to BCLK (Setup),33,,5,—,nS
+MC68EC040,input,391,B-15,24,,AVEC Valid to BCLK (Setup),40,,5,—,nS
+MC68EC040,input,391,B-15,25,,BCLK to AVEC Invalid (Hold),20,,2.5,—,nS
+MC68EC040,input,391,B-15,25,,BCLK to AVEC Invalid (Hold),25,,2,—,nS
+MC68EC040,input,391,B-15,25,,BCLK to AVEC Invalid (Hold),33,,2,—,nS
+MC68EC040,input,391,B-15,25,,BCLK to AVEC Invalid (Hold),40,,2,—,nS
+MC68EC040,input,391,B-15,41a,,BB Valid to BCLK (Setup),20,,8,—,nS
+MC68EC040,input,391,B-15,41a,,BB Valid to BCLK (Setup),25,,7,—,nS
+MC68EC040,input,391,B-15,41a,,BB Valid to BCLK (Setup),33,,7,—,nS
+MC68EC040,input,391,B-15,41a,,BB Valid to BCLK (Setup),40,,7,—,nS
+MC68EC040,input,391,B-15,41b,,BG Valid to BCLK (Setup),20,,10,—,nS
+MC68EC040,input,391,B-15,41b,,BG Valid to BCLK (Setup),25,,8,—,nS
+MC68EC040,input,391,B-15,41b,,BG Valid to BCLK (Setup),33,,7,—,nS
+MC68EC040,input,391,B-15,41b,,BG Valid to BCLK (Setup),40,,7,—,nS
+MC68EC040,input,391,B-15,41c,,CDIS Valid to BCLK (Setup),20,,12.5,—,nS
+MC68EC040,input,391,B-15,41c,,CDIS Valid to BCLK (Setup),25,,10,—,nS
+MC68EC040,input,391,B-15,41c,,CDIS Valid to BCLK (Setup),33,,8,—,nS
+MC68EC040,input,391,B-15,41c,,CDIS Valid to BCLK (Setup),40,,8,—,nS
+MC68EC040,input,391,B-15,41d,,IPLÅ Valid to BCLK (Setup),20,,5,—,nS
+MC68EC040,input,391,B-15,41d,,IPLÅ Valid to BCLK (Setup),25,,4,—,nS
+MC68EC040,input,391,B-15,41d,,IPLÅ Valid to BCLK (Setup),33,,3,—,nS
+MC68EC040,input,391,B-15,41d,,IPLÅ Valid to BCLK (Setup),40,,3,—,nS
+MC68EC040,input,391,B-15,42,,"BCLK to BB, BG, CDIS, IPLÅ In- valid (Hold)",20,,2.5,—,nS
+MC68EC040,input,391,B-15,42,,"BCLK to BB, BG, CDIS, IPLÅ In- valid (Hold)",25,,2,—,nS
+MC68EC040,input,391,B-15,42,,"BCLK to BB, BG, CDIS, IPLÅ In- valid (Hold)",33,,2,—,nS
+MC68EC040,input,391,B-15,42,,"BCLK to BB, BG, CDIS, IPLÅ In- valid (Hold)",40,,2,—,nS
+MC68EC040,input,391,B-15,44a,,Address Valid to BCLK (Setup),20,,10,—,nS
+MC68EC040,input,391,B-15,44a,,Address Valid to BCLK (Setup),25,,8,—,nS
+MC68EC040,input,391,B-15,44a,,Address Valid to BCLK (Setup),33,,7,—,nS
+MC68EC040,input,391,B-15,44a,,Address Valid to BCLK (Setup),40,,7,—,nS
+MC68EC040,input,391,B-15,44b,,SIZx Valid to BCLK (Setup),20,,15,—,nS
+MC68EC040,input,391,B-15,44b,,SIZx Valid to BCLK (Setup),25,,12,—,nS
+MC68EC040,input,391,B-15,44b,,SIZx Valid to BCLK (Setup),33,,8,—,nS
+MC68EC040,input,391,B-15,44b,,SIZx Valid to BCLK (Setup),40,,8,—,nS
+MC68EC040,input,391,B-15,44c,,TTx Valid to BCLK (Setup),20,,7.5,—,nS
+MC68EC040,input,391,B-15,44c,,TTx Valid to BCLK (Setup),25,,6,—,nS
+MC68EC040,input,391,B-15,44c,,TTx Valid to BCLK (Setup),33,,8.5,—,nS
+MC68EC040,input,391,B-15,44c,,TTx Valid to BCLK (Setup),40,,8.5,—,nS
+MC68EC040,input,391,B-15,44d,,R/W Valid to BCLK (Setup),20,,7.7,—,nS
+MC68EC040,input,391,B-15,44d,,R/W Valid to BCLK (Setup),25,,6,—,nS
+MC68EC040,input,391,B-15,44d,,R/W Valid to BCLK (Setup),33,,5,—,nS
+MC68EC040,input,391,B-15,44d,,R/W Valid to BCLK (Setup),40,,5,—,nS
+MC68EC040,input,391,B-15,44e,,SCx Valid to BCLK (Setup),20,,12.5,—,nS
+MC68EC040,input,391,B-15,44e,,SCx Valid to BCLK (Setup),25,,10,—,nS
+MC68EC040,input,391,B-15,44e,,SCx Valid to BCLK (Setup),33,,11,—,nS
+MC68EC040,input,391,B-15,44e,,SCx Valid to BCLK (Setup),40,,8,—,nS
+MC68EC040,input,391,B-15,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",20,,2.5,—,nS
+MC68EC040,input,391,B-15,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",25,,2,—,nS
+MC68EC040,input,391,B-15,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",33,,2,—,nS
+MC68EC040,input,391,B-15,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",40,,2,—,nS
+MC68EC040,input,391,B-15,46,,TS Valid to BCLK (Setup),20,,6,—,nS
+MC68EC040,input,391,B-15,46,,TS Valid to BCLK (Setup),25,,5,—,nS
+MC68EC040,input,391,B-15,46,,TS Valid to BCLK (Setup),33,,9,—,nS
+MC68EC040,input,391,B-15,46,,TS Valid to BCLK (Setup),40,,7,—,nS
+MC68EC040,input,391,B-15,47,,BCLK to TS Invalid (Hold),20,,2.5,—,nS
+MC68EC040,input,391,B-15,47,,BCLK to TS Invalid (Hold),25,,2,—,nS
+MC68EC040,input,391,B-15,47,,BCLK to TS Invalid (Hold),33,,2,—,nS
+MC68EC040,input,391,B-15,47,,BCLK to TS Invalid (Hold),40,,2,—,nS
+MC68EC040,input,391,B-15,49,,BCLK to BB High Impedance (MC68EC040 Assumes Bus Mastership),20,,—,11,nS
+MC68EC040,input,391,B-15,49,,BCLK to BB High Impedance (MC68EC040 Assumes Bus Mastership),25,,—,9,nS
+MC68EC040,input,391,B-15,49,,BCLK to BB High Impedance (MC68EC040 Assumes Bus Mastership),33,,—,9,nS
+MC68EC040,input,391,B-15,49,,BCLK to BB High Impedance (MC68EC040 Assumes Bus Mastership),40,,—,9,nS
+MC68EC040,input,391,B-15,51,,RSTI Valid to BCLK,20,,6,—,nS
+MC68EC040,input,391,B-15,51,,RSTI Valid to BCLK,25,,5,—,nS
+MC68EC040,input,391,B-15,51,,RSTI Valid to BCLK,33,,4,—,nS
+MC68EC040,input,391,B-15,51,,RSTI Valid to BCLK,40,,4,—,nS
+MC68EC040,input,391,B-15,52,,BCLK to RSTI Invalid,20,,2.5,—,nS
+MC68EC040,input,391,B-15,52,,BCLK to RSTI Invalid,25,,2,—,nS
+MC68EC040,input,391,B-15,52,,BCLK to RSTI Invalid,33,,2,—,nS
+MC68EC040,input,391,B-15,52,,BCLK to RSTI Invalid,40,,2,—,nS
+MC68040V/MC68EC040V,clock,417,C-21,,,Frequency of Operation,0–16.67,,0,16.67,MHz
+MC68040V/MC68EC040V,clock,417,C-21,,,Frequency of Operation,25,,16.67,25,MHz
+MC68040V/MC68EC040V,clock,417,C-21,,,Frequency of Operation,33,,16.67,33,MHz
+MC68040V/MC68EC040V,clock,417,C-21,5,,BCLK Cycle Time,0–16.67,,60,—,ns
+MC68040V/MC68EC040V,clock,417,C-21,5,,BCLK Cycle Time,25,,40,60,ns
+MC68040V/MC68EC040V,clock,417,C-21,5,,BCLK Cycle Time,33,,30,60,ns
+MC68040V/MC68EC040V,clock,417,C-21,"6,7",1,BCLK Rise and Fall Time,0–16.67,,—,2,ns
+MC68040V/MC68EC040V,clock,417,C-21,"6,7",1,BCLK Rise and Fall Time,25,,—,2,ns
+MC68040V/MC68EC040V,clock,417,C-21,"6,7",1,BCLK Rise and Fall Time,33,,—,2,ns
+MC68040V/MC68EC040V,clock,417,C-21,8,,BCLK Duty Cycle Measured at 1.5 V,0–16.67,,45,55,%
+MC68040V/MC68EC040V,clock,417,C-21,8,,BCLK Duty Cycle Measured at 1.5 V,25,,45,55,%
+MC68040V/MC68EC040V,clock,417,C-21,8,,BCLK Duty Cycle Measured at 1.5 V,33,,45,55,%
+MC68040V/MC68EC040V,clock,417,C-21,8a,2,BCLK Pulse Width High Measured at 1.5 V,0–16.67,,28.5,—,ns
+MC68040V/MC68EC040V,clock,417,C-21,8a,2,BCLK Pulse Width High Measured at 1.5 V,25,,18,22,ns
+MC68040V/MC68EC040V,clock,417,C-21,8a,2,BCLK Pulse Width High Measured at 1.5 V,33,,13.63,16.66,ns
+MC68040V/MC68EC040V,clock,417,C-21,8b,2,BCLK Pulse Width Low Measured at 1.5 V,0–16.67,,28.5,—,ns
+MC68040V/MC68EC040V,clock,417,C-21,8b,2,BCLK Pulse Width Low Measured at 1.5 V,25,,18,22,ns
+MC68040V/MC68EC040V,clock,417,C-21,8b,2,BCLK Pulse Width Low Measured at 1.5 V,33,,13.63,16.66,ns
+MC68040V/MC68EC040V,clock,417,C-21,9,,BCLK edge to edge jitter,0–16.67,,—,—,ps
+MC68040V/MC68EC040V,clock,417,C-21,9,,BCLK edge to edge jitter,25,,—,20,ps
+MC68040V/MC68EC040V,clock,417,C-21,9,,BCLK edge to edge jitter,33,,—,20,ps
+MC68040V/MC68EC040V,output,418,C-22,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx, R/W, SIZx, TLNx, TMx, TTx, UPAx Valid",0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx, R/W, SIZx, TLNx, TMx, TTx, UPAx Valid",25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,11,,"BCLK to Address, CIOUT, LOCK, LOCKE, PSTx, R/W, SIZx, TLNx, TMx, TTx, UPAx Valid",33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,12,,BCLK to Output Invalid (Output Hold),0–16.67,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,12,,BCLK to Output Invalid (Output Hold),25,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,12,,BCLK to Output Invalid (Output Hold),33,,6.5,—,ns
+MC68040V/MC68EC040V,output,418,C-22,13,,BCLK to TS Valid,0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,13,,BCLK to TS Valid,25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,13,,BCLK to TS Valid,33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,14,,BCLK to TIP Valid,0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,14,,BCLK to TIP Valid,25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,14,,BCLK to TIP Valid,33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,18,,BCLK to Data-Out Valid,0–16.67,,9,32,ns
+MC68040V/MC68EC040V,output,418,C-22,18,,BCLK to Data-Out Valid,25,,9,32,ns
+MC68040V/MC68EC040V,output,418,C-22,18,,BCLK to Data-Out Valid,33,,6.5,27,ns
+MC68040V/MC68EC040V,output,418,C-22,19,,BCLK to Data-Out Invalid (Output Hold),0–16.67,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,19,,BCLK to Data-Out Invalid (Output Hold),25,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,19,,BCLK to Data-Out Invalid (Output Hold),33,,6.5,—,ns
+MC68040V/MC68EC040V,output,418,C-22,20,,BCLK to Output Low Impedance,0–16.67,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,20,,BCLK to Output Low Impedance,25,,9,—,ns
+MC68040V/MC68EC040V,output,418,C-22,20,,BCLK to Output Low Impedance,33,,6.5,—,ns
+MC68040V/MC68EC040V,output,418,C-22,21,,BCLK to Data-Out High Impedance,0–16.67,,9,20,ns
+MC68040V/MC68EC040V,output,418,C-22,21,,BCLK to Data-Out High Impedance,25,,9,20,ns
+MC68040V/MC68EC040V,output,418,C-22,21,,BCLK to Data-Out High Impedance,33,,6.5,17,ns
+MC68040V/MC68EC040V,output,418,C-22,38,,"BCLK to Address, CIOUT, LOCK, LOCKE , R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",0–16.67,,9,18,ns
+MC68040V/MC68EC040V,output,418,C-22,38,,"BCLK to Address, CIOUT, LOCK, LOCKE , R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",25,,9,18,ns
+MC68040V/MC68EC040V,output,418,C-22,38,,"BCLK to Address, CIOUT, LOCK, LOCKE , R/W, SIZx, TS, TLNx, TMx, TTx, UPAx High Impedance",33,,6.5,15,ns
+MC68040V/MC68EC040V,output,418,C-22,39,,"BCLK to BB, TA, TIP High Impedance",0–16.67,,19,28,ns
+MC68040V/MC68EC040V,output,418,C-22,39,,"BCLK to BB, TA, TIP High Impedance",25,,19,28,ns
+MC68040V/MC68EC040V,output,418,C-22,39,,"BCLK to BB, TA, TIP High Impedance",33,,14,25,ns
+MC68040V/MC68EC040V,output,418,C-22,40,,"BCLK to BR, BB Valid",0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,40,,"BCLK to BR, BB Valid",25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,40,,"BCLK to BR, BB Valid",33,,6.5,23,ns
+MC68040V/MC68EC040V,output,418,C-22,43,,BCLK to MI Valid,0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,43,,BCLK to MI Valid,25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,43,,BCLK to MI Valid,33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,48,,BCLK to TA Valid,0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,48,,BCLK to TA Valid,25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,48,,BCLK to TA Valid,33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,50,,"BCLK to IPEND, PSTx, RSTO Valid",0–16.67,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,50,,"BCLK to IPEND, PSTx, RSTO Valid",25,,9,30,ns
+MC68040V/MC68EC040V,output,418,C-22,50,,"BCLK to IPEND, PSTx, RSTO Valid",33,,6.5,25,ns
+MC68040V/MC68EC040V,output,418,C-22,W,,RSTI active to SCD inactive.,0–16.67,,8,100,ns
+MC68040V/MC68EC040V,output,418,C-22,W,,RSTI active to SCD inactive.,25,,8,100,ns
+MC68040V/MC68EC040V,output,418,C-22,W,,RSTI active to SCD inactive.,33,,8,100,ns
+MC68040V/MC68EC040V,output,418,C-22,A,,IPLx to SCD invalid,0–16.67,,8,100,ns
+MC68040V/MC68EC040V,output,418,C-22,A,,IPLx to SCD invalid,25,,8,100,ns
+MC68040V/MC68EC040V,output,418,C-22,A,,IPLx to SCD invalid,33,,8,100,ns
+MC68040V/MC68EC040V,input,419,C-23,15,,Data-In Valid to BCLK (Setup),0–16.67,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,15,,Data-In Valid to BCLK (Setup),25,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,15,,Data-In Valid to BCLK (Setup),33,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,16,,BCLK to Data-In Invalid (Hold),0–16.67,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,16,,BCLK to Data-In Invalid (Hold),25,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,16,,BCLK to Data-In Invalid (Hold),33,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,17,,BCLK to Data-In High Impedance (Read Followed by Write),0–16.67,,—,49,ns
+MC68040V/MC68EC040V,input,419,C-23,17,,BCLK to Data-In High Impedance (Read Followed by Write),25,,—,49,ns
+MC68040V/MC68EC040V,input,419,C-23,17,,BCLK to Data-In High Impedance (Read Followed by Write),33,,—,36.5,ns
+MC68040V/MC68EC040V,input,419,C-23,22a,,TA Valid to BCLK (Setup),0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22a,,TA Valid to BCLK (Setup),25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22a,,TA Valid to BCLK (Setup),33,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22b,,TEA Valid to BCLK (Setup),0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22b,,TEA Valid to BCLK (Setup),25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22b,,TEA Valid to BCLK (Setup),33,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22c,,TCI Valid to BCLK (Setup),0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22c,,TCI Valid to BCLK (Setup),25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22c,,TCI Valid to BCLK (Setup),33,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22d,,TBI Valid to BCLK (Setup),0–16.67,,11,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22d,,TBI Valid to BCLK (Setup),25,,11,—,ns
+MC68040V/MC68EC040V,input,419,C-23,22d,,TBI Valid to BCLK (Setup),33,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,23,,"BCLK to TA, TEA, TCI, TBI Invalid (Hold)",33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,24,,AVEC Valid to BCLK (Setup),0–16.67,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,24,,AVEC Valid to BCLK (Setup),25,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,24,,AVEC Valid to BCLK (Setup),33,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,25,,BCLK to AVEC Invalid (Hold),0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,25,,BCLK to AVEC Invalid (Hold),25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,25,,BCLK to AVEC Invalid (Hold),33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41a,,BB Valid to BCLK (Setup),0–16.67,,7,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41a,,BB Valid to BCLK (Setup),25,,7,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41a,,BB Valid to BCLK (Setup),33,,7,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41b,,BG Valid to BCLK (Setup),0–16.67,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41b,,BG Valid to BCLK (Setup),25,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41b,,BG Valid to BCLK (Setup),33,,7,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41c,,"CDIS, MDIS* Valid to BCLK (Setup)",0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41c,,"CDIS, MDIS* Valid to BCLK (Setup)",25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41c,,"CDIS, MDIS* Valid to BCLK (Setup)",33,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41d,,IPLx Valid to BCLK (Setup),0–16.67,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41d,,IPLx Valid to BCLK (Setup),25,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,41d,,IPLx Valid to BCLK (Setup),33,,3,—,ns
+MC68040V/MC68EC040V,input,419,C-23,42,,"BCLK to BB, BG, CDIS, MDIS*, IPLx Invalid (Hold)",0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,42,,"BCLK to BB, BG, CDIS, MDIS*, IPLx Invalid (Hold)",25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,42,,"BCLK to BB, BG, CDIS, MDIS*, IPLx Invalid (Hold)",33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44a,,Address Valid to BCLK (Setup),0–16.67,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44a,,Address Valid to BCLK (Setup),25,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44a,,Address Valid to BCLK (Setup),33,,7,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44b,,SIZx Valid to BCLK (Setup),0–16.67,,12,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44b,,SIZx Valid to BCLK (Setup),25,,12,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44b,,SIZx Valid to BCLK (Setup),33,,8,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44c,,TTx Valid to BCLK (Setup),0–16.67,,6,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44c,,TTx Valid to BCLK (Setup),25,,6,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44c,,TTx Valid to BCLK (Setup),33,,8.5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44d,,R/W Valid to BCLK (Setup),0–16.67,,6,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44d,,R/W Valid to BCLK (Setup),25,,6,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44d,,R/W Valid to BCLK (Setup),33,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44e,,SCx Valid to BCLK (Setup),0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44e,,SCx Valid to BCLK (Setup),25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,44e,,SCx Valid to BCLK (Setup),33,,11,—,ns
+MC68040V/MC68EC040V,input,419,C-23,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,45,,"BCLK to Address SIZx, TTx, R/W, SCx Invalid (Hold)",33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,46,,TS Valid to BCLK (Setup),0–16.67,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,46,,TS Valid to BCLK (Setup),25,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,46,,TS Valid to BCLK (Setup),33,,9,—,ns
+MC68040V/MC68EC040V,input,419,C-23,47,,BCLK to TS Invalid (Hold),0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,47,,BCLK to TS Invalid (Hold),25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,47,,BCLK to TS Invalid (Hold),33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,49,,BCLK to BB High Impedance (Processor Assumes Bus Mastership),0–16.67,,—,9,ns
+MC68040V/MC68EC040V,input,419,C-23,49,,BCLK to BB High Impedance (Processor Assumes Bus Mastership),25,,—,9,ns
+MC68040V/MC68EC040V,input,419,C-23,49,,BCLK to BB High Impedance (Processor Assumes Bus Mastership),33,,—,9,ns
+MC68040V/MC68EC040V,input,419,C-23,51,,RSTI Valid to BCLK,0–16.67,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,51,,RSTI Valid to BCLK,25,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,51,,RSTI Valid to BCLK,33,,4,—,ns
+MC68040V/MC68EC040V,input,419,C-23,52,,BCLK to RSTI Invalid,0–16.67,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,52,,BCLK to RSTI Invalid,25,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,52,,BCLK to RSTI Invalid,33,,2,—,ns
+MC68040V/MC68EC040V,input,419,C-23,B,,"LFO change to valid IPLx, RSTI (setup)",0–16.67,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,B,,"LFO change to valid IPLx, RSTI (setup)",25,,5,—,ns
+MC68040V/MC68EC040V,input,419,C-23,B,,"LFO change to valid IPLx, RSTI (setup)",33,,5,,ns
+MC68040V/MC68EC040V,input,419,C-23,D,,IPEND valid to IPLx invalid (Hold),0–16.67,,0,—,ns
+MC68040V/MC68EC040V,input,419,C-23,D,,IPEND valid to IPLx invalid (Hold),25,,0,—,ns
+MC68040V/MC68EC040V,input,419,C-23,D,,IPEND valid to IPLx invalid (Hold),33,,0,—,ns
+MC68040V/MC68EC040V,input,419,C-23,V,,"RSTI pulse width, leaving LPSTOP mode",0–16.67,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,V,,"RSTI pulse width, leaving LPSTOP mode",25,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,V,,"RSTI pulse width, leaving LPSTOP mode",33,,10,—,ns
+MC68040V/MC68EC040V,input,419,C-23,Z,,"IPLx, RSTI valid to LFO change (Hold)",0–16.67,,500,—,ns
+MC68040V/MC68EC040V,input,419,C-23,Z,,"IPLx, RSTI valid to LFO change (Hold)",25,,500,—,ns
+MC68040V/MC68EC040V,input,419,C-23,Z,,"IPLx, RSTI valid to LFO change (Hold)",33,,500,—,ns

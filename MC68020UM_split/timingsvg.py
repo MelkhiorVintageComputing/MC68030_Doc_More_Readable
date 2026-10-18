@@ -94,12 +94,14 @@ class Fig:
         mid-rail line — this is what the arbitration figure shows when the
         processor stops driving the bus.  A level of None inside `edges` does
         the same thing at that instant and lets the signal come back, which is
-        what an arbitration figure needs when the bus is handed back."""
+        what an arbitration figure needs when the bus is handed back.
+        `start=None` begins the signal undriven, on the mid rail - a snooped
+        cycle's TA OUT is not driven until the processor responds."""
         r = self._row(name, label, lanes)
         hi, lo = r["top"], r["top"] + AMP
         mid = r["top"] + AMP / 2
         end = self.x(z_from) if z_from is not None else self.x(self.states + self.trail)
-        lvl = hi if start else lo
+        lvl = mid if start is None else (hi if start else lo)
         d = ["M %.1f,%.1f" % (self.x(-self.lead), lvl)]
         for t, v in edges:
             if z_from is not None and t >= z_from:
