@@ -1,0 +1,16 @@
+section,pdf_page,printed_page,characteristic,condition,signals,symbol,min,max,unit,note
+12.1,245,12-1,Supply Voltage,,,VCC,-0.3,+7.0,V,
+12.1,245,12-1,Input Voltage,,,Vin,-0.5,+7.0,V,
+12.1,245,12-1,Operating Temperature,,,TA,0,70,C,
+12.1,245,12-1,Storage Temperature,,,Tstg,-55,+150,C,
+12.2,245,12-1,"Thermal Resistance - Ceramic, Junction to Ambient",,,thetaJA,,30,C/W,"Marked *Estimated; a single value, not a limit. The table heads its unit column ""Rating""."
+12.2,245,12-1,"Thermal Resistance - Ceramic, Junction to Case",,,thetaJC,,15,C/W,"Marked *Estimated; a single value, not a limit."
+12.4,246,12-2,Input High Voltage,,,VIH,2.0,VCC,V,"Max is the symbol VCC, not a number."
+12.4,246,12-2,Input Low Voltage,,,VIL,GND-0.5,0.8,V,Min is symbolic: GND minus 0.5 V.
+12.4,246,12-2,Input Leakage Current,@ 5.25 V,"CLK, RESET, LA8-LA31, LAS, LBRI, LBGI, PBR, PBGACK, ASYNC",Iin,,10,uA,
+12.4,246,12-2,Hi-Z (Off-State) Input Current,@ 2.4 V/0.4 V,"DSACK0, DSACK1, D0-D31, FC0-FC3, SIZ0-SIZ1, PAS, DS, R/W, RMC, BERR, HALT, LBGACK",ITSI,,20,uA,
+12.4,246,12-2,Output High Voltage,IOH = -400 uA,"A0-A7, DSACK0, DSACK1, D0-D31, FC0-FC3, SIZ0-SIZ1, PAS, DS, R/W, RMC, BERR, HALT, LBGACK, PA8-PA31, DBDIS, LBRO, LBGO, PBG, CLI",VOH,2.4,,V,
+12.4,246,12-2,Output Low Voltage,IOL = 5.3 mA,"DSACK0, DSACK1, HALT, PAS, DS, R/W, RMC, BERR, LBGACK, DBDIS, LBRO, LBGO, PGB, CLI",VOL,,0.5,V,"The signal list prints ""PGB"" for PBG."
+12.4,246,12-2,Output Low Voltage,IOL = 3.2 mA,"D0-D31, A0-A7, FC0-FC3, SIZ0-SIZ1, PA8-PA31",VOL,,0.5,V,
+12.4,246,12-2,Power Dissipation,,,PD,,1.50,W,
+12.4,246,12-2,Capacitance,"Vin = 0, TA = 25 C, f = 1 MHz",,Cin,,20,pF,Periodically sampled rather than 100% tested.

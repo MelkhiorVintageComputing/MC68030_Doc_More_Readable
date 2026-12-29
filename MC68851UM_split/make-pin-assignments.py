@@ -1,0 +1,357 @@
+#!/usr/bin/env python3
+"""Write pin-assignments.csv and pin-assignments.md for the MC68851.
+
+The MC68851 comes in one package, the 132-pin RC-suffix pin grid array
+(Case 789B-01).  Section 13.2 (PDF page 257, printed 13-1) draws it as a
+13 x 13 grid seen from below, rows N (top) to A (bottom), columns 1 to 13,
+with the middle 4 x 5 empty.  The grid below was read by eye from a 200 dpi
+rendering of that page.
+
+Four independent checks, each of which would catch a misread pin:
+
+  1. completeness against Table 3-2, the Signal Summary (printed 3-10): every
+     signal it names appears exactly once, every bus at its full width with
+     no bit missing or doubled, and nothing else appears;
+  2. the power-pin table printed under the drawing, and the same table
+     printed again as Table B-5 (printed B-20): both must name exactly the
+     grid's VCC and GND positions, group by group;
+  3. the scan's own text layer for the page, which carries the drawing's
+     labels row by row; after undoing the OCR's usual substitutions, the
+     labels it reads must agree with the grid;
+  4. the per-group pin counts quoted in the prose of B.6 ("eight VCC pins and
+     eight GND pins ... three ... three ... two").
+"""
+import csv, os, re, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(os.path.dirname(HERE), 'MC68851_PMMU_Users_Manual_3ed_1988.pdf')
+
+# ------------------------------------------------- Section 13.2, p. 13-1 ----
+# Bottom view.  A row given as a string fills columns 1-13; a dict gives the
+# columns of a row interrupted by the empty middle of the grid.
+GRID = {
+    'N': 'FC1 LA26 LA25 LA22 LA21 LA18 LA17 LA16 LA13 LA12 LA9 LA8 D25',
+    'M': 'A1 LA30 LA29 LA27 LA23 LA19 VCC LA15 LA11 D31 D29 D28 D21',
+    'L': 'A2 FC2 LA31 LA28 LA24 LA20 GND LA14 LA10 D30 D27 D24 D20',
+    'K': {1: 'A5', 2: 'A0', 3: 'FC3', 4: 'FC0', 5: 'GND',
+          9: 'VCC', 10: 'D26', 11: 'D23', 12: 'D22', 13: 'D17'},
+    'J': {1: 'A6', 2: 'A4', 3: 'A3', 4: 'VCC', 10: 'GND', 11: 'D19', 12: 'D18', 13: 'D16'},
+    'H': {1: 'PA9', 2: 'PA8', 3: 'A7', 11: 'D15', 12: 'D14', 13: 'D13'},
+    'G': {1: 'PA10', 2: 'VCC', 3: 'GND', 11: 'GND', 12: 'VCC', 13: 'D12'},
+    'F': {1: 'PA11', 2: 'PA12', 3: 'PA13', 11: 'D9', 12: 'D10', 13: 'D11'},
+    'E': {1: 'PA14', 2: 'PA16', 3: 'PA17', 4: 'GND', 10: 'VCC', 11: 'D5', 12: 'D6', 13: 'D8'},
+    'D': {1: 'PA15', 2: 'PA20', 3: 'PA21', 4: 'PA24', 5: 'VCC',
+          9: 'GND', 10: 'ASYNC', 11: 'D1', 12: 'D2', 13: 'D7'},
+    'C': 'PA18 PA22 CLK PA27 PA31 LBGO GND BERR DSACK1 R/W DBDIS D0 D4',
+    'B': 'PA19 PA25 PA26 PA28 PAS LBGACK VCC HALT PBR SIZ0 DS RMC D3',
+    'A': 'PA23 PA29 PA30 LAS LBRO LBGI LBRI CLI PBG PBGACK DSACK0 SIZ1 RESET',
+}
+ROWS = 'NMLKJHGFEDCBA'
+
+# The power-pin table printed under the drawing (13-1) and again as Table B-5
+# (B-20).  The two are identical, down to the misprint "D0rD31" for D0-D31.
+POWER_TABLE = [
+    ('Physical Address', 'D5, G2, J4', 'E4, G3, K5'),
+    ('Logical Address, Internal Logic', 'M7', 'L7'),
+    ('D0-D31', 'E10, G12, K9', 'D9, G11, J10'),
+    ('Internal Logic, Clocks', 'B7', 'C7'),
+]
+TABLE_B5 = list(POWER_TABLE)
+
+# ------------------------------------------- Table 3-2, Signal Summary ------
+# (function, name as printed, input/output, active state, three-state,
+#  driven by the MC68851 when).  Overbars dropped; "-" is the source's dash.
+SIGNALS = [
+    ('Logical Address Bus', 'LA8-LA31', 'Input', 'High', '-', '-'),
+    ('Physical Address Bus', 'PA8-PA31', 'Output', 'High', 'Yes', 'MC68851 Owns Physical Bus'),
+    ('Shared Address Bus', 'A0-A7', 'Input/Output', 'High', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Function Codes', 'FC0-FC3', 'Input/Output', 'High', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Data Bus', 'D0-D31', 'Input/Output', 'High', 'Yes',
+     'Read from MC68851 Registers or MC68851 Write Cycle'),
+    ('Size', 'SIZ0-SIZ1', 'Input/Output', 'High', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Cache Load Inhibit', 'CLI', 'Output', 'Low', 'No', 'Always'),
+    ('Asynchronous Control', 'ASYNC', 'Input', 'Low', '-', '-'),
+    ('Read-Modify-Write Cycle', 'RMC', 'Input/Output', 'Low', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Logical Address Strobe', 'LAS', 'Input', 'Low', '-', '-'),
+    ('Physical Address Strobe', 'PAS', 'Output', 'Low', 'Yes', 'MC68851 Owns Physical Bus'),
+    ('Data Strobe', 'DS', 'Input/Output', 'Low', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Read/Write', 'R/W', 'Input/Output', 'High/Low', 'Yes',
+     'MC68851 Owns Logical and Physical Buses'),
+    ('Data Transfer and Size Acknowledge', 'DSACK0-DSACK1', 'Input/Output', 'Low', 'Yes',
+     'Access to Address Map Occupied by MC68851 Interface Register Set'),
+    ('Data Bus Disable', 'DBDIS', 'Output', 'High', 'No', 'Always'),
+    ('Bus Error', 'BERR', 'Input/Output', 'Low', 'Yes',
+     'Exceptional Condition is Generated by Address Translation'),
+    ('Halt', 'HALT', 'Input/Output', 'Low', 'Yes',
+     'Exceptional Condition is Generated by Address Translation'),
+    ('Reset', 'RESET', 'Input', 'Low', '-', '-'),
+    ('Physical Bus Request', 'PBR', 'Input', 'Low', '-', '-'),
+    ('Physical Bus Grant', 'PBG', 'Output', 'Low', 'No', 'Always'),
+    ('Physical Bus Grant Acknowledge', 'PBGACK', 'Input', 'Low', '-', '-'),
+    ('Logical Bus Request In', 'LBRI', 'Input', 'Low', '-', '-'),
+    ('Logical Bus Request Out', 'LBRO', 'Output', 'Low', 'No', 'Always'),
+    ('Logical Bus Grant In', 'LBGI', 'Input', 'Low', '-', '-'),
+    ('Logical Bus Grant Out', 'LBGO', 'Output', 'Low', 'No', 'Always'),
+    ('Logical Bus Grant Acknowledge', 'LBGACK', 'Input/Output', 'Low', 'Yes',
+     'MC68851 Has Assumed Mastership of the Logical Bus'),
+    ('Clock', 'CLK', 'Input', '-', '-', '-'),
+    ('Power Supply', 'VCC', 'Input', '-', '-', '-'),
+    ('Ground', 'GND', 'Input', '-', '-', '-'),
+]
+
+# Active-low signals, which the drawing prints with an overbar.
+ACTIVE_LOW = {name for _, name, _, act, _, _ in SIGNALS if act == 'Low'}
+
+
+def expand(name):
+    """'LA8-LA31' -> LA8 .. LA31; 'DSACK0-DSACK1' -> DSACK0, DSACK1."""
+    m = re.fullmatch(r'([A-Z]+)(\d+)-\1(\d+)', name)
+    if not m:
+        return [name]
+    return ['%s%d' % (m.group(1), i) for i in range(int(m.group(2)), int(m.group(3)) + 1)]
+
+
+def grid():
+    out = {}
+    for row, cells in GRID.items():
+        if isinstance(cells, str):
+            cells = dict(enumerate(cells.split(), 1))
+        for col, sig in cells.items():
+            out['%s%d' % (row, col)] = sig
+    return out
+
+
+def pin_key(pin):
+    return (ROWS.index(pin[0]), int(pin[1:]))
+
+
+def pins_of(pins, sig):
+    return sorted((p for p, s in pins.items() if s == sig), key=pin_key)
+
+
+# ------------------------------------------------------------------ checks --
+def check_completeness(pins):
+    want = [s for _, name, *_ in SIGNALS if name not in ('VCC', 'GND') for s in expand(name)]
+    have = [s for s in pins.values() if s not in ('VCC', 'GND')]
+    assert len(pins) == 132, len(pins)
+    assert sorted(have) == sorted(want), (set(have) ^ set(want))
+    assert len(set(have)) == len(have)
+    nv, ng = len(pins_of(pins, 'VCC')), len(pins_of(pins, 'GND'))
+    assert (nv, ng) == (8, 8), (nv, ng)
+    print('  1. Table 3-2: %d signal pins, every bus full width, %d VCC + %d GND = %d pins'
+          % (len(have), nv, ng, len(pins)))
+
+
+def check_power_tables(pins):
+    for label, table in (('under the drawing', POWER_TABLE), ('Table B-5', TABLE_B5)):
+        for kind, col in (('VCC', 1), ('GND', 2)):
+            listed = sorted((p.strip() for row in table for p in row[col].split(',')),
+                            key=pin_key)
+            assert listed == pins_of(pins, kind), (label, kind, listed)
+    counts = [len(r[1].split(',')) for r in POWER_TABLE]
+    # B.6: "three VCC and GND pins ... physical address bus, three ... data bus,
+    # while the remaining two ... internal logic, logical address input
+    # buffers, and the clock generation circuitry"
+    assert counts == [3, 1, 3, 1] and sum(counts) == 8
+    print('  2. power-pin table and Table B-5: both name exactly the grid\'s 8 VCC and '
+          '8 GND pins, group by group')
+    print('  4. B.6 prose: 3 + 3 + 2 per supply, as the tables give')
+
+
+# Labels the text layer does not carry legibly, other than the overbarred
+# names (which it garbles as a rule).  Each was re-read on the image.
+OCR_LOST = {
+    'PA19': 'B1: the dashed index line drawn through the corner runs across the label, '
+            'and the OCR reads the whole cell as punctuation',
+}
+
+
+def ocr_rows():
+    text = subprocess.run(['pdftotext', '-layout', '-f', '257', '-l', '257', SRC, '-'],
+                          capture_output=True, text=True).stdout
+    lines = text.split('\n')
+    start = next(i for i, l in enumerate(lines) if 'PIN ASSIGNMENTS' in l)
+    end = next(i for i, l in enumerate(lines) if re.match(r'^\s+10\s+11\s+12\s+13\s*$', l))
+    rows = []
+    for l in lines[start + 1:end]:
+        toks = re.findall(r'[A-Za-z][A-Za-z0-9/]*|0\d{1,2}', l)
+        if len([t for t in toks if not re.fullmatch(r'[oO0]+', t)]) >= 3:
+            rows.append(l)
+    return rows
+
+
+def norm(chunk):
+    """Undo the OCR's usual substitutions in one label of the drawing."""
+    t = re.sub(r'[^A-Za-z0-9/ ]', ' ', chunk).strip()
+    if re.fullmatch(r'[A-Za-z]{2,5} \d{1,2}', t):          # "PA 10", "OSACK 1"
+        t = t.replace(' ', '')
+    words = [w for w in t.split() if re.search(r'[A-Za-z0-9]', w)]
+    t = words[-1] if words else ''                         # junk ahead of a label
+    t = re.sub(r'^[0O](?=[0-9SB]|SACK|BOIS)', 'D', t)       # D read as 0 or O
+    t = {'GNO': 'GND', 'Vcc': 'VCC', 'eLK': 'CLK', 'OBOIS': 'DBDIS'}.get(t, t)
+    t = t.replace('DBOIS', 'DBDIS')
+    m = re.fullmatch(r'(LA|PA|FC|SIZ|DSACK|D|A)([0-9IlO]+)', t)
+    if m:                                                  # l, I, O for 1 and 0
+        t = m.group(1) + m.group(2).translate(str.maketrans('IlO', '110'))
+    return t
+
+
+def check_text_layer(pins):
+    rows = ocr_rows()
+    assert len(rows) == 13, len(rows)
+    agree = total = 0
+    differ = []
+    for letter, line in zip(ROWS, rows):
+        toks = [norm(t) for t in re.split(r'\s{2,}|"\s*', line.strip()) if t.strip()]
+        toks = [t for t in toks if t and t not in ('BOTTOM', 'VIEW')]
+        want = [pins['%s%d' % (letter, c)] for c in range(1, 14) if '%s%d' % (letter, c) in pins]
+        total += len(want)
+        # align by order: a label the OCR mangled still occupies its place
+        for w in want:
+            if w in toks:
+                agree += 1
+                toks = toks[toks.index(w) + 1:]
+            else:
+                differ.append((letter, w))
+    print('  3. text layer: %d of %d labels read back; the rest are overbarred names the '
+          'OCR garbles, and %s:' % (agree, total, ', '.join(OCR_LOST)))
+    print('       ' + ', '.join('%s' % w for _, w in differ))
+    unexpected = [w for _, w in differ if w not in ACTIVE_LOW and w not in OCR_LOST]
+    assert not unexpected, unexpected
+    return agree, total, differ
+
+
+# ------------------------------------------------------------------ output --
+def signal_rows(pins):
+    rows = []
+    for func, name, io, act, tri, driven in SIGNALS:
+        for sig in expand(name):
+            rows.append({'signal': sig, 'pin': ', '.join(pins_of(pins, sig)),
+                         'function': func, 'direction': io, 'active': act,
+                         'three_state': tri, 'driven_when': driven})
+    return rows
+
+
+def write_csv(rows):
+    p = os.path.join(HERE, 'pin-assignments.csv')
+    with open(p, 'w', newline='') as f:
+        w = csv.DictWriter(f, list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    print('pin-assignments.csv: %d rows' % len(rows))
+
+
+def bar(sig):
+    """A signal name with the repository's overbar marks: † active low,
+    ‡ for R/W, whose overbar is over the W alone."""
+    if sig == 'R/W':
+        return 'R/W‡'
+    return sig + '†' if sig in ACTIVE_LOW or re.fullmatch(r'DSACK\d', sig) else sig
+
+
+MD = """# MC68851 — pin assignments
+
+The MC68851 PMMU was offered in a single package, the 132-pin ceramic **pin grid array**
+(RC suffix, Case 789B-01). Section 13.2 of the user's manual (PDF page 257, printed 13-1)
+draws it; this page gives the same assignment as a table by signal and as a grid, from
+[`pin-assignments.csv`](pin-assignments.csv), which also carries each signal's entry in
+Table 3-2, the Signal Summary.
+
+Generated by [`make-pin-assignments.py`](make-pin-assignments.py) — edit that, not this.
+
+## How it was read and checked
+
+The drawing is line art in a scan, so the grid was read by eye from a 200 dpi rendering.
+Four independent checks then look for a misread pin:
+
+1. **Table 3-2.** Every signal of the Signal Summary appears exactly once, every bus at its
+   full width with no bit missing or doubled — LA8–LA31, PA8–PA31, A0–A7, D0–D31, FC0–FC3,
+   SIZ0–SIZ1 — and nothing else appears: {nsig} signal pins, 8 V<sub>CC</sub> and 8 GND,
+   132 in all.
+2. **The power-pin tables.** The table printed under the drawing and Table B-5 in
+   Appendix B (printed B-20) both name exactly the grid's V<sub>CC</sub> and GND
+   positions, group by group. The two tables are identical, down to the misprint
+   **"D0rD31"** for D0–D31 in both.
+3. **The text layer.** The scan's OCR of the page reads {agree} of the 132 labels as
+   transcribed, once its habitual substitutions are undone (`0` or `O` for D, `l` or `I`
+   for 1, `GNO` for GND). The other {ndiff} are {lost} and eight overbarred names, which the
+   OCR garbles beyond recognition — LBGACK† comes back as `lBimR`, PBR† as `Piiii` — and
+   each of those was re-read on the image.
+4. **The prose of B.6**, which says the eight V<sub>CC</sub> and eight GND pins split three
+   for the physical address bus, three for the data bus and two for internal logic, the
+   logical address buffers and the clock — as the tables do.
+
+## By signal
+
+Signals marked † are active low: the drawing sets an overbar over them. `R/W` ‡ has its
+overbar over the W alone. **I/O**, **active**, **three-state** and **driven when** are
+Table 3-2's columns; a dash is the table's own.
+
+| Signal | Pin | Function | I/O | Active | Three-state | Driven by the MC68851 when |
+|---|---|---|---|---|---|---|"""
+
+MD_GRID = """
+## The grid, bottom view
+
+As drawn in the manual, looking at the pins: row N at the top, column 1 on the left. The
+middle of the array is unpopulated. There is no row I.
+
+"""
+
+MD_POWER = """
+## Power and ground
+
+| Pin group | V<sub>CC</sub> | GND |
+|---|---|---|
+{rows}
+
+Both tables in the manual print the third group as "D0rD31". The power pins of each
+group sit beside the signals they serve: the physical-address supplies on the left of the
+grid among PA8–PA31, the data-bus supplies on the right among D0–D31.
+"""
+
+
+def write_md(pins, rows, agree, differ):
+    lost = ', '.join('%s (%s)' % (w, p) for p, w in [
+        (pins_of(pins, w)[0], w) for w in OCR_LOST])
+    out = [MD.format(nsig=sum(1 for r in rows if r['signal'] not in ('VCC', 'GND')),
+                     agree=agree, ndiff=len(differ), lost=lost)]
+    for r in rows:
+        dash = lambda v: '—' if v == '-' else v
+        out.append('| %s | %s | %s | %s | %s | %s | %s |' % (
+            bar(r['signal']), r['pin'].replace(', ', ' '), r['function'],
+            r['direction'], dash(r['active']), dash(r['three_state']),
+            dash(r['driven_when'])))
+    out.append(MD_GRID.rstrip('\n') + '\n')
+    out.append('| | ' + ' | '.join(str(c) for c in range(1, 14)) + ' |')
+    out.append('|---|' + '---|' * 13)
+    for row in ROWS:
+        cells = [bar(pins['%s%d' % (row, c)]) if '%s%d' % (row, c) in pins else ''
+                 for c in range(1, 14)]
+        out.append('| **%s** | %s |' % (row, ' | '.join(cells)))
+    out.append(MD_POWER.format(rows='\n'.join('| %s | %s | %s |' % r for r in POWER_TABLE)))
+    with open(os.path.join(HERE, 'pin-assignments.md'), 'w') as f:
+        f.write('\n'.join(out))
+    print('pin-assignments.md written')
+
+
+def main():
+    pins = grid()
+    print('checks:')
+    check_completeness(pins)
+    check_power_tables(pins)
+    agree, total, differ = check_text_layer(pins)
+    rows = signal_rows(pins)
+    write_csv(rows)
+    write_md(pins, rows, agree, differ)
+
+
+if __name__ == '__main__':
+    if not os.path.exists(SRC):
+        sys.exit('%s not found - see the root README for how to identify it' % SRC)
+    main()

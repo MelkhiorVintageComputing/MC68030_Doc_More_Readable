@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'DejaVu Sans',Verdana,Arial,sans-serif" role="img" aria-label="MC68851 clock input timing diagram: trapezoidal clock waveform with the cycle time, the two pulse widths and the rise and fall times marked against the 0.8 V and 2.0 V thresholds">
+  <title>Figure 12-2. Clock Input Timing Diagram</title>
+  <style>
+    .wave { stroke:#111; stroke-width:3.2; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+    .cons { stroke:#111; stroke-width:0.9; fill:none; opacity:.55; }
+    .tick { stroke:#111; stroke-width:1.6; fill:none; }
+    .dim  { stroke:#111; stroke-width:1.4; fill:none; }
+    .lbl  { fill:#111; font-size:14px; }
+    .num  { fill:#111; font-size:15px; font-weight:700; text-anchor:middle; }
+    .disc { stroke:#111; stroke-width:1.5; fill:#fff; }
+    .ah   { fill:#111; }
+    @media (prefers-color-scheme: dark) {
+      .wave,.cons,.tick,.dim { stroke:#e8e8e8; }
+      .lbl,.num { fill:#e8e8e8; }
+      .disc { stroke:#e8e8e8; fill:#161616; }
+      .ah { fill:#e8e8e8; }
+    }
+  </style>
+  <g class="cons">
+    <line x1="272.5" y1="200" x2="272.5" y2="52"/>
+    <line x1="622.5" y1="200" x2="622.5" y2="52"/>
+    <line x1="300.0" y1="266" x2="300.0" y2="112"/>
+    <line x1="450.0" y1="266" x2="450.0" y2="112"/>
+    <line x1="477.5" y1="200" x2="477.5" y2="104"/>
+    <line x1="100.0" y1="266" x2="100.0" y2="372"/>
+    <line x1="127.5" y1="200" x2="127.5" y2="372"/>
+    <line x1="272.5" y1="200" x2="272.5" y2="404"/>
+    <line x1="300.0" y1="266" x2="300.0" y2="404"/>
+  </g>
+  <g class="tick">
+    <line x1="265.5" y1="200" x2="279.5" y2="200"/>
+    <line x1="615.5" y1="200" x2="629.5" y2="200"/>
+    <line x1="293.0" y1="266" x2="307.0" y2="266"/>
+    <line x1="443.0" y1="266" x2="457.0" y2="266"/>
+    <line x1="470.5" y1="200" x2="484.5" y2="200"/>
+    <line x1="93.0" y1="266" x2="107.0" y2="266"/>
+    <line x1="120.5" y1="200" x2="134.5" y2="200"/>
+    <line x1="265.5" y1="200" x2="279.5" y2="200"/>
+    <line x1="293.0" y1="266" x2="307.0" y2="266"/>
+  </g>
+  <path class="wave" d="M 20,290 L 90,290 L 140,170 L 260,170 L 310,290 L 440,290 L 490,170 L 610,170 L 660,290 L 740,290"/>
+  <text class="lbl" x="113.5" y="205" text-anchor="end">2.0 V</text>
+  <text class="lbl" x="86.0" y="271" text-anchor="end">0.8 V</text>
+  <text class="lbl" x="636.5" y="205">2.0 V</text>
+  <!-- 1 : cycle time, 2.0 V on one falling edge to 2.0 V on the next -->
+  <line class="dim" x1="272.5" y1="60" x2="622.5" y2="60"/>
+  <path class="ah" d="M272.5,60 L281.5,55.5 L281.5,64.5 Z"/>
+  <path class="ah" d="M622.5,60 L613.5,55.5 L613.5,64.5 Z"/>
+  <circle class="disc" cx="447.5" cy="60" r="15"/>
+  <text class="num" x="447.5" y="65">1</text>
+  <!-- 2 : clock low pulse width, 0.8 V to 0.8 V -->
+  <line class="dim" x1="300.0" y1="112" x2="450.0" y2="112"/>
+  <path class="ah" d="M300.0,112 L309.0,107.5 L309.0,116.5 Z"/>
+  <path class="ah" d="M450.0,112 L441.0,107.5 L441.0,116.5 Z"/>
+  <circle class="disc" cx="375.0" cy="112" r="15"/>
+  <text class="num" x="375.0" y="117">2</text>
+  <!-- 3 : clock high pulse width, 2.0 V to 2.0 V -->
+  <line class="dim" x1="477.5" y1="112" x2="622.5" y2="112"/>
+  <path class="ah" d="M477.5,112 L486.5,107.5 L486.5,116.5 Z"/>
+  <path class="ah" d="M622.5,112 L613.5,107.5 L613.5,116.5 Z"/>
+  <circle class="disc" cx="550.0" cy="112" r="15"/>
+  <text class="num" x="550.0" y="117">3</text>
+  <!-- 4 : rise time, 0.8 V to 2.0 V -->
+  <line class="dim" x1="50.0" y1="372" x2="100.0" y2="372"/>
+  <line class="dim" x1="177.5" y1="372" x2="127.5" y2="372"/>
+  <path class="ah" d="M100.0,372 L91.0,367.5 L91.0,376.5 Z"/>
+  <path class="ah" d="M127.5,372 L136.5,367.5 L136.5,376.5 Z"/>
+  <circle class="disc" cx="192.5" cy="372" r="15"/>
+  <text class="num" x="192.5" y="377">4</text>
+  <!-- 5 : fall time, 2.0 V to 0.8 V -->
+  <line class="dim" x1="222.5" y1="404" x2="272.5" y2="404"/>
+  <line class="dim" x1="350.0" y1="404" x2="300.0" y2="404"/>
+  <path class="ah" d="M272.5,404 L263.5,399.5 L263.5,408.5 Z"/>
+  <path class="ah" d="M300.0,404 L309.0,399.5 L309.0,408.5 Z"/>
+  <circle class="disc" cx="365.0" cy="404" r="15"/>
+  <text class="num" x="365.0" y="409">5</text>
+</svg>

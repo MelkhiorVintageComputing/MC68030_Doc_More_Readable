@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 995 708" width="995" height="708" font-family="'DejaVu Sans',Verdana,Arial,sans-serif" role="img" aria-label="Figure 12-5. Synchronous Mode Translation">
+  <title>Figure 12-5. Synchronous Mode Translation</title>
+  <style>
+    .w    { stroke:#111; stroke-width:2.4; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+    .grid { stroke:#111; stroke-width:0.8; opacity:.30; }
+    .tick { stroke:#111; stroke-width:0.9; opacity:.75; }
+    .dim  { stroke:#111; stroke-width:1.2; }
+    .lbl  { fill:#111; font-size:12.5px; font-weight:700; text-anchor:end; }
+    .st   { fill:#111; font-size:12px; font-weight:700; text-anchor:middle; }
+    .num  { fill:#111; font-size:11.5px; font-weight:700; text-anchor:middle; }
+    .disc { stroke:#111; stroke-width:1.3; fill:#fff; }
+    .ah   { fill:#111; }
+    .ovl  { stroke:#111; stroke-width:1.1; fill:none; }
+    .alt  { stroke:#111; stroke-width:1.6; fill:none; stroke-dasharray:7 5; }
+    @media (prefers-color-scheme: dark) {
+      .w,.grid,.tick,.dim,.ovl,.alt { stroke:#e8e8e8; }
+      .lbl,.st,.num { fill:#e8e8e8; }
+      .disc { stroke:#e8e8e8; fill:#161616; }
+      .ah { fill:#e8e8e8; }
+    }
+    .wm   { stroke-width:4.2; }
+    .wp   { stroke-width:2.4; }
+    .wx   { stroke-width:1.2; }
+    .key  { fill:#111; font-size:11.5px; }
+    @media (prefers-color-scheme: dark) { .key { fill:#e8e8e8; } }
+  </style>
+  <text class="st" x="234.8" y="30">S0</text>
+  <text class="st" x="426.8" y="30">S2</text>
+  <text class="st" x="618.8" y="30">S4</text>
+  <text class="st" x="810.8" y="30">S0</text>
+  <line class="grid" x1="186.8" y1="36" x2="186.8" y2="632.0"/>
+  <line class="grid" x1="282.8" y1="36" x2="282.8" y2="632.0"/>
+  <line class="grid" x1="378.8" y1="36" x2="378.8" y2="632.0"/>
+  <line class="grid" x1="474.8" y1="36" x2="474.8" y2="632.0"/>
+  <line class="grid" x1="570.8" y1="36" x2="570.8" y2="632.0"/>
+  <line class="grid" x1="666.8" y1="36" x2="666.8" y2="632.0"/>
+  <line class="grid" x1="762.8" y1="36" x2="762.8" y2="632.0"/>
+  <line class="grid" x1="858.8" y1="36" x2="858.8" y2="632.0"/>
+  <line class="grid" x1="954.8" y1="36" x2="954.8" y2="632.0"/>
+  <text class="lbl" x="144.0" y="61.5">CLOCK</text>
+  <text class="lbl" x="144.0" y="114.5">LA8-LA31, FC0-FC3,</text>
+  <text class="lbl" x="144.0" y="127.5">SIZ0/SIZ1,</text>
+  <text class="lbl" x="144.0" y="140.5">RMC, R/W</text>
+  <text class="lbl" x="144.0" y="193.5">LAS</text>
+  <text class="lbl" x="144.0" y="259.5">DSACKx</text>
+  <text class="lbl" x="144.0" y="325.5">PA8-PA31</text>
+  <text class="lbl" x="144.0" y="391.5">PAS</text>
+  <text class="lbl" x="144.0" y="457.5">ASYNC</text>
+  <text class="lbl" x="144.0" y="517.0">BERR, HALT</text>
+  <text class="lbl" x="144.0" y="530.0">LBRO</text>
+  <text class="lbl" x="144.0" y="589.5">CLI</text>
+  <path class="w" d="M 158.0,70.0 L 182.3,70.0 L 191.3,44.0 L 278.3,44.0 L 287.3,70.0 L 374.3,70.0 L 383.3,44.0 L 470.3,44.0 L 479.3,70.0 L 566.3,70.0 L 575.3,44.0 L 662.3,44.0 L 671.3,70.0 L 758.3,70.0 L 767.3,44.0 L 854.3,44.0 L 863.3,70.0 L 950.3,70.0 L 954.8,57.0"/>
+  <path class="w wp" d="M 225.5,110.0 L 234.5,136.0 M 225.5,136.0 L 234.5,110.0"/>
+  <path class="w wp" d="M 793.8,110.0 L 802.8,136.0 M 793.8,136.0 L 802.8,110.0"/>
+  <line class="w wp" x1="158.0" y1="110.0" x2="225.5" y2="110.0"/>
+  <line class="w wp" x1="234.5" y1="110.0" x2="793.8" y2="110.0"/>
+  <line class="w wp" x1="802.8" y1="110.0" x2="954.8" y2="110.0"/>
+  <line class="w wp" x1="158.0" y1="136.0" x2="225.5" y2="136.0"/>
+  <line class="w wp" x1="234.5" y1="136.0" x2="793.8" y2="136.0"/>
+  <line class="w wp" x1="802.8" y1="136.0" x2="954.8" y2="136.0"/>
+  <path class="w wp" d="M 158.0,176.0 L 355.1,176.0 L 364.1,202.0 L 693.0,202.0 L 702.0,176.0 L 890.8,176.0 L 899.8,202.0 L 954.8,202.0"/>
+  <path class="w wx" d="M 158.0,242.0 L 434.8,242.0 L 443.8,268.0 L 739.1,268.0 L 748.1,242.0 L 954.8,242.0"/>
+  <path class="w wm" d="M 362.8,308.0 L 371.8,334.0 M 362.8,334.0 L 371.8,308.0"/>
+  <path class="w wm" d="M 841.8,308.0 L 850.8,334.0 M 841.8,334.0 L 850.8,308.0"/>
+  <line class="w wm" x1="158.0" y1="308.0" x2="362.8" y2="308.0"/>
+  <line class="w wm" x1="371.8" y1="308.0" x2="841.8" y2="308.0"/>
+  <line class="w wm" x1="850.8" y1="308.0" x2="954.8" y2="308.0"/>
+  <line class="w wm" x1="158.0" y1="334.0" x2="362.8" y2="334.0"/>
+  <line class="w wm" x1="371.8" y1="334.0" x2="841.8" y2="334.0"/>
+  <line class="w wm" x1="850.8" y1="334.0" x2="954.8" y2="334.0"/>
+  <path class="w wm" d="M 158.0,374.0 L 549.0,374.0 L 558.0,400.0 L 790.0,400.0 L 799.0,374.0 L 907.1,374.0 L 916.1,387.0"/>
+  <path class="w wx" d="M 916.1,387.0 L 954.8,387.0"/>
+  <path class="w wx" d="M 158.0,466.0 L 195.7,466.0 L 204.7,440.0 L 871.6,440.0 L 880.6,466.0 L 954.8,466.0"/>
+  <path class="w wx" d="M 158.0,506.0 L 615.3,506.0 L 624.3,532.0 L 954.8,532.0"/>
+  <line class="w wm" x1="624.6" y1="532.0" x2="954.8" y2="532.0"/>
+  <path class="w wm" d="M 158.0,572.0 L 595.1,572.0 L 604.1,598.0 L 819.7,598.0 L 828.7,572.0 L 954.8,572.0"/>
+  <line class="tick" x1="230.0" y1="76.0" x2="230.0" y2="94.0"/>
+  <line class="tick" x1="378.8" y1="76.0" x2="378.8" y2="94.0"/>
+  <line class="dim" x1="230.0" y1="85.0" x2="378.8" y2="85.0"/>
+  <path class="ah" d="M 230.0,85.0 L 238.0,80.4 L 238.0,89.6 Z"/>
+  <path class="ah" d="M 378.8,85.0 L 370.8,80.4 L 370.8,89.6 Z"/>
+  <circle class="disc" cx="304.4" cy="85.0" r="13.5"/>
+  <text class="num" x="304.4" y="89.2">91</text>
+  <line class="tick" x1="697.5" y1="76.0" x2="697.5" y2="94.0"/>
+  <line class="tick" x1="798.3" y1="76.0" x2="798.3" y2="94.0"/>
+  <line class="dim" x1="663.5" y1="85.0" x2="697.5" y2="85.0"/>
+  <path class="ah" d="M 697.5,85.0 L 689.5,80.4 L 689.5,89.6 Z"/>
+  <line class="dim" x1="798.3" y1="85.0" x2="832.3" y2="85.0"/>
+  <path class="ah" d="M 798.3,85.0 L 806.3,80.4 L 806.3,89.6 Z"/>
+  <circle class="disc" cx="650.0" cy="85.0" r="13.5"/>
+  <text class="num" x="650.0" y="89.2">93A</text>
+  <line class="tick" x1="230.0" y1="142.0" x2="230.0" y2="160.0"/>
+  <line class="tick" x1="359.6" y1="142.0" x2="359.6" y2="160.0"/>
+  <line class="dim" x1="230.0" y1="151.0" x2="359.6" y2="151.0"/>
+  <path class="ah" d="M 230.0,151.0 L 238.0,146.4 L 238.0,155.6 Z"/>
+  <path class="ah" d="M 359.6,151.0 L 351.6,146.4 L 351.6,155.6 Z"/>
+  <circle class="disc" cx="294.8" cy="151.0" r="13.5"/>
+  <text class="num" x="294.8" y="155.2">92A</text>
+  <line class="tick" x1="359.6" y1="142.0" x2="359.6" y2="160.0"/>
+  <line class="tick" x1="474.8" y1="142.0" x2="474.8" y2="160.0"/>
+  <line class="dim" x1="359.6" y1="151.0" x2="474.8" y2="151.0"/>
+  <path class="ah" d="M 359.6,151.0 L 367.6,146.4 L 367.6,155.6 Z"/>
+  <path class="ah" d="M 474.8,151.0 L 466.8,146.4 L 466.8,155.6 Z"/>
+  <circle class="disc" cx="417.2" cy="151.0" r="13.5"/>
+  <text class="num" x="417.2" y="155.2">100</text>
+  <line class="tick" x1="697.5" y1="142.0" x2="697.5" y2="160.0"/>
+  <line class="tick" x1="895.3" y1="142.0" x2="895.3" y2="160.0"/>
+  <line class="dim" x1="697.5" y1="151.0" x2="895.3" y2="151.0"/>
+  <path class="ah" d="M 697.5,151.0 L 705.5,146.4 L 705.5,155.6 Z"/>
+  <path class="ah" d="M 895.3,151.0 L 887.3,146.4 L 887.3,155.6 Z"/>
+  <circle class="disc" cx="796.4" cy="151.0" r="13.5"/>
+  <text class="num" x="796.4" y="155.2">104</text>
+  <line class="tick" x1="359.6" y1="208.0" x2="359.6" y2="226.0"/>
+  <line class="tick" x1="697.5" y1="208.0" x2="697.5" y2="226.0"/>
+  <line class="dim" x1="359.6" y1="217.0" x2="697.5" y2="217.0"/>
+  <path class="ah" d="M 359.6,217.0 L 367.6,212.4 L 367.6,221.6 Z"/>
+  <path class="ah" d="M 697.5,217.0 L 689.5,212.4 L 689.5,221.6 Z"/>
+  <circle class="disc" cx="528.6" cy="217.0" r="13.5"/>
+  <text class="num" x="528.6" y="221.2">103</text>
+  <line class="tick" x1="697.5" y1="208.0" x2="697.5" y2="226.0"/>
+  <line class="tick" x1="911.6" y1="208.0" x2="911.6" y2="226.0"/>
+  <line class="dim" x1="697.5" y1="217.0" x2="911.6" y2="217.0"/>
+  <path class="ah" d="M 697.5,217.0 L 705.5,212.4 L 705.5,221.6 Z"/>
+  <path class="ah" d="M 911.6,217.0 L 903.6,212.4 L 903.6,221.6 Z"/>
+  <circle class="disc" cx="804.6" cy="217.0" r="13.5"/>
+  <text class="num" x="804.6" y="221.2">122</text>
+  <line class="tick" x1="200.2" y1="274.0" x2="200.2" y2="292.0"/>
+  <line class="tick" x1="359.6" y1="274.0" x2="359.6" y2="292.0"/>
+  <line class="dim" x1="200.2" y1="283.0" x2="359.6" y2="283.0"/>
+  <path class="ah" d="M 200.2,283.0 L 208.2,278.4 L 208.2,287.6 Z"/>
+  <path class="ah" d="M 359.6,283.0 L 351.6,278.4 L 351.6,287.6 Z"/>
+  <circle class="disc" cx="279.9" cy="283.0" r="13.5"/>
+  <text class="num" x="279.9" y="287.2">107</text>
+  <line class="tick" x1="359.6" y1="274.0" x2="359.6" y2="292.0"/>
+  <line class="tick" x1="553.5" y1="274.0" x2="553.5" y2="292.0"/>
+  <line class="dim" x1="359.6" y1="283.0" x2="553.5" y2="283.0"/>
+  <path class="ah" d="M 359.6,283.0 L 367.6,278.4 L 367.6,287.6 Z"/>
+  <path class="ah" d="M 553.5,283.0 L 545.5,278.4 L 545.5,287.6 Z"/>
+  <circle class="disc" cx="456.6" cy="283.0" r="13.5"/>
+  <text class="num" x="456.6" y="287.2">117</text>
+  <line class="tick" x1="794.5" y1="274.0" x2="794.5" y2="292.0"/>
+  <line class="tick" x1="846.3" y1="274.0" x2="846.3" y2="292.0"/>
+  <line class="dim" x1="760.5" y1="283.0" x2="794.5" y2="283.0"/>
+  <path class="ah" d="M 794.5,283.0 L 786.5,278.4 L 786.5,287.6 Z"/>
+  <line class="dim" x1="846.3" y1="283.0" x2="880.3" y2="283.0"/>
+  <path class="ah" d="M 846.3,283.0 L 854.3,278.4 L 854.3,287.6 Z"/>
+  <circle class="disc" cx="747.0" cy="283.0" r="13.5"/>
+  <text class="num" x="747.0" y="287.2">120A</text>
+  <line class="tick" x1="230.0" y1="340.0" x2="230.0" y2="358.0"/>
+  <line class="tick" x1="367.3" y1="340.0" x2="367.3" y2="358.0"/>
+  <line class="dim" x1="230.0" y1="349.0" x2="367.3" y2="349.0"/>
+  <path class="ah" d="M 230.0,349.0 L 238.0,344.4 L 238.0,353.6 Z"/>
+  <path class="ah" d="M 367.3,349.0 L 359.3,344.4 L 359.3,353.6 Z"/>
+  <circle class="disc" cx="298.6" cy="349.0" r="13.5"/>
+  <text class="num" x="298.6" y="353.2">95</text>
+  <line class="tick" x1="367.3" y1="340.0" x2="367.3" y2="358.0"/>
+  <line class="tick" x1="553.5" y1="340.0" x2="553.5" y2="358.0"/>
+  <line class="dim" x1="367.3" y1="349.0" x2="553.5" y2="349.0"/>
+  <path class="ah" d="M 367.3,349.0 L 375.3,344.4 L 375.3,353.6 Z"/>
+  <path class="ah" d="M 553.5,349.0 L 545.5,344.4 L 545.5,353.6 Z"/>
+  <circle class="disc" cx="460.4" cy="349.0" r="13.5"/>
+  <text class="num" x="460.4" y="353.2">119</text>
+  <line class="tick" x1="697.5" y1="340.0" x2="697.5" y2="358.0"/>
+  <line class="tick" x1="794.5" y1="340.0" x2="794.5" y2="358.0"/>
+  <line class="dim" x1="663.5" y1="349.0" x2="697.5" y2="349.0"/>
+  <path class="ah" d="M 697.5,349.0 L 689.5,344.4 L 689.5,353.6 Z"/>
+  <line class="dim" x1="794.5" y1="349.0" x2="828.5" y2="349.0"/>
+  <path class="ah" d="M 794.5,349.0 L 802.5,344.4 L 802.5,353.6 Z"/>
+  <circle class="disc" cx="842.0" cy="349.0" r="13.5"/>
+  <text class="num" x="842.0" y="353.2">118</text>
+  <line class="tick" x1="474.8" y1="406.0" x2="474.8" y2="424.0"/>
+  <line class="tick" x1="553.5" y1="406.0" x2="553.5" y2="424.0"/>
+  <line class="dim" x1="440.8" y1="415.0" x2="474.8" y2="415.0"/>
+  <path class="ah" d="M 474.8,415.0 L 466.8,410.4 L 466.8,419.6 Z"/>
+  <line class="dim" x1="553.5" y1="415.0" x2="587.5" y2="415.0"/>
+  <path class="ah" d="M 553.5,415.0 L 561.5,410.4 L 561.5,419.6 Z"/>
+  <circle class="disc" cx="398.3" cy="415.0" r="13.5"/>
+  <text class="num" x="398.3" y="419.2">115</text>
+  <circle class="disc" cx="427.3" cy="415.0" r="13.5"/>
+  <text class="num" x="427.3" y="419.2">116</text>
+  <line class="tick" x1="794.5" y1="406.0" x2="794.5" y2="424.0"/>
+  <line class="tick" x1="824.2" y1="406.0" x2="824.2" y2="424.0"/>
+  <line class="dim" x1="760.5" y1="415.0" x2="794.5" y2="415.0"/>
+  <path class="ah" d="M 794.5,415.0 L 786.5,410.4 L 786.5,419.6 Z"/>
+  <line class="dim" x1="824.2" y1="415.0" x2="858.2" y2="415.0"/>
+  <path class="ah" d="M 824.2,415.0 L 832.2,410.4 L 832.2,419.6 Z"/>
+  <circle class="disc" cx="871.7" cy="415.0" r="13.5"/>
+  <text class="num" x="871.7" y="419.2">129</text>
+  <line class="tick" x1="553.5" y1="472.0" x2="553.5" y2="490.0"/>
+  <line class="tick" x1="599.6" y1="472.0" x2="599.6" y2="490.0"/>
+  <line class="dim" x1="519.5" y1="481.0" x2="553.5" y2="481.0"/>
+  <path class="ah" d="M 553.5,481.0 L 545.5,476.4 L 545.5,485.6 Z"/>
+  <line class="dim" x1="599.6" y1="481.0" x2="633.6" y2="481.0"/>
+  <path class="ah" d="M 599.6,481.0 L 607.6,476.4 L 607.6,485.6 Z"/>
+  <circle class="disc" cx="647.1" cy="481.0" r="13.5"/>
+  <text class="num" x="647.1" y="485.2">128</text>
+  <line class="tick" x1="697.5" y1="472.0" x2="697.5" y2="490.0"/>
+  <line class="tick" x1="876.1" y1="472.0" x2="876.1" y2="490.0"/>
+  <line class="dim" x1="697.5" y1="481.0" x2="876.1" y2="481.0"/>
+  <path class="ah" d="M 697.5,481.0 L 705.5,476.4 L 705.5,485.6 Z"/>
+  <path class="ah" d="M 876.1,481.0 L 868.1,476.4 L 868.1,485.6 Z"/>
+  <circle class="disc" cx="786.8" cy="481.0" r="13.5"/>
+  <text class="num" x="786.8" y="485.2">106</text>
+  <line class="tick" x1="474.8" y1="538.0" x2="474.8" y2="556.0"/>
+  <line class="tick" x1="599.6" y1="538.0" x2="599.6" y2="556.0"/>
+  <line class="dim" x1="474.8" y1="547.0" x2="599.6" y2="547.0"/>
+  <path class="ah" d="M 474.8,547.0 L 482.8,542.4 L 482.8,551.6 Z"/>
+  <path class="ah" d="M 599.6,547.0 L 591.6,542.4 L 591.6,551.6 Z"/>
+  <circle class="disc" cx="537.2" cy="547.0" r="13.5"/>
+  <text class="num" x="537.2" y="551.2">116A</text>
+  <line class="tick" x1="474.8" y1="604.0" x2="474.8" y2="622.0"/>
+  <line class="tick" x1="619.8" y1="604.0" x2="619.8" y2="622.0"/>
+  <line class="dim" x1="474.8" y1="613.0" x2="619.8" y2="613.0"/>
+  <path class="ah" d="M 474.8,613.0 L 482.8,608.4 L 482.8,617.6 Z"/>
+  <path class="ah" d="M 619.8,613.0 L 611.8,608.4 L 611.8,617.6 Z"/>
+  <circle class="disc" cx="547.3" cy="613.0" r="13.5"/>
+  <text class="num" x="547.3" y="617.2">84</text>
+  <line class="w wm" x1="98.0" y1="648.0" x2="144.0" y2="648.0"/>
+  <text class="key" x="158.0" y="652.0">Driven by the MC68851</text>
+  <line class="w wp" x1="98.0" y1="665.0" x2="144.0" y2="665.0"/>
+  <text class="key" x="158.0" y="669.0">Driven by the main processor</text>
+  <line class="w wx" x1="98.0" y1="682.0" x2="144.0" y2="682.0"/>
+  <text class="key" x="158.0" y="686.0">Driven by an external device or alternate bus master</text>
+</svg>

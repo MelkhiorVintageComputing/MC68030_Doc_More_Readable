@@ -1,12 +1,12 @@
 # Motorola M68000 documentation — split and extracted
 
-Eight Motorola manuals, each broken into one PDF per section so the parts can be opened
-and navigated on their own, with a markdown index describing every part. Seven of them
+Nine Motorola manuals, each broken into one PDF per section so the parts can be opened
+and navigated on their own, with a markdown index describing every part. Eight of them
 carry further extracted material: a per-processor instruction matrix and a condition-code
 reference for the programmer's reference manual, and machine-readable electrical
 specifications plus redrawn timing diagrams for the MC68030 data sheet, the
-MC68881/MC68882 manual, the M68000 user's manual and the MC68020, M68040 and M68060
-user's manuals.
+MC68881/MC68882 manual, the M68000 user's manual, the MC68020, M68040 and M68060
+user's manuals and the MC68851 PMMU user's manual.
 
 **The source PDFs are not in this repository** and never will be — see
 [Source documents](#source-documents) below for how to identify the exact editions
@@ -24,6 +24,7 @@ everything here was derived from.
 | [`MC68020UM_split/`](MC68020UM_split/) | MC68020/MC68EC020 Microprocessors User's Manual | 18 | specification CSVs, redrawn timing figures |
 | [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked, published errata attached as PDF comments, pin assignments by package |
 | [`MC68060UM_split/`](MC68060UM_split/) | M68060 User's Manual (MC68060, MC68LC060, MC68EC060) | 23 | specification CSVs with the errata applied, redrawn timing figures, errata and addendum attached as PDF comments, pin assignments of four packages |
+| [`MC68851UM_split/`](MC68851UM_split/) | MC68851 Paged Memory Management Unit User's Manual | 23 | specification CSVs, redrawn timing figures from the foldouts, pin assignments |
 
 ### [`MC68030UM_split/`](MC68030UM_split/README.md) — MC68030 User's Manual
 
@@ -268,6 +269,37 @@ changes already printed** in this edition's later Section 12, one (S5) supersede
 printed value, a workaround that sets a bit the manual calls reserved, and the boundary-scan
 description numbering its register the other way from the manual's table.
 
+### [`MC68851UM_split/`](MC68851UM_split/README.md) — MC68851 PMMU User's Manual
+
+The 356-page manual for the MC68851 paged memory management unit, the MC68020's
+external MMU, as **23 PDFs**. It is a paper scan with an OCR text layer and no outline, so
+all **607 bookmarks** are rebuilt: 376 paragraph headings from the contents, each verified
+on its body page against folios read back from the running footers; 196 figure and table
+captions; and the twelve instruction descriptions of Appendix A. The nine Section 12 timing
+diagrams are bound on foldout sheets after Appendix C and get a part of their own.
+
+Also here:
+
+- **[`ac-electrical-specifications.csv`](MC68851UM_split/ac-electrical-specifications.csv)**
+  — the clock and bus AC tables, 126 rows at 12.5, 16.67 and 20 MHz, with the Mode
+  column and every note marker; with the notes, Table 12-1 (the manual's own index of the
+  specifications by signal) and the DC and thermal tables in three more CSVs.
+- **Ten timing figures** — Figures 12-2 to 12-11 as scalable SVG, measured off the
+  foldouts and drawn with the source's three line weights (MC68851, main processor,
+  external device), each with a page carrying the limits of every specification marked on
+  it.
+- **[`pin-assignments.md`](MC68851UM_split/pin-assignments.md)** — the 132-pin PGA by
+  signal and as a grid, checked against Table 3-2 and both power-pin tables.
+
+The values are transcribed from the page images and checked five ways: against the OCR,
+against Table 12-1, for internal consistency, for notes and modes, and against the callouts
+on the figures. Every disagreement is explained. Table 12-1 cites a **specification 19 that
+does not exist** and files four others under the wrong signal. The RC20 column prints two
+maxima of 0 against non-zero minima. Figure 12-7 carries a callout, **47C**, that no table
+defines. The figures and the Figure Ref. column disagree in three places. And every page of
+the contents and lists is footed **"MC68030 USER'S MANUAL"**. No errata sheet for the
+MC68851 was available.
+
 ## Source documents
 
 These are third-party copyrighted manuals and are **not tracked here** — `.gitignore`
@@ -291,6 +323,7 @@ derived material, place your own copies in the repository root and check them ag
 | `MC68060PP2.pdf` | 12,787 | `bf1cf0bf4d733193d97a40eb543ac8841dd2e8cc72456fbb5bd42c75af8a732f` |
 | `MC68060ZUPOD.pdf` | 31,222 | `8c595497d5ef5562ad96bdd7330dd25e031d514d3c6fb07c4fcb3d58118a078d` |
 | `MC68060CO.pdf` | 78,123 | `c5d9fdaf1bb56b4b203b06946693fe3aa16d6f674a32fc762b88e02985aa45cd` |
+| `MC68851_PMMU_Users_Manual_3ed_1988.pdf` | 14,980,771 | `6e4bd09edf761bd7325a1fdc75709cc93c9f666829f3b6235ffb0cb1c00a5139` |
 
 ```sh
 sha256sum -c <<'EOF'
@@ -309,6 +342,7 @@ aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894  MC68040UM.pdf
 bf1cf0bf4d733193d97a40eb543ac8841dd2e8cc72456fbb5bd42c75af8a732f  MC68060PP2.pdf
 8c595497d5ef5562ad96bdd7330dd25e031d514d3c6fb07c4fcb3d58118a078d  MC68060ZUPOD.pdf
 c5d9fdaf1bb56b4b203b06946693fe3aa16d6f674a32fc762b88e02985aa45cd  MC68060CO.pdf
+6e4bd09edf761bd7325a1fdc75709cc93c9f666829f3b6235ffb0cb1c00a5139  MC68851_PMMU_Users_Manual_3ed_1988.pdf
 EOF
 ```
 
@@ -331,6 +365,7 @@ Editions, for identification:
 | `MC68060PP2.pdf` | MC68060 240 PIN CQFP (TOP VIEW) | undated pinout drawing | 1 |
 | `MC68060ZUPOD.pdf` | TBGA 304 BALL DEFINITION | Rev D, 12/7/98, marked "Motorola Confidential" | 1 |
 | `MC68060CO.pdf` | TBGA case outline | Case 1137B-01, Issue O, 07/24/97 | 1 |
+| `MC68851_PMMU_Users_Manual_3ed_1988.pdf` | MC68851 Paged Memory Management Unit User's Manual | `M68851UM/AD` Rev. 2; cover "Third Edition", title page "Second Edition"; © 1989, 1988 Motorola, published by Prentice Hall; printed 4/93; scan with OCR text layer | 356 |
 
 A checksum mismatch does not necessarily mean the wrong manual — these scans circulate in
 several distinct digitisations. It does mean page numbers and bookmark offsets in the split
