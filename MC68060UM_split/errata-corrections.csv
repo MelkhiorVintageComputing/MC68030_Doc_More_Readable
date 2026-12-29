@@ -1,0 +1,55 @@
+erratum,scope,table,pdf_page,printed_page,num,characteristic,grade,pad,condition,field,printed,erratum_value,status,value_used
+P4,mask sets 1F43G and 1G65V,input,347,12-5,45a,BCLK to Address Invalid (Hold),50,,,min,2,2.5,applied,2.5
+P4,mask sets 1F43G and 1G65V,input,347,12-5,45a,BCLK to Address Invalid (Hold),66,,,min,2,2.5,applied,2.5
+P9,mask sets 1F43G and 1G65V,input,347,12-5,52,BCLK to RSTI Invalid (hold),50,,,min,2,5,applied,5
+P9,mask sets 1F43G and 1G65V,input,347,12-5,52,BCLK to RSTI Invalid (hold),66,,,min,2,5,applied,5
+P12,mask sets 1F43G and 1G65V,output,346,12-4,21,BCLK to Data-Out High Impedance,50,5.5 V,,max,12,18,applied,18
+P12,mask sets 1F43G and 1G65V,output,346,12-4,21,BCLK to Data-Out High Impedance,50,VCC,,max,12,18,applied,18
+P12,mask sets 1F43G and 1G65V,output,346,12-4,38,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx, BSx High Impedance",50,5.5 V,,max,12,18,applied,18
+P12,mask sets 1F43G and 1G65V,output,346,12-4,38,"BCLK to Address, CIOUT, LOCK, LOCKE, R/W, SIZx, TS, TLNx, TMx, TTx, UPAx, BSx High Impedance",50,VCC,,max,12,18,applied,18
+P13,mask sets 1F43G and 1G65V,input,347,12-5,42d,CLK to IPLx Invalid (Hold),50,,,min,2,3,applied,3
+P13,mask sets 1F43G and 1G65V,input,347,12-5,42d,CLK to IPLx Invalid (Hold),66,,,min,2,3,applied,3
+S4,every mask set,clock,345,12-3,55,CLKEN Input Setup,50,,,min,8,8,already printed,8
+S4,every mask set,clock,345,12-3,55,CLKEN Input Setup,66,,,min,7,7,already printed,7
+S5,every mask set,output,346,12-4,12,BCLK or CLK to Output Invalid (Output Hold),50,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,12,BCLK or CLK to Output Invalid (Output Hold),50,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,12,BCLK or CLK to Output Invalid (Output Hold),66,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,12,BCLK or CLK to Output Invalid (Output Hold),66,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,19,BCLK to Data Out Invalid (Output Hold),50,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,19,BCLK to Data Out Invalid (Output Hold),50,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,19,BCLK to Data Out Invalid (Output Hold),66,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,19,BCLK to Data Out Invalid (Output Hold),66,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,58,BCLK to SAS Invalid (Output Hold),50,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,58,BCLK to SAS Invalid (Output Hold),50,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,58,BCLK to SAS Invalid (Output Hold),66,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,58,BCLK to SAS Invalid (Output Hold),66,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,60,BCLK to TS Invalid (Output Hold),50,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,60,BCLK to TS Invalid (Output Hold),50,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,60,BCLK to TS Invalid (Output Hold),66,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,60,BCLK to TS Invalid (Output Hold),66,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,62,BCLK to BTT Invalid (Output Hold),50,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,62,BCLK to BTT Invalid (Output Hold),50,VCC,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,62,BCLK to BTT Invalid (Output Hold),66,5.5 V,,min,2,2.5,superseded,2
+S5,every mask set,output,346,12-4,62,BCLK to BTT Invalid (Output Hold),66,VCC,,min,2,2.5,superseded,2
+S6,every mask set,input,347,12-5,15,Data-In Valid to BCLK (Setup),66,,,min,2,2,already printed,2
+S6,every mask set,input,347,12-5,41d,IPLx Valid to CLK (Setup),66,,,min,2,2,already printed,2
+S6,every mask set,input,347,12-5,51,RSTI Valid to BCLK,66,,,min,2,2,already printed,2
+S6,every mask set,input,347,12-5,44a,Address Valid to BCLK (Setup),66,,,min,1,2,applied,2
+S12,every mask set,output,346,12-4,18,BCLK to Data Out Valid,66,5.5 V,,max,10.4,11.5,applied,11.5
+S12,every mask set,output,346,12-4,18,BCLK to Data Out Valid,66,VCC,,max,10.4,11.5,applied,11.5
+S13,every mask set,input,347,12-5,17,BCLK to Data-In High Impedance (Read Followed by Write),50,,,max,11,11,already printed,11
+S13,every mask set,input,347,12-5,17,BCLK to Data-In High Impedance (Read Followed by Write),66,,,max,9,9,already printed,9
+S11,every mask set,input,347,12-5,41d,IPLx Valid to CLK (Setup),50,,leaving LPSTOP,min,,3,added,3
+S11,every mask set,input,347,12-5,41d,IPLx Valid to CLK (Setup),66,,leaving LPSTOP,min,,3,added,3
+S11,every mask set,input,347,12-5,51,RSTI Valid to BCLK,50,,leaving LPSTOP,min,,3,added,3
+S11,every mask set,input,347,12-5,51,RSTI Valid to BCLK,66,,leaving LPSTOP,min,,3,added,3
+S14,every mask set,power,343,12-1,,"MC68EC060, LPSTOP Mode, CLK Stopped Low",50,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S14,every mask set,power,343,12-1,,"MC68EC060, LPSTOP Mode, CLK Stopped Low",66,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S14,every mask set,power,343,12-1,,"MC68LC060, LPSTOP Mode, CLK Stopped Low",50,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S14,every mask set,power,343,12-1,,"MC68LC060, LPSTOP Mode, CLK Stopped Low",66,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S14,every mask set,power,343,12-1,,"MC68060, LPSTOP Mode, CLK Stopped Low",50,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S14,every mask set,power,343,12-1,,"MC68060, LPSTOP Mode, CLK Stopped Low",66,,"Vcc = 3.465 V, TA = 0°C",value,30,175,applied,175
+S3,every mask set,text,63,2-17,,"THERM1–THERM0 resistor, temperature coefficient (Ω/°C)",,,,value,1.2,2.8,applied,2.8
+S3,every mask set,text,63,2-17,,"THERM1–THERM0 resistor, nominal resistance at 25 °C (Ω)",,,,value,400,780,applied,780
+H5,mask sets 1F43G and 1G65V,text,226,7-71,,RSTI assertion at power-on (BCLK cycles),,,,value,10,11,applied,11
+H5,mask sets 1F43G and 1G65V,text,228,7-73,,RSTI assertion after power-on (BCLK periods),,,,value,10,11,applied,11

@@ -1,0 +1,20 @@
+table,pdf_page,printed_page,characteristic,symbol,min,max,value,unit
+maximum-ratings,343,12-1,Supply Voltage,VCC,,,–0.3 to 4.0,V
+maximum-ratings,343,12-1,Input Voltage,Vin,,,–0.5 to VCC+4,V
+maximum-ratings,343,12-1,Maximum Operating Junction Temperature,TJ,,,110,°C
+maximum-ratings,343,12-1,Minimum Operating Ambient Temperature,TA,,,0,°C
+maximum-ratings,343,12-1,Storage Temperature Range,Tstg,,,–55 to 150,°C
+thermal,343,12-1,"Thermal Resistance, Junction to Case—PGA",θJC,,,2.5,°C/W
+thermal,343,12-1,"Thermal Resistance, Junction to Case—TBGA",θJC,,,0.3,°C/W
+dc,344,12-2,Input High Voltage,VIH,2,5.5,,V
+dc,344,12-2,Input Low Voltage,VIL,GND,0.8,,V
+dc,344,12-2,Undershoot,—,—,0.8,,V
+dc,344,12-2,Overshoot,—,—,0.8,,V
+dc,344,12-2,"Input Leakage Current AVEC, CLK, TT1, BG, CDIS, MDIS, IPLx, RSTI, SNOOP, CLKEN, TBI, TCI, TCK, TEA, TA, TRA, BGR, CLA, JTAG","IIL, IIH",–50,20,,µA
+dc,344,12-2,"Hi-Z (Off-State) Leakage Current An, BB, CIOUT, Dn, LOCK, LOCKE, TDO, TIP, SAS, BTT, BSx, TMx, TLNx, TS, TTx, UPAx",ITSI,–50,20,,µA
+dc,344,12-2,"Signal Low Input Current, VIL = 0.8 V TMS, TDI, TRST",IIL,–1.1,–0.18,,mA
+dc,344,12-2,"Signal High Input Current, VIH = 2.0 V TMS, TDI, TRST",IIH,–0.94,–0.16,,mA
+dc,344,12-2,"Output High Voltage, IOH = 16 mA",VOH,2.4,—,,V
+dc,344,12-2,"Output Low Voltage, IOL = 16 mA",VOL,—,0.5,,V
+dc,344,12-2,"Capacitance*, Vin = 0 V, f = 1 MHz, CLK Only",Cin,—,20,,pF
+dc,344,12-2,"Capacitance*, Vin = 0 V, f = 1 MHz, All Inputs Except CLK",Cin,—,20,,pF

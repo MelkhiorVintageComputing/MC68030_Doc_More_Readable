@@ -1,0 +1,5 @@
+column,parts,package,source,printed_page,pdf_page,pins,status
+pga,"MC68060, MC68LC060, MC68EC060","223-location PGA (RC suffix), 206 pins",MC68060UM §13.2.1,13-2,356,206,offered (§13.1)
+cqfp208,"MC68060, MC68LC060, MC68EC060",208-pin CQFP (FE suffix),MC68060UM §13.2.2,13-3,357,208,withdrawn: addendum MC68060UMAD/AD (25 March 1998); errata G4
+cqfp240,"MC68LC060, MC68EC060",240-pin CQFP,MC68060PP2,,1,240,replaces the 208-pin CQFP for the MC68LC060 and MC68EC060 (errata G4)
+tbga304,"MC68LC060, MC68EC060",304-ball TBGA (Case 1137B-01),MC68060ZUPOD Rev D (12/7/98); case outline MC68060CO,,1,304,"not in the manual but for its θJC (§12.2); sheet marked ""Motorola Confidential"""

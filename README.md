@@ -1,12 +1,12 @@
 # Motorola M68000 documentation — split and extracted
 
-Seven Motorola manuals, each broken into one PDF per section so the parts can be opened
-and navigated on their own, with a markdown index describing every part. Six of them
+Eight Motorola manuals, each broken into one PDF per section so the parts can be opened
+and navigated on their own, with a markdown index describing every part. Seven of them
 carry further extracted material: a per-processor instruction matrix and a condition-code
 reference for the programmer's reference manual, and machine-readable electrical
 specifications plus redrawn timing diagrams for the MC68030 data sheet, the
-MC68881/MC68882 manual, the M68000 user's manual and the MC68020 and M68040 user's
-manuals.
+MC68881/MC68882 manual, the M68000 user's manual and the MC68020, M68040 and M68060
+user's manuals.
 
 **The source PDFs are not in this repository** and never will be — see
 [Source documents](#source-documents) below for how to identify the exact editions
@@ -23,6 +23,7 @@ everything here was derived from.
 | [`MC68000UM_split/`](MC68000UM_split/) | M68000 8-/16-/32-Bit Microprocessors User's Manual | 19 | specification CSVs, redrawn timing figures |
 | [`MC68020UM_split/`](MC68020UM_split/) | MC68020/MC68EC020 Microprocessors User's Manual | 18 | specification CSVs, redrawn timing figures |
 | [`MC68040UM_split/`](MC68040UM_split/) | M68040 User's Manual (MC68040, MC68LC040, MC68EC040, MC68040V, MC68EC040V) | 22 | specification CSVs for four parts, redrawn timing figures, thermal examples rechecked, published errata attached as PDF comments, pin assignments by package |
+| [`MC68060UM_split/`](MC68060UM_split/) | M68060 User's Manual (MC68060, MC68LC060, MC68EC060) | 23 | specification CSVs with the errata applied, redrawn timing figures, errata and addendum attached as PDF comments, pin assignments of four packages |
 
 ### [`MC68030UM_split/`](MC68030UM_split/README.md) — MC68030 User's Manual
 
@@ -234,6 +235,39 @@ specifications, and **eight arithmetic errors in the thermal tables** — includ
 Table 11-3 whose rows carry each other's results, and one carrying the results for a 9.4 W
 row the table does not have.
 
+### [`MC68060UM_split/`](MC68060UM_split/README.md) — M68060 User's Manual
+
+The 416-page manual for the MC68060, MC68LC060 (no FPU) and MC68EC060 (no FPU, no MMU) as
+**23 PDFs**, with its 303 bookmarks carried through and verified and 242 figure and table
+captions added. Motorola's **errata sheet** (Rev 4.0, October 1996, 37 items with the mask
+sets each applies to) and the **1998 addendum** to the manual are not just listed but
+applied: every item is attached to the part PDFs as a margin comment and listed by section,
+and every derived file reflects them.
+
+Also here:
+
+- **[`ac-electrical-specifications.csv`](MC68060UM_split/ac-electrical-specifications.csv)**
+  — Section 12's clock, output and input AC timing at 50, 66 and 75 MHz, both pad columns
+  of the output table, with each limit **as printed and as corrected**, and the erratum and
+  mask sets behind every correction; with the notes, DC tables and power dissipation in
+  three more CSVs, and every correction and its outcome — applied, already printed,
+  superseded or added — in `errata-corrections.csv`.
+- **Eight timing figures** — Figures 12-1 to 12-8 as scalable SVG, their edges taken from
+  the page's vector paths, each with a page carrying its limits, corrected values in bold
+  and linked to their errata.
+- **[`pin-assignments.md`](MC68060UM_split/pin-assignments.md)** — all four packages side by
+  side: the manual's pin grid array and 208-pin quad flat pack, the latter **withdrawn** by
+  the addendum, and the 240-pin quad flat pack and 304-ball TBGA that replaced it for the
+  MC68LC060 and MC68EC060, from three separate Motorola sheets. Checked against the
+  boundary-scan pin map, the power tables, the TBGA's case outline and each other, it finds
+  the 208-pin power table listing one pin twice and two not at all.
+
+Every AC, DC and power value is corroborated by a second, independent reading of the page,
+and every correction by the words of its erratum. The comparison found **several spec
+changes already printed** in this edition's later Section 12, one (S5) superseded by a lower
+printed value, a workaround that sets a bit the manual calls reserved, and the boundary-scan
+description numbering its register the other way from the manual's table.
+
 ## Source documents
 
 These are third-party copyrighted manuals and are **not tracked here** — `.gitignore`
@@ -251,6 +285,12 @@ derived material, place your own copies in the repository root and check them ag
 | `MC68040UM.pdf` | 5,038,397 | `aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894` |
 | `MC68040-User-Manual-Errata.pdf` | 83,697 | `9e1964382f1593a98fb468e71a345f8b2256d7510c85036385a77392e5099a29` |
 | `MC68040DE_D.txt` | 5,697 | `9d2a87ba2c2259253caedff639de63830c51ad9410340868b3060fd5bf9fd987` |
+| `MC68060UM.pdf` | 2,963,802 | `313fd672dfac8f1d1bb580ad61e8e1583a38b07fb4e2891aff7f29ef49d3ef40` |
+| `MC68060UMAD.pdf` | 194,008 | `7d43c762f49a3ad3b0856e7425432c44ebd199de0ae619d1b3342429ba91b91a` |
+| `MC68060DE.pdf` | 87,591 | `8d396ab5ef7757dfeec84b61ed7ad96e92a1339da59949be6bb90257961f046f` |
+| `MC68060PP2.pdf` | 12,787 | `bf1cf0bf4d733193d97a40eb543ac8841dd2e8cc72456fbb5bd42c75af8a732f` |
+| `MC68060ZUPOD.pdf` | 31,222 | `8c595497d5ef5562ad96bdd7330dd25e031d514d3c6fb07c4fcb3d58118a078d` |
+| `MC68060CO.pdf` | 78,123 | `c5d9fdaf1bb56b4b203b06946693fe3aa16d6f674a32fc762b88e02985aa45cd` |
 
 ```sh
 sha256sum -c <<'EOF'
@@ -263,6 +303,12 @@ fbe70a64cd3c15141d2d351b992bc58247875975325714cd53c0dc6f2ebfdea8  MC68020UM.pdf
 aed5a038586dd2f610068efa01919fc552dc65bfd1a9274a333bad29dbd48894  MC68040UM.pdf
 9e1964382f1593a98fb468e71a345f8b2256d7510c85036385a77392e5099a29  MC68040-User-Manual-Errata.pdf
 9d2a87ba2c2259253caedff639de63830c51ad9410340868b3060fd5bf9fd987  MC68040DE_D.txt
+313fd672dfac8f1d1bb580ad61e8e1583a38b07fb4e2891aff7f29ef49d3ef40  MC68060UM.pdf
+7d43c762f49a3ad3b0856e7425432c44ebd199de0ae619d1b3342429ba91b91a  MC68060UMAD.pdf
+8d396ab5ef7757dfeec84b61ed7ad96e92a1339da59949be6bb90257961f046f  MC68060DE.pdf
+bf1cf0bf4d733193d97a40eb543ac8841dd2e8cc72456fbb5bd42c75af8a732f  MC68060PP2.pdf
+8c595497d5ef5562ad96bdd7330dd25e031d514d3c6fb07c4fcb3d58118a078d  MC68060ZUPOD.pdf
+c5d9fdaf1bb56b4b203b06946693fe3aa16d6f674a32fc762b88e02985aa45cd  MC68060CO.pdf
 EOF
 ```
 
@@ -279,6 +325,12 @@ Editions, for identification:
 | `MC68040UM.pdf` | M68040 User's Manual | `M68040UM/AD`, © 1990 Motorola, revised 1992 and 1993; reprinted by Freescale, appendices A and B stamped REV2.3, 1/2000 | 442 |
 | `MC68040-User-Manual-Errata.pdf` | Addendum to MC68040 User Manual | `MC68040UMAD/AD`, June 22, 1998 | 5 |
 | `MC68040DE_D.txt` | Documentation Clarification for MC68040 (2E42K mask set), MC68EC040 & MC68LC040 (2E71M mask set) | undated, plain text, Rev. A change history | — |
+| `MC68060UM.pdf` | M68060 User's Manual, Including the MC68060, MC68LC060, and MC68EC060 | `M68060UM/AD`, © 1994 Motorola; Section 12 a later replacement stamped PRELIMINARY; NXP logo on every page; owner-password encrypted (RC4) | 416 |
+| `MC68060UMAD.pdf` | Addendum to MC68060 User Manual | `MC68060UMAD/AD`, 25 March 1998, Revision 0.1 | 2 |
+| `MC68060DE.pdf` | 68060 Errata | Rev 4.0, 10/18/96 | 12 |
+| `MC68060PP2.pdf` | MC68060 240 PIN CQFP (TOP VIEW) | undated pinout drawing | 1 |
+| `MC68060ZUPOD.pdf` | TBGA 304 BALL DEFINITION | Rev D, 12/7/98, marked "Motorola Confidential" | 1 |
+| `MC68060CO.pdf` | TBGA case outline | Case 1137B-01, Issue O, 07/24/97 | 1 |
 
 A checksum mismatch does not necessarily mean the wrong manual — these scans circulate in
 several distinct digitisations. It does mean page numbers and bookmark offsets in the split

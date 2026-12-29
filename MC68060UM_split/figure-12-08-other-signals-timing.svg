@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 915" width="880" height="915" font-family="'DejaVu Sans',Verdana,Arial,sans-serif" role="img" aria-label="Figure 12-8. Other Signals Timing - M68060">
+  <title>Figure 12-8. Other Signals Timing - M68060</title>
+  <style>
+    .w    { stroke:#111; stroke-width:2.4; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+    .grid { stroke:#111; stroke-width:0.8; opacity:.30; }
+    .tick { stroke:#111; stroke-width:0.9; opacity:.75; }
+    .dim  { stroke:#111; stroke-width:1.2; }
+    .lbl  { fill:#111; font-size:12.5px; font-weight:700; text-anchor:end; }
+    .st   { fill:#111; font-size:12px; font-weight:700; text-anchor:middle; }
+    .num  { fill:#111; font-size:11.5px; font-weight:700; text-anchor:middle; }
+    .disc { stroke:#111; stroke-width:1.3; fill:#fff; }
+    .ah   { fill:#111; }
+    .ovl  { stroke:#111; stroke-width:1.1; fill:none; }
+    .alt  { stroke:#111; stroke-width:1.6; fill:none; stroke-dasharray:7 5; }
+    @media (prefers-color-scheme: dark) {
+      .w,.grid,.tick,.dim,.ovl,.alt { stroke:#e8e8e8; }
+      .lbl,.st,.num { fill:#e8e8e8; }
+      .disc { stroke:#e8e8e8; fill:#161616; }
+      .ah { fill:#e8e8e8; }
+    }
+  </style>
+  <line class="grid" x1="244.4" y1="36" x2="244.4" y2="899.0"/>
+  <line class="grid" x1="340.4" y1="36" x2="340.4" y2="899.0"/>
+  <line class="grid" x1="436.4" y1="36" x2="436.4" y2="899.0"/>
+  <line class="grid" x1="532.4" y1="36" x2="532.4" y2="899.0"/>
+  <line class="grid" x1="628.4" y1="36" x2="628.4" y2="899.0"/>
+  <line class="grid" x1="724.4" y1="36" x2="724.4" y2="899.0"/>
+  <text class="lbl" x="144.0" y="61.5">CLK</text>
+  <text class="lbl" x="144.0" y="102.5">CLKEN</text>
+  <text class="lbl" x="144.0" y="143.5">BCLK</text>
+  <text class="lbl" x="144.0" y="209.5">RSTI</text>
+  <text class="lbl" x="144.0" y="300.5">CDIS, MDIS</text>
+  <text class="lbl" x="144.0" y="391.5">BB (IN)</text>
+  <text class="lbl" x="144.0" y="482.5">BTT (IN)</text>
+  <text class="lbl" x="144.0" y="573.5">IPEND</text>
+  <text class="lbl" x="144.0" y="664.5">RSTO</text>
+  <text class="lbl" x="144.0" y="755.5">PST4-PST0</text>
+  <text class="lbl" x="144.0" y="846.5">IPL2-IPL0</text>
+  <path class="w" d="M 158.0,70.0 L 239.9,70.0 L 248.9,44.0 L 335.9,44.0 L 344.9,70.0 L 431.9,70.0 L 440.9,44.0 L 527.9,44.0 L 536.9,70.0 L 623.9,70.0 L 632.9,44.0 L 719.9,44.0 L 728.9,70.0 L 815.9,70.0 L 824.9,44.0 L 839.6,44.0"/>
+  <path class="w" d="M 158.0,85.0 L 197.7,85.0 L 206.7,111.0 L 282.1,111.0 L 291.1,85.0 L 386.8,85.0 L 395.8,111.0 L 471.3,111.0 L 480.3,85.0 L 594.1,85.0 L 603.1,111.0 L 666.1,111.0 L 675.1,85.0 L 839.6,85.0"/>
+  <path class="w" d="M 158.0,152.0 L 239.9,152.0 L 248.9,126.0 L 335.9,126.0 L 344.9,152.0 L 431.9,152.0 L 440.9,126.0 L 527.9,126.0 L 536.9,152.0 L 623.9,152.0 L 632.9,126.0 L 719.9,126.0 L 728.9,152.0 L 839.6,152.0"/>
+  <path class="w" d="M 158.0,192.0 L 389.7,192.0 L 398.7,218.0 L 666.1,218.0 L 675.1,192.0 L 839.6,192.0"/>
+  <path class="w" d="M 382.0,283.0 L 391.0,309.0 M 382.0,309.0 L 391.0,283.0"/>
+  <path class="w" d="M 478.0,283.0 L 487.0,309.0 M 478.0,309.0 L 487.0,283.0"/>
+  <line class="w" x1="158.0" y1="283.0" x2="382.0" y2="283.0"/>
+  <line class="w" x1="391.0" y1="283.0" x2="478.0" y2="283.0"/>
+  <line class="w" x1="487.0" y1="283.0" x2="839.6" y2="283.0"/>
+  <line class="w" x1="158.0" y1="309.0" x2="382.0" y2="309.0"/>
+  <line class="w" x1="391.0" y1="309.0" x2="478.0" y2="309.0"/>
+  <line class="w" x1="487.0" y1="309.0" x2="839.6" y2="309.0"/>
+  <path class="w" d="M 382.0,374.0 L 391.0,400.0 M 382.0,400.0 L 391.0,374.0"/>
+  <path class="w" d="M 478.0,374.0 L 487.0,400.0 M 478.0,400.0 L 487.0,374.0"/>
+  <path class="w" d="M 667.1,374.0 L 676.1,387.0 M 667.1,400.0 L 676.1,387.0"/>
+  <line class="w" x1="676.1" y1="387.0" x2="839.6" y2="387.0"/>
+  <line class="w" x1="158.0" y1="374.0" x2="382.0" y2="374.0"/>
+  <line class="w" x1="391.0" y1="374.0" x2="478.0" y2="374.0"/>
+  <line class="w" x1="487.0" y1="374.0" x2="667.1" y2="374.0"/>
+  <line class="w" x1="158.0" y1="400.0" x2="382.0" y2="400.0"/>
+  <line class="w" x1="391.0" y1="400.0" x2="478.0" y2="400.0"/>
+  <line class="w" x1="487.0" y1="400.0" x2="667.1" y2="400.0"/>
+  <path class="w" d="M 382.0,465.0 L 391.0,491.0 M 382.0,491.0 L 391.0,465.0"/>
+  <path class="w" d="M 478.0,465.0 L 487.0,491.0 M 478.0,491.0 L 487.0,465.0"/>
+  <line class="w" x1="158.0" y1="465.0" x2="382.0" y2="465.0"/>
+  <line class="w" x1="391.0" y1="465.0" x2="478.0" y2="465.0"/>
+  <line class="w" x1="487.0" y1="465.0" x2="839.6" y2="465.0"/>
+  <line class="w" x1="158.0" y1="491.0" x2="382.0" y2="491.0"/>
+  <line class="w" x1="391.0" y1="491.0" x2="478.0" y2="491.0"/>
+  <line class="w" x1="487.0" y1="491.0" x2="839.6" y2="491.0"/>
+  <path class="w" d="M 158.0,556.0 L 474.1,556.0 L 483.1,582.0 L 666.1,582.0 L 675.1,556.0 L 839.6,556.0"/>
+  <path class="w" d="M 158.0,647.0 L 474.1,647.0 L 483.1,673.0 L 666.1,673.0 L 675.1,647.0 L 839.6,647.0"/>
+  <path class="w" d="M 287.9,738.0 L 296.9,764.0 M 287.9,764.0 L 296.9,738.0"/>
+  <path class="w" d="M 479.9,738.0 L 488.9,764.0 M 479.9,764.0 L 488.9,738.0"/>
+  <path class="w" d="M 671.9,738.0 L 680.9,764.0 M 671.9,764.0 L 680.9,738.0"/>
+  <line class="w" x1="158.0" y1="738.0" x2="287.9" y2="738.0"/>
+  <line class="w" x1="296.9" y1="738.0" x2="479.9" y2="738.0"/>
+  <line class="w" x1="488.9" y1="738.0" x2="671.9" y2="738.0"/>
+  <line class="w" x1="680.9" y1="738.0" x2="839.6" y2="738.0"/>
+  <line class="w" x1="158.0" y1="764.0" x2="287.9" y2="764.0"/>
+  <line class="w" x1="296.9" y1="764.0" x2="479.9" y2="764.0"/>
+  <line class="w" x1="488.9" y1="764.0" x2="671.9" y2="764.0"/>
+  <line class="w" x1="680.9" y1="764.0" x2="839.6" y2="764.0"/>
+  <path class="w" d="M 383.9,829.0 L 392.9,855.0 M 383.9,855.0 L 392.9,829.0"/>
+  <path class="w" d="M 479.9,829.0 L 488.9,855.0 M 479.9,855.0 L 488.9,829.0"/>
+  <line class="w" x1="158.0" y1="829.0" x2="383.9" y2="829.0"/>
+  <line class="w" x1="392.9" y1="829.0" x2="479.9" y2="829.0"/>
+  <line class="w" x1="488.9" y1="829.0" x2="839.6" y2="829.0"/>
+  <line class="w" x1="158.0" y1="855.0" x2="383.9" y2="855.0"/>
+  <line class="w" x1="392.9" y1="855.0" x2="479.9" y2="855.0"/>
+  <line class="w" x1="488.9" y1="855.0" x2="839.6" y2="855.0"/>
+  <line class="tick" x1="399.0" y1="158.0" x2="399.0" y2="176.0"/>
+  <line class="tick" x1="436.4" y1="158.0" x2="436.4" y2="176.0"/>
+  <line class="dim" x1="365.0" y1="167.0" x2="399.0" y2="167.0"/>
+  <path class="ah" d="M 399.0,167.0 L 391.0,162.4 L 391.0,171.6 Z"/>
+  <line class="dim" x1="436.4" y1="167.0" x2="470.4" y2="167.0"/>
+  <path class="ah" d="M 436.4,167.0 L 444.4,162.4 L 444.4,171.6 Z"/>
+  <circle class="disc" cx="483.9" cy="167.0" r="13.5"/>
+  <text class="num" x="483.9" y="171.2">51</text>
+  <line class="tick" x1="628.4" y1="224.0" x2="628.4" y2="242.0"/>
+  <line class="tick" x1="665.8" y1="224.0" x2="665.8" y2="242.0"/>
+  <line class="dim" x1="594.4" y1="233.0" x2="628.4" y2="233.0"/>
+  <path class="ah" d="M 628.4,233.0 L 620.4,228.4 L 620.4,237.6 Z"/>
+  <line class="dim" x1="665.8" y1="233.0" x2="699.8" y2="233.0"/>
+  <path class="ah" d="M 665.8,233.0 L 673.8,228.4 L 673.8,237.6 Z"/>
+  <circle class="disc" cx="713.3" cy="233.0" r="13.5"/>
+  <text class="num" x="713.3" y="237.2">52</text>
+  <line class="tick" x1="395.1" y1="249.0" x2="395.1" y2="267.0"/>
+  <line class="tick" x1="436.4" y1="249.0" x2="436.4" y2="267.0"/>
+  <line class="dim" x1="361.1" y1="258.0" x2="395.1" y2="258.0"/>
+  <path class="ah" d="M 395.1,258.0 L 387.1,253.4 L 387.1,262.6 Z"/>
+  <line class="dim" x1="436.4" y1="258.0" x2="470.4" y2="258.0"/>
+  <path class="ah" d="M 436.4,258.0 L 444.4,253.4 L 444.4,262.6 Z"/>
+  <circle class="disc" cx="347.6" cy="258.0" r="13.5"/>
+  <text class="num" x="347.6" y="262.2">41c</text>
+  <line class="tick" x1="436.4" y1="315.0" x2="436.4" y2="333.0"/>
+  <line class="tick" x1="473.8" y1="315.0" x2="473.8" y2="333.0"/>
+  <line class="dim" x1="402.4" y1="324.0" x2="436.4" y2="324.0"/>
+  <path class="ah" d="M 436.4,324.0 L 428.4,319.4 L 428.4,328.6 Z"/>
+  <line class="dim" x1="473.8" y1="324.0" x2="507.8" y2="324.0"/>
+  <path class="ah" d="M 473.8,324.0 L 481.8,319.4 L 481.8,328.6 Z"/>
+  <circle class="disc" cx="521.3" cy="324.0" r="13.5"/>
+  <text class="num" x="521.3" y="328.2">42c</text>
+  <line class="tick" x1="395.1" y1="340.0" x2="395.1" y2="358.0"/>
+  <line class="tick" x1="436.4" y1="340.0" x2="436.4" y2="358.0"/>
+  <line class="dim" x1="361.1" y1="349.0" x2="395.1" y2="349.0"/>
+  <path class="ah" d="M 395.1,349.0 L 387.1,344.4 L 387.1,353.6 Z"/>
+  <line class="dim" x1="436.4" y1="349.0" x2="470.4" y2="349.0"/>
+  <path class="ah" d="M 436.4,349.0 L 444.4,344.4 L 444.4,353.6 Z"/>
+  <circle class="disc" cx="347.6" cy="349.0" r="13.5"/>
+  <text class="num" x="347.6" y="353.2">41a</text>
+  <line class="tick" x1="628.4" y1="340.0" x2="628.4" y2="358.0"/>
+  <line class="tick" x1="674.5" y1="340.0" x2="674.5" y2="358.0"/>
+  <line class="dim" x1="594.4" y1="349.0" x2="628.4" y2="349.0"/>
+  <path class="ah" d="M 628.4,349.0 L 620.4,344.4 L 620.4,353.6 Z"/>
+  <line class="dim" x1="674.5" y1="349.0" x2="708.5" y2="349.0"/>
+  <path class="ah" d="M 674.5,349.0 L 682.5,344.4 L 682.5,353.6 Z"/>
+  <circle class="disc" cx="722.0" cy="349.0" r="13.5"/>
+  <text class="num" x="722.0" y="353.2">49</text>
+  <line class="tick" x1="436.4" y1="406.0" x2="436.4" y2="424.0"/>
+  <line class="tick" x1="473.8" y1="406.0" x2="473.8" y2="424.0"/>
+  <line class="dim" x1="402.4" y1="415.0" x2="436.4" y2="415.0"/>
+  <path class="ah" d="M 436.4,415.0 L 428.4,410.4 L 428.4,419.6 Z"/>
+  <line class="dim" x1="473.8" y1="415.0" x2="507.8" y2="415.0"/>
+  <path class="ah" d="M 473.8,415.0 L 481.8,410.4 L 481.8,419.6 Z"/>
+  <circle class="disc" cx="521.3" cy="415.0" r="13.5"/>
+  <text class="num" x="521.3" y="419.2">42a</text>
+  <line class="tick" x1="395.1" y1="431.0" x2="395.1" y2="449.0"/>
+  <line class="tick" x1="436.4" y1="431.0" x2="436.4" y2="449.0"/>
+  <line class="dim" x1="361.1" y1="440.0" x2="395.1" y2="440.0"/>
+  <path class="ah" d="M 395.1,440.0 L 387.1,435.4 L 387.1,444.6 Z"/>
+  <line class="dim" x1="436.4" y1="440.0" x2="470.4" y2="440.0"/>
+  <path class="ah" d="M 436.4,440.0 L 444.4,435.4 L 444.4,444.6 Z"/>
+  <circle class="disc" cx="347.6" cy="440.0" r="13.5"/>
+  <text class="num" x="347.6" y="444.2">41e</text>
+  <line class="tick" x1="436.4" y1="497.0" x2="436.4" y2="515.0"/>
+  <line class="tick" x1="473.8" y1="497.0" x2="473.8" y2="515.0"/>
+  <line class="dim" x1="402.4" y1="506.0" x2="436.4" y2="506.0"/>
+  <path class="ah" d="M 436.4,506.0 L 428.4,501.4 L 428.4,510.6 Z"/>
+  <line class="dim" x1="473.8" y1="506.0" x2="507.8" y2="506.0"/>
+  <path class="ah" d="M 473.8,506.0 L 481.8,501.4 L 481.8,510.6 Z"/>
+  <circle class="disc" cx="521.3" cy="506.0" r="13.5"/>
+  <text class="num" x="521.3" y="510.2">42e</text>
+  <line class="tick" x1="436.4" y1="522.0" x2="436.4" y2="540.0"/>
+  <line class="tick" x1="482.5" y1="522.0" x2="482.5" y2="540.0"/>
+  <line class="dim" x1="402.4" y1="531.0" x2="436.4" y2="531.0"/>
+  <path class="ah" d="M 436.4,531.0 L 428.4,526.4 L 428.4,535.6 Z"/>
+  <line class="dim" x1="482.5" y1="531.0" x2="516.5" y2="531.0"/>
+  <path class="ah" d="M 482.5,531.0 L 490.5,526.4 L 490.5,535.6 Z"/>
+  <circle class="disc" cx="388.9" cy="531.0" r="13.5"/>
+  <text class="num" x="388.9" y="535.2">50</text>
+  <line class="tick" x1="628.4" y1="588.0" x2="628.4" y2="606.0"/>
+  <line class="tick" x1="665.8" y1="588.0" x2="665.8" y2="606.0"/>
+  <line class="dim" x1="594.4" y1="597.0" x2="628.4" y2="597.0"/>
+  <path class="ah" d="M 628.4,597.0 L 620.4,592.4 L 620.4,601.6 Z"/>
+  <line class="dim" x1="665.8" y1="597.0" x2="699.8" y2="597.0"/>
+  <path class="ah" d="M 665.8,597.0 L 673.8,592.4 L 673.8,601.6 Z"/>
+  <circle class="disc" cx="713.3" cy="597.0" r="13.5"/>
+  <text class="num" x="713.3" y="601.2">12</text>
+  <line class="tick" x1="436.4" y1="613.0" x2="436.4" y2="631.0"/>
+  <line class="tick" x1="482.5" y1="613.0" x2="482.5" y2="631.0"/>
+  <line class="dim" x1="402.4" y1="622.0" x2="436.4" y2="622.0"/>
+  <path class="ah" d="M 436.4,622.0 L 428.4,617.4 L 428.4,626.6 Z"/>
+  <line class="dim" x1="482.5" y1="622.0" x2="516.5" y2="622.0"/>
+  <path class="ah" d="M 482.5,622.0 L 490.5,617.4 L 490.5,626.6 Z"/>
+  <circle class="disc" cx="388.9" cy="622.0" r="13.5"/>
+  <text class="num" x="388.9" y="626.2">50</text>
+  <line class="tick" x1="628.4" y1="679.0" x2="628.4" y2="697.0"/>
+  <line class="tick" x1="665.8" y1="679.0" x2="665.8" y2="697.0"/>
+  <line class="dim" x1="594.4" y1="688.0" x2="628.4" y2="688.0"/>
+  <path class="ah" d="M 628.4,688.0 L 620.4,683.4 L 620.4,692.6 Z"/>
+  <line class="dim" x1="665.8" y1="688.0" x2="699.8" y2="688.0"/>
+  <path class="ah" d="M 665.8,688.0 L 673.8,683.4 L 673.8,692.6 Z"/>
+  <circle class="disc" cx="713.3" cy="688.0" r="13.5"/>
+  <text class="num" x="713.3" y="692.2">12</text>
+  <line class="tick" x1="436.4" y1="704.0" x2="436.4" y2="722.0"/>
+  <line class="tick" x1="493.0" y1="704.0" x2="493.0" y2="722.0"/>
+  <line class="dim" x1="402.4" y1="713.0" x2="436.4" y2="713.0"/>
+  <path class="ah" d="M 436.4,713.0 L 428.4,708.4 L 428.4,717.6 Z"/>
+  <line class="dim" x1="493.0" y1="713.0" x2="527.0" y2="713.0"/>
+  <path class="ah" d="M 493.0,713.0 L 501.0,708.4 L 501.0,717.6 Z"/>
+  <circle class="disc" cx="388.9" cy="713.0" r="13.5"/>
+  <text class="num" x="388.9" y="717.2">50</text>
+  <line class="tick" x1="628.4" y1="770.0" x2="628.4" y2="788.0"/>
+  <line class="tick" x1="667.8" y1="770.0" x2="667.8" y2="788.0"/>
+  <line class="dim" x1="594.4" y1="779.0" x2="628.4" y2="779.0"/>
+  <path class="ah" d="M 628.4,779.0 L 620.4,774.4 L 620.4,783.6 Z"/>
+  <line class="dim" x1="667.8" y1="779.0" x2="701.8" y2="779.0"/>
+  <path class="ah" d="M 667.8,779.0 L 675.8,774.4 L 675.8,783.6 Z"/>
+  <circle class="disc" cx="715.3" cy="779.0" r="13.5"/>
+  <text class="num" x="715.3" y="783.2">12</text>
+  <line class="tick" x1="397.0" y1="795.0" x2="397.0" y2="813.0"/>
+  <line class="tick" x1="436.4" y1="795.0" x2="436.4" y2="813.0"/>
+  <line class="dim" x1="363.0" y1="804.0" x2="397.0" y2="804.0"/>
+  <path class="ah" d="M 397.0,804.0 L 389.0,799.4 L 389.0,808.6 Z"/>
+  <line class="dim" x1="436.4" y1="804.0" x2="470.4" y2="804.0"/>
+  <path class="ah" d="M 436.4,804.0 L 444.4,799.4 L 444.4,808.6 Z"/>
+  <circle class="disc" cx="349.5" cy="804.0" r="13.5"/>
+  <text class="num" x="349.5" y="808.2">41d</text>
+  <line class="tick" x1="436.4" y1="861.0" x2="436.4" y2="879.0"/>
+  <line class="tick" x1="475.8" y1="861.0" x2="475.8" y2="879.0"/>
+  <line class="dim" x1="402.4" y1="870.0" x2="436.4" y2="870.0"/>
+  <path class="ah" d="M 436.4,870.0 L 428.4,865.4 L 428.4,874.6 Z"/>
+  <line class="dim" x1="475.8" y1="870.0" x2="509.8" y2="870.0"/>
+  <path class="ah" d="M 475.8,870.0 L 483.8,865.4 L 483.8,874.6 Z"/>
+  <circle class="disc" cx="523.3" cy="870.0" r="13.5"/>
+  <text class="num" x="523.3" y="874.2">42d</text>
+</svg>

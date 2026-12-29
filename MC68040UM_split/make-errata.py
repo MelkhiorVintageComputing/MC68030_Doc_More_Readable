@@ -315,6 +315,29 @@ def folio(path, page):
     return m.group(1) or m.group(2)
 
 
+def pdf_string(token):
+    """The bytes of a PDF string token, <hex> or (literal)."""
+    if token.startswith(b'<'):
+        return bytes.fromhex(token[1:-1].decode())
+    out, body, i = bytearray(), token[1:-1], 0
+    escapes = {ord('n'): 10, ord('r'): 13, ord('t'): 9, ord('b'): 8, ord('f'): 12}
+    while i < len(body):
+        c = body[i]
+        if c != 0x5c:
+            out.append(c)
+            i += 1
+            continue
+        nxt = body[i + 1]
+        if 0x30 <= nxt <= 0x37:
+            digits = re.match(rb'[0-7]{1,3}', body[i + 1:i + 4]).group()
+            out.append(int(digits, 8) & 0xff)
+            i += 1 + len(digits)
+        else:
+            out.append(escapes.get(nxt, nxt))
+            i += 2
+    return bytes(out)
+
+
 def annotate(path, notes):
     """Replace this script's annotations in one part with NOTES."""
     js = r'''
@@ -355,11 +378,16 @@ print(removed);
         # Setting it to the first, which is the file's permanent identifier,
         # makes a rerun reproduce the part byte for byte. Same length, so the
         # cross-reference offsets stand.
+        # mutool writes the first half as hex or, when its bytes happen to be
+        # mostly printable, as a literal string; the second is always hex.
         with open(path + '.tmp', 'rb') as fh:
             data = fh.read()
-        ids = list(re.finditer(rb'/ID\s*\[\s*<([0-9A-Fa-f]+)>\s*<([0-9A-Fa-f]+)>', data))
+        ids = list(re.finditer(rb'/ID\s*\[\s*(<[0-9A-Fa-f]+>|\((?:\\.|[^\\)])*\))'
+                               rb'\s*<([0-9A-Fa-f]+)>', data, re.S))
         assert len(ids) == 1, path
-        data = data[:ids[0].start(2)] + ids[0].group(1) + data[ids[0].end(2):]
+        first = pdf_string(ids[0].group(1)).hex().upper().encode()
+        assert len(first) == len(ids[0].group(2)), path
+        data = data[:ids[0].start(2)] + first + data[ids[0].end(2):]
         with open(path, 'wb') as fh:
             fh.write(data)
         os.unlink(path + '.tmp')

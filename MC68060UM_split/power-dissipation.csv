@@ -1,0 +1,25 @@
+pdf_page,printed_page,device,grade,condition,mode,footnotes,printed_value,value,unit,errata,errata_scope
+343,12-1,MC68EC060,50,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",3.5,3.5,W,,
+343,12-1,MC68EC060,66,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",4.5,4.5,W,,
+343,12-1,MC68EC060,75,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",Note 3,Note 3,W,,
+343,12-1,MC68LC060,50,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",Note 3,Note 3,W,,
+343,12-1,MC68LC060,66,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",4.5,4.5,W,,
+343,12-1,MC68LC060,75,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",Note 3,Note 3,W,,
+343,12-1,MC68060,50,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",3.9,3.9,W,,
+343,12-1,MC68060,66,"Vcc = 3.465 V, TA = 0°C",Normal Mode,"1,2",4.9,4.9,W,,
+343,12-1,MC68EC060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68EC060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68EC060,75,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",Note 3,Note 3,mW,,
+343,12-1,MC68LC060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68LC060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68LC060,75,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",Note 3,Note 3,mW,,
+343,12-1,MC68060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Running","1,2",300,300,mW,,
+343,12-1,MC68EC060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
+343,12-1,MC68EC060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
+343,12-1,MC68EC060,75,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",Note 3,Note 3,mW,,
+343,12-1,MC68LC060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
+343,12-1,MC68LC060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
+343,12-1,MC68LC060,75,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",Note 3,Note 3,mW,,
+343,12-1,MC68060,50,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
+343,12-1,MC68060,66,"Vcc = 3.465 V, TA = 0°C","LPSTOP Mode, CLK Stopped Low","1,2",30,175,mW,S14,every mask set
